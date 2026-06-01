@@ -15,27 +15,44 @@ Use SMART criteria:
 
 ---
 
-## Short Term (3 months — Q2 2026)
+## Short Term (June-August 2026) — МОИ ЦЕЛИ
+
+### 🎯 Цель 1: Доход — 450 000 ₽ чистыми в июле
+- **Дедлайн:** 31 июля 2026
+- **Success:** На счёту +450 000 ₽ за июль
+- **Действия:**
+  - [ ] Определить источник (консалтинг/проекты)
+  - [ ] Рассчитать: ~150 000 ₽/неделя
+  - [ ] Трекинг ежедневного дохода
+
+### 🎯 Цель 2: Микрозаймы — Погасить 130 000 ₽ в августе
+- **Дедлайн:** 31 августа 2026
+- **Success:** Баланс микрозаймов = 0
+- **Действия:**
+  - [ ] Рассчитать платежи
+  - [ ] Освободить cash flow после
+
+### 🎯 Цель 3: Обучение — 1 книга AI + 2 проекта LangGraph
+- **Дедлайн:** 31 августа 2026
+- **Success:** 2 рабочих проекта в портфолио
+- **Действия:**
+  - [ ] Выбрать книгу по AI Agents
+  - [ ] Проект 1: простой agent на LangGraph
+  - [ ] Проект 2: multi-agent система
+
+---
+
+## Archive (Previous Template)
 
 ### Health & Fitness
 - [ ] Yoga 4x per week
 - [ ] Sleep schedule: 11pm-7am consistently
 - [ ] Weight goal: ___ kg
 
-### Finance
-- [ ] Emergency fund: 100 000₽
-- [ ] Track all expenses
-- [ ] Reduce eating out by 50%
-
-### Career
+### Career (AgenticSell — on hold)
 - [ ] Complete AgenticSell MVP validation
 - [ ] 50 customer interviews
 - [ ] 10 pre-orders secured
-
-### Learning
-- [ ] Master LangGraph basics
-- [ ] Complete 2 online courses
-- [ ] Read 5 business books
 
 ### Relationships
 - [ ] Weekly calls with family
