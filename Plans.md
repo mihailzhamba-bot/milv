@@ -31,7 +31,7 @@
 | 12 | YooKassa Setup | Настроить YooKassa для РФ | Тестовый платёж прошёл | 10 | cc:TODO |
 | 13 | Content Subagent | Создать subagent для генерации контента | Prompt готов, тесты пройдены | - | cc:TODO |
 | 14 | Knowledge Backup | Настроить автоматический бэкап Knowledge/ | Скрипт создан, тестовый бэкап сделан | - | cc:TODO |
-| 15 | Process Downloads | Обработать материалы из Downloads/ | Все файлы разобраны по 02-learning/ | - | cc:TODO |
+| 15 | Process Downloads | Обработать материалы из Downloads/ | Все файлы разобраны по 02-learning/ | - | cc:DONE [df002a2] |
 | 16 | Fill 01-life | Заполнить папку 01-life/ контентом | README.md создан, базовая структура есть | - | cc:TODO |
 | 17 | Fill 02-learning | Заполнить папку 02-learning/ контентом | README.md создан, заметки перенесены | 15 | cc:TODO |
 | 18 | Fill 03-startups | Заполнить папку 03-startups/ контентом | Playbooks обновлены, mvp-tracker актуален | - | cc:TODO |
