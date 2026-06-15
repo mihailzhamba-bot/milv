@@ -26,5 +26,9 @@
 99-archive/*.zip
 99-archive/*.tar.gz
 
+# Heavy snapshots — keep on disk, exclude from git
+Бизнес/
+.DS_Store
+
 # Лог-файлы
 *.log
