@@ -34,8 +34,16 @@
 | 15 | Process Downloads | Обработать материалы из Downloads/ | Все файлы разобраны по 02-learning/ | - | cc:DONE [df002a2] |
 | 16 | Fill 01-life | Заполнить папку 01-life/ контентом | README.md создан, базовая структура есть | - | cc:DONE [2c163ec] |
 | 17 | Fill 02-learning | Заполнить папку 02-learning/ контентом | README.md создан, заметки перенесены | 15 | cc:TODO |
-| 18 | Fill 03-startups | Заполнить папку 03-startups/ контентом | Playbooks обновлены, mvp-tracker актуален | - | cc:TODO |
-| 19 | Fill 04-ai-business | Заполнить папку 04-ai-business/ контентом | Агенты описаны, workflow готовы | - | cc:TODO |
+| 18 | Fill 03-startups | Заполнить папку 03-startups/ контентом | Playbooks обновлены, mvp-tracker актуален | - | cc:DONE [abc2a72] |
+| 19 | Fill 04-ai-business | Заполнить папку 04-ai-business/ контентом | Агенты описаны, workflow готовы | - | cc:DONE [abc2a72] |
+| 20 | Solo Launch Wave 1 — client-1st | Продать коммерческий аудит 1st-original.ru + upsell на retainer | Презентация, контракт подписан | - | cc:TODO |
+| 21 | Solo Launch Wave 1 — agency-mp-6d | Outreach 10 лидов, 1 платный пилот deep audit | 1 контракт 50K ₽ | 17 (fill 03-startups) | cc:TODO |
+| 22 | Solo Launch Wave 1 — agency-hr-ecomm | Яндекс.Profi + 3 HR-чата, 1 закрытая вакансия | 1 подписанный клиент | 17 | cc:TODO |
+| 23 | Solo Launch Wave 2 — agency-ai-marketing validation | 5 интервью с селлерами, GO/NO-GO | Документированное решение | 21 OR 22 | cc:TODO |
+| 24 | Solo Launch Wave 2 — agency-blog-packaging validation | 5 звонков селлерам, GO/NO-GO | Документированное решение | 21 OR 22 | cc:TODO |
+| 25 | Solo Launch Wave 3 — agency-mp-analytics decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
+| 26 | Solo Launch Wave 3 — agency-category-analysis decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
+| 27 | AUDIT.md per business | Создать gap-чеклист для каждого из 7 бизнесов | 7 файлов созданы | 18 | cc:WIP |
 
 ---
 
