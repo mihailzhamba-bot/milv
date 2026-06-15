@@ -43,7 +43,7 @@
 | 24 | Solo Launch Wave 2 — agency-blog-packaging validation | 5 звонков селлерам, GO/NO-GO | Документированное решение | 21 OR 22 | cc:TODO |
 | 25 | Solo Launch Wave 3 — agency-mp-analytics decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
 | 26 | Solo Launch Wave 3 — agency-category-analysis decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
-| 27 | AUDIT.md per business | Создать gap-чеклист для каждого из 7 бизнесов | 7 файлов созданы | 18 | cc:WIP |
+| 27 | AUDIT.md per business | Создать gap-чеклист для каждого из 7 бизнесов | 7 файлов созданы | 18 | cc:DONE [P3] |
 
 ---
 
