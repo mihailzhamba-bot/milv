@@ -1,41 +1,88 @@
 # 03-startups — Solo Launch Portfolio
 
-> 7 бизнесов на запуск + инструменты для них. Каждый в своей папке, у каждого `AUDIT.md` с gap-чеклистом.
+> 8 стартапов с приоритизацией по 4 критериям (TTM + Readiness + MRR + Interest). Max score = 20.
+> Финал: [`../00-sh/PRIORITY-decision.md`](../00-sh/PRIORITY-decision.md)
 
 ---
 
-## Portfolio
+## Priority Ladder
 
-| Папка | Что | Статус |
-|---|---|---|
-| [`agentic-sell/`](agentic-sell/) | AI-аналитика для WB/Ozon селлеров | Validation phase |
-| [`client-1st/`](client-1st/) | Консалтинг 1st-original.ru — готовый аудит | Готовый отчёт, есть клиент |
-| [`agency-mp-6d/`](agency-mp-6d/) | Агентство MP, методология 6D-audit | Продукт готов, нужны клиенты |
-| [`agency-hr-ecomm/`](agency-hr-ecomm/) | HR-агентство для найма в e-commerce | Система готова, нужны клиенты |
-| [`agency-ai-marketing/`](agency-ai-marketing/) | AI-маркетинговое агентство | Идея |
-| [`agency-mp-analytics/`](agency-mp-analytics/) | Аналитика MP (финансы/данные) | Идея |
-| [`agency-blog-packaging/`](agency-blog-packaging/) | Упаковка блогов + ведение | Идея |
-| [`agency-category-analysis/`](agency-category-analysis/) | Категорийный анализ MP | Идея |
+### 🟢 ACTIVE — делать сейчас
 
-## Launch Sequencing
+| | Startup | Score | Статус | Что делать |
+|---|---|---|---|---|
+| 🥇 | [`agency-mp-6d`](agency-mp-6d/) | **17/20** | Wave 1 #1 | Outreach 10 лидов → 1 deep audit (50K) → retainer (60-445K/мес) |
+| 🥈 | [`agency-hr-ecomm`](agency-hr-ecomm/) | **17/20** | Wave 1 #2 (parallel) | Yandex.Profi + 5 HR-чатов → 1 closed vacancy (60-90 дн) |
 
-Подробности в [`../00-sh/ROADMAP-solo.md`](../00-sh/ROADMAP-solo.md):
+### 💵 CASH OPPORTUNITY — opportunistic
 
-- **Wave 1 (monetization):** `client-1st` → `agency-mp-6d` → `agency-hr-ecomm`
-- **Wave 2 (validation):** `agency-ai-marketing` + `agency-blog-packaging`
-- **Wave 3 (sub-service or split):** `agency-mp-analytics` + `agency-category-analysis`
+| | Startup | Score | Статус | Что делать |
+|---|---|---|---|---|
+| 💵 | [`client-1st`](client-1st/) | 12/20 | One-shot | Продать готовый аудит 1st-original за 100-200K. Upsell на mp-6d retainer. |
 
-## Cross-business tools
+### 🌙 PARKED — strategic, resume later
+
+| | Startup | Score | Resume criterion |
+|---|---|---|---|
+| 🌙 | [`agentic-sell`](agentic-sell/) | 13/20 | mp-6d 2+ клиентов И MRR ≥ 500K |
+
+### ⏸ WAIT — Wave 2/3
+
+| | Startup | Score | Wait criterion |
+|---|---|---|---|
+| ⏸ | [`agency-ai-marketing`](agency-ai-marketing/) | 7/20 | mp-6d 3+ клиентов + Wave 2 validation GO |
+| ⏸ | [`agency-mp-analytics`](agency-mp-analytics/) | 7/20 | Day 90 decision: sub-service vs split |
+| ⏸ | [`agency-blog-packaging`](agency-blog-packaging/) | 7/20 | mp-6d 3+ клиентов + Wave 2 validation GO |
+| ⏸ | [`agency-category-analysis`](agency-category-analysis/) | 7/20 | Day 90 decision: sub-service vs split |
+
+---
+
+## Module Maps
+
+Каждый стартап имеет `MODULES.md` с 7-модульной декомпозицией (OFFER, PRODUCT, PRICING, SALES, MARKETING, OPERATIONS, LEGAL).
+
+→ Открой `<startup>/MODULES.md` для деталей что готово / что gap
+
+---
+
+## Cross-business Tools
 
 В [`../04-ai-business/tools/`](../04-ai-business/tools/):
 
-- `ai-mp-skills/` — 20 `.skill` для WB
-- `wb-interview-system/` — система найма WB-менеджеров
+- `ai-mp-skills/` — 20 `.skill` для WB (включая wb-card-roast, mpstats, supplier-analysis)
+- `wb-interview-system/` — система найма WB-менеджеров (используется в `agency-hr-ecomm`)
+
+---
+
+## Launch Sequencing (visual)
+
+```
+Wave 1 (Days 1-30) — Monetization
+├── 🥇 agency-mp-6d ──┐
+└── 🥈 agency-hr-ecomm┤── Parallel (different ICP)
+                       │
+Wave 2 (Days 31-60) — Validation
+├── ⏸ agency-ai-marketing ──┐
+└── ⏸ agency-blog-packaging ┤── 5 interviews each → GO/NO-GO
+                             │
+Wave 3 (Days 61-90) — Decisions
+├── ⏸ agency-mp-analytics ───┐
+└── ⏸ agency-category-analysis┤── sub-service vs split
+                              │
+💵 client-1st ────────────── parallel, opportunistic
+🌙 agentic-sell ──────────── parked, resume after Wave 1
+```
+
+Полный roadmap: [`../00-sh/ROADMAP-solo.md`](../00-sh/ROADMAP-solo.md)
+Decision: [`../00-sh/PRIORITY-decision.md`](../00-sh/PRIORITY-decision.md)
+
+---
 
 ## Conventions
 
-- Каждая папка бизнеса содержит: `README.md`, `AUDIT.md` (gap-чеклист), и материалы
+- Каждая папка бизнеса содержит: `README.md` (если нет — `MODULES.md` заменяет), `MODULES.md`, `AUDIT.md`
 - Имена — `kebab-case-english`
 - Решения по приоритизации — в [`../00-sh/decisions.md`](../00-sh/decisions.md)
+- Wave gates и метрики — в [`../00-sh/ROADMAP-solo.md`](../00-sh/ROADMAP-solo.md)
 
 *Обновлено: 2026-06-15*

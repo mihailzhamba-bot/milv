@@ -37,6 +37,24 @@
 
 **См. также:** [`ROADMAP-solo.md`](ROADMAP-solo.md), [`../03-startups/README.md`](../03-startups/README.md)
 
+### DECISION: 03-startups portfolio priority — 2026-06-15
+
+**Принято:** #1 приоритет = `agency-mp-6d` (score 17/20), #2 parallel = `agency-hr-ecomm` (score 17/20, tiebreaker по TTM/MRR/delegate potential).
+
+**Обоснование:**
+- 4-criteria scoring (TTM + Readiness + MRR + Interest): все 4 критерия у топ-2 ≥3
+- `client-1st` (score 12) — cash opportunity, не стратегический (низкий interest, low MRR)
+- `agentic-sell` (score 13) — strategic long bet, parked до resume criterion (mp-6d 2+ clients)
+- 4 пустые идеи (score 7 каждая) — WAIT до Wave 1 успеха
+
+**Capacity constraint:** Solo ceiling = 3 mp-6d + 1 hr-ecomm client. Дальше — junior через собственный HR-инструмент.
+
+**Альтернативы:**
+- Все 8 одновременно — отклонено (распыление)
+- hr-ecomm как #1 вместо mp-6d — отклонено (медленнее TTM, ниже MRR ceiling, меньше delegate potential)
+
+**См. также:** [`PRIORITY-decision.md`](PRIORITY-decision.md), [`../03-startups/README.md`](../03-startups/README.md)
+
 ---
 
 *Последнее обновление: 2026-06-15*
