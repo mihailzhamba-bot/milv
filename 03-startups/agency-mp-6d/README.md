@@ -68,8 +68,9 @@ All SKUs in one menu: [`../SERVICES-MENU.md`](../SERVICES-MENU.md)
 
 ## First Action (Wave 1 Day 1)
 
-1. Register самозанятость в «Мой Налог» (15 мин)
-2. Список 20 лидов в [`crm/leads.md`](crm/leads.md) (через MPStats, 2h)
-3. Cold outreach 10 лидов в TG (1h, script TBD)
+1. ✅ ~~Register самозанятость~~ → **ИП уже активно** (см. [`legal/status-decision.md`](legal/status-decision.md))
+2. Verify tax regime = УСН Доход 6% + расчётный счёт Т-Банк (если ещё нет)
+3. Список 20 лидов в [`crm/leads.md`](crm/leads.md) (через MPStats, 2h)
+4. Cold outreach 10 лидов в TG (1h, script TBD)
 
 *Обновлено: 2026-06-15*

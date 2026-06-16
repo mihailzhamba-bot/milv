@@ -77,6 +77,14 @@
 
 **См. также:** [`../03-startups/BRAND-STRATEGY.md`](../03-startups/BRAND-STRATEGY.md), [`../03-startups/SERVICES-MENU.md`](../03-startups/SERVICES-MENU.md)
 
+### DECISION: Resources allocation — Selectel 25K + Just AI VIP 3 мес — 2026-06-15
+
+**Принято:** Задокументировать ресурсы, использовать строго после first paid client mp-6d (исключение: 5K₽ на audit automation prototype).
+
+**Обоснование:** Tech без клиента = wasted effort. Сначала sale, потом infra. Но ресурсы меняют timeline — agency-mp-analytics dashboard prototype buildable раньше.
+
+**См. также:** [`../03-startups/RESOURCES.md`](../03-startups/RESOURCES.md)
+
 ---
 
 *Последнее обновление: 2026-06-15*

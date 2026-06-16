@@ -15,9 +15,9 @@
 | M4 | **SALES** | ⚠️ | `crm/pipeline.md` (воронка + SLA) | **lead list (20)**, KП template |
 | M5 | **MARKETING** | ❌ | — | **content-plan**, TG channel, 2-3 case studies |
 | M6 | **OPERATIONS** | ✅ | `docs/PLAYBOOKS.md`, `docs/PROCESSES.md`, `templates/clients/` | junior manager profile |
-| M7 | **LEGAL & FINANCE** | ⚠️ | `contracts/client_contract.md`, `contracts/manager_agreement.md` | **status decision** (самозанятость/ИП), invoicing |
+| M7 | **LEGAL & FINANCE** | ✅ | ИП активно · `contracts/client_contract.md`, `contracts/manager_agreement.md` | Расчётный счёт + invoicing setup |
 
-**Scorecard:** 4 ✅ / 2 ⚠️ / 1 ❌ → Readiness 4/5
+**Scorecard:** 5 ✅ / 1 ⚠️ / 1 ❌ → Readiness 4.5/5 (M7 resolved via existing ИП)
 
 ---
 
@@ -65,9 +65,10 @@
 **Templates:** `6d-audit/6d-audit-template.md`, `templates/clients/client-profile-template.md`
 
 ### M7 — LEGAL & FINANCE
-**Status:** TBD (see `legal/status-decision.md` — recommended: Самозанятость на старте)
-**Contracts:** Готовы в `contracts/`
-**Invoicing:** Через «Самозанятый.Налог» (или ЮKassa при ИП)
+**Status:** ✅ ИП активно (см. [`legal/status-decision.md`](legal/status-decision.md))
+**Tax:** Verify УСН Доход 6%
+**Contracts:** `contracts/client_contract.md` (надо добавить реквизиты ИП)
+**Invoicing:** Счёт-договор + акт (B2B) или ЮKassa/Tinkoff эквайринг (online)
 
 ---
 

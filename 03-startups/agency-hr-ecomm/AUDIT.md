@@ -34,9 +34,10 @@
 ## 4. Legal & Money
 
 - [x] **ОКВЭД:** `legal/okved_codes.md` — 78.30 (основной), 82.99, 69.20.1, 70.22.11
-- [ ] **Статус:** ИП (рекомендуется для HR-агентства — выше доверие, чем самозанятость)
-- [ ] **Договор:** Шаблон в `templates/02_contract_structure.md`
-- [ ] **Оплата:** ЮKassa / Т-Банк бизнес
+- [x] **Статус:** ✅ ИП уже активно (см. [`../agency-mp-6d/legal/status-decision.md`](../agency-mp-6d/legal/status-decision.md))
+- [ ] **Tax regime:** Verify УСН Доход 6%
+- [ ] **Договор:** Шаблон в `templates/02_contract_structure.md` + реквизиты ИП
+- [ ] **Оплата:** счёт-договор / ЮKassa / Т-Банк эквайринг
 
 ## 5. Channels
 

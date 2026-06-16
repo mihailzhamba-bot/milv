@@ -28,7 +28,7 @@
 | M4 | **SALES** | ❌ | — | КП, follow-up script |
 | M5 | **MARKETING** | ❌ | — | не нужен (one client) |
 | M6 | **OPERATIONS** | ⚠️ | audit docs есть | checklist для 1-го клиента |
-| M7 | **LEGAL & FINANCE** | ❌ | — | status decision |
+| M7 | **LEGAL & FINANCE** | ⚠️ | ИП активно (см. [`../agency-mp-6d/legal/status-decision.md`](../agency-mp-6d/legal/status-decision.md)) | Расчётный счёт + договор + invoicing setup |
 
 **Scorecard:** 1 ✅ / 1 ⚠️ / 5 ❌ → Readiness 4 (только product готов)
 
