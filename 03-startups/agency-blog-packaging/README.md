@@ -1,7 +1,9 @@
 # agency-blog-packaging
 
-> Упаковка и ведение блогов (Instagram, Telegram, YouTube) для WB/Ozon селлеров, которые хотят внешний трафик и не могут делегировать.
-> **Статус:** Wave 2 — validation. Score 7/20.
+> 🔗 **ADD-ON** к flagship [`agency-mp-6d`](../agency-mp-6d/) — «Blog Management tier»
+> **Роль:** предлагаем клиентам mp-6d retainer (month 3-4) когда они хотят снизить зависимость от МП через внешний трафик
+> **Standalone:** возможен (см. [`OFFER.md`](OFFER.md)), но primary path = add-on
+> **Статус:** Wave 2 validation. Score 7/20.
 
 ---
 

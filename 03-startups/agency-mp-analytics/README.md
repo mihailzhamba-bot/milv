@@ -1,7 +1,9 @@
 # agency-mp-analytics
 
-> Continuous аналитика маркетплейсов: P&L по SKU, dashboards, anomaly alerts. Subscription-модель (vs one-time audit в `agency-mp-6d`).
-> **Статус:** Wave 3 — sub-service vs split decision. Score 7/20.
+> 🔗 **ADD-ON** к flagship [`agency-mp-6d`](../agency-mp-6d/) — «Continuous Analytics tier»
+> **Роль:** предлагаем клиентам mp-6d retainer (month 2) когда они любят continuous insight
+> **Standalone:** возможен, но в hub-and-spoke = tier (см. [`DECISION-FRAMEWORK.md`](DECISION-FRAMEWORK.md))
+> **Статус:** Wave 3 sub-service vs split. Score 7/20.
 
 ---
 

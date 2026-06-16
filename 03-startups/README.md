@@ -1,7 +1,29 @@
 # 03-startups — Solo Launch Portfolio
 
-> 8 стартапов с приоритизацией по 4 критериям (TTM + Readiness + MRR + Interest). Max score = 20.
-> Финал: [`../00-sh/PRIORITY-decision.md`](../00-sh/PRIORITY-decision.md)
+> 8 стартапов организованы по **hub-and-spoke модели**: 6D-audit = flagship, остальные = add-ons/tiers underneath.
+> Strategy: [`BRAND-STRATEGY.md`](BRAND-STRATEGY.md) · Decision: [`../00-sh/PRIORITY-decision.md`](../00-sh/PRIORITY-decision.md)
+
+---
+
+## Architecture (Hub-and-Spoke, Model B)
+
+```
+BRAND: «6D-audit»
+│
+├── FLAGSHIP: agency-mp-6d (6D-audit методология)
+│   ├── Add-on: agency-mp-analytics (Continuous Analytics tier)
+│   ├── Add-on: agency-ai-marketing (AI Cards tier)
+│   ├── Add-on: agency-blog-packaging (Blog Management tier)
+│   └── Add-on: agency-category-analysis (Category Expansion one-time)
+│
+├── SEPARATE PRACTICE: agency-hr-ecomm (HR для e-com, другой ICP)
+│
+├── CASH OPPORTUNITY: client-1st (продать готовый аудит 1st-original)
+│
+└── SAAS (separate long-term bet): agentic-sell
+```
+
+Полное **Services Menu** (все 5 SKUs с pricing) → [`SERVICES-MENU.md`](SERVICES-MENU.md)
 
 ---
 

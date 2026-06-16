@@ -1,7 +1,9 @@
 # agency-category-analysis
 
-> Категорийный анализ для МП: решение «входить или не входить» в категорию. Landscape, price-tier, white space, сезонность.
-> **Статус:** Wave 3 — sub-service vs split decision. Score 7/20.
+> 🔗 **ADD-ON** к flagship [`agency-mp-6d`](../agency-mp-6d/) — «Category Expansion» one-time service
+> **Роль:** предлагаем клиентам mp-6d когда планируют запустить новый SKU/категорию
+> **Standalone:** возможен (см. [`OFFER.md`](OFFER.md)), но primary path = one-time add-on
+> **Статус:** Wave 3 sub-service vs split. Score 7/20.
 
 ---
 

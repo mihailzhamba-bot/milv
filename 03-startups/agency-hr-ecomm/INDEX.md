@@ -1,3 +1,11 @@
+# agency-hr-ecomm — HR Practice
+
+> 🏥 **SEPARATE PRACTICE** под тем же brand «6D-audit», но с own ICP
+> **Роль:** предлагаем клиентам mp-6d когда audit показывает high attrition cost или проблемы с наймом
+> **Standalone:** отдельная practice с own sales narrative (см. ниже)
+
+---
+
 # INDEX — Все документы проекта
 
 > Полный навигатор по всем файлам проекта HR-агентства.

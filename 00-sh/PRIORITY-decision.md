@@ -50,6 +50,12 @@
 
 ---
 
+## Why #1 = agency-mp-6d (FLAGSHIP of hub-and-spoke)
+
+**Brand architecture:** Hub-and-spoke Model B (см. [`../03-startups/BRAND-STRATEGY.md`](../03-startups/BRAND-STRATEGY.md)). 6D-audit = flagship, остальные MP-сервисы = add-ons/tiers. Это усиливает позицию mp-6d как #1: все остальные сервисы built around него.
+
+---
+
 ## Tiebreaker: agency-mp-6d vs agency-hr-ecomm (17 vs 17)
 
 | Фактор | mp-6d | hr-ecomm | Решение |

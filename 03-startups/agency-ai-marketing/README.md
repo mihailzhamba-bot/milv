@@ -1,7 +1,9 @@
 # agency-ai-marketing
 
-> AI-маркетинговое агентство для WB/Ozon селлеров: генерация креативов, карточек, описаний через AI быстрее и дешевле фрилансеров.
-> **Статус:** Wave 2 — validation. Score 7/20.
+> 🔗 **ADD-ON** к flagship [`agency-mp-6d`](../agency-mp-6d/) — «AI Cards tier»
+> **Роль:** предлагаем клиентам mp-6d retainer (month 2-3) когда они активно запускают РК
+> **Standalone:** возможен (см. [`OFFER.md`](OFFER.md)), но primary path = add-on
+> **Статус:** Wave 2 validation. Score 7/20.
 
 ---
 

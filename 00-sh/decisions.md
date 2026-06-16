@@ -55,6 +55,28 @@
 
 **См. также:** [`PRIORITY-decision.md`](PRIORITY-decision.md), [`../03-startups/README.md`](../03-startups/README.md)
 
+### DECISION: Brand architecture = Hub-and-Spoke (Model B) — 2026-06-15
+
+**Принято:** 6D-audit = flagship brand, остальные 4 MP-сервиса = add-ons/tiers underneath. HR-ecomm = separate practice. Agentic-sell = SaaS separate. Personal brand — опционально поверх B через 6-12 мес.
+
+**Обоснование:**
+- Priority пользователя = «скорость денег» → B даёт fastest TTM (3-5 нед)
+- Solo operator не может вести 8 отдельных брендов (30-40h/нед на content нереально)
+- Чёткий cold hook «6D-audit» работает лучше diffuse umbrella brand
+- Cross-sell естественный: audit → analytics tier → AI cards tier → blog tier → category one-time
+- HR practice под тем же brand, но с own ICP (e-com компании с наймом)
+
+**Альтернативы рассмотрены:**
+- A: Umbrella «MP Studio» — отклонено (размытый hook)
+- C: 8 separate brands — отклонено (нереалистично для соло)
+- D: Personal brand — отложено (trigger: 3+ retainer клиентов + 2+ кейса)
+
+**Cross-sell ladder:** Deep Audit 50K → Retainer 60-250K/мес → +Analytics +50-300K/мес → +AI Cards +30-200K/мес → +Blog +80-150K/мес → Category Expansion 200K one-time
+**Avg MRR per client after month 4:** 220K₽/мес
+**LTV (12 мес):** ~2.5M₽
+
+**См. также:** [`../03-startups/BRAND-STRATEGY.md`](../03-startups/BRAND-STRATEGY.md), [`../03-startups/SERVICES-MENU.md`](../03-startups/SERVICES-MENU.md)
+
 ---
 
 *Последнее обновление: 2026-06-15*
