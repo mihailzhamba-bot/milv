@@ -1,0 +1,10 @@
+{
+  "title": "too many requests",
+  "detail": "Limited by global limiter, per seller a6836b3b-2db4-5dfb-b5d2-3987c12b8de9; See https://dev.wildberries.ru/openapi/api-information",
+  "code": "461a0b83d6bd 2950e93b5fda",
+  "requestId": "7b8f00b01715bf5552f2b3bfc0861b00",
+  "origin": "s2s-api-auth-feedbacks",
+  "status": 429,
+  "statusText": "Too Many Requests",
+  "timestamp": "2026-06-25T09:18:40Z"
+}

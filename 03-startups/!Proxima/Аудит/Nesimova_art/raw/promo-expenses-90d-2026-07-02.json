@@ -1,0 +1,2 @@
+{"error":"Invalid Params: the interval should not exceed 1 month"}
+HTTP_CODE=400

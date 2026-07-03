@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Proxima · Category Atlas</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: #0F172A;
+    background: #FFFFFF;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 11pt;
+    line-height: 1.55;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 20mm 22mm 22mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  :root {
+    --ink: #0F172A;
+    --ink-soft: #334155;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --gold: #D4A574;
+    --gold-deep: #B8884F;
+    --bg-soft: #F8FAFC;
+    --bg-dark: #0F172A;
+    --flag: #FEF3C7;
+  }
+
+  /* Brand bar */
+  .brand-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 4mm;
+    border-bottom: 0.5pt solid var(--line);
+    margin-bottom: 9mm;
+    font-size: 8.5pt;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .brand-bar .logo {
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.18em;
+  }
+  .brand-bar .logo .dot { color: var(--gold); }
+
+  /* Cover */
+  .cover {
+    background: var(--bg-dark);
+    color: #FFFFFF;
+    padding: 32mm 24mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cover .brand-bar {
+    border-bottom-color: rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.55);
+  }
+  .cover .brand-bar .logo { color: #FFFFFF; }
+  .cover h1 {
+    font-size: 48pt;
+    line-height: 1.02;
+    font-weight: 800;
+    letter-spacing: -0.028em;
+    margin-top: 28mm;
+  }
+  .cover h1 .accent { color: var(--gold); }
+  .cover .sub {
+    font-size: 13pt;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.78);
+    margin-top: 10mm;
+    max-width: 145mm;
+  }
+  .cover .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 8.5pt;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .cover .meta strong {
+    color: var(--gold);
+    display: block;
+    font-size: 11pt;
+    margin-bottom: 2mm;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    font-weight: 700;
+  }
+
+  /* Headings */
+  h2 {
+    font-size: 26pt;
+    font-weight: 700;
+    letter-spacing: -0.022em;
+    color: var(--ink);
+    margin-bottom: 5mm;
+    line-height: 1.12;
+  }
+  h2 .num {
+    color: var(--gold);
+    font-weight: 500;
+    margin-right: 5mm;
+  }
+  h3 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 3mm;
+    letter-spacing: -0.005em;
+  }
+  h4 {
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 2mm;
+    line-height: 1.3;
+  }
+  .lede {
+    font-size: 12pt;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    max-width: 160mm;
+    margin-bottom: 7mm;
+  }
+
+  p { margin-bottom: 4mm; color: var(--ink-soft); }
+  ul, ol { margin: 0 0 5mm 5mm; }
+  li { margin-bottom: 2.5mm; color: var(--ink-soft); line-height: 1.5; }
+  strong { color: var(--ink); }
+
+  .eyebrow {
+    font-size: 9pt;
+    color: var(--gold-deep);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 4mm;
+    font-weight: 600;
+  }
+
+  /* Grids */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7mm;
+    margin-top: 4mm;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5mm;
+    margin-top: 4mm;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 4mm;
+    margin-top: 4mm;
+  }
+
+  .card {
+    border: 0.5pt solid var(--line);
+    border-radius: 2mm;
+    padding: 6mm;
+    background: #FFFFFF;
+  }
+  .card.soft { background: var(--bg-soft); border-color: transparent; }
+  .card.dark { background: var(--bg-dark); color: #FFFFFF; border: none; }
+  .card.dark h3, .card.dark h4, .card.dark p, .card.dark li { color: #FFFFFF; }
+  .card.dark .stat { color: var(--gold); }
+
+  .stat {
+    font-size: 32pt;
+    font-weight: 800;
+    color: var(--gold-deep);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+  .stat.sm { font-size: 22pt; }
+  .stat-label {
+    font-size: 8.5pt;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 2.5mm;
+    line-height: 1.35;
+  }
+
+  /* Outcome rows (page 3) */
+  .outcome {
+    display: grid;
+    grid-template-columns: 18mm 1fr;
+    gap: 5mm;
+    padding: 4.5mm 0;
+    border-bottom: 0.5pt solid var(--line);
+    align-items: center;
+  }
+  .outcome:last-child { border-bottom: none; }
+  .outcome .letter {
+    font-size: 32pt;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-align: left;
+    font-variant-numeric: tabular-nums;
+  }
+  .outcome h4 {
+    font-size: 12pt;
+    margin-bottom: 1.5mm;
+  }
+  .outcome p { font-size: 10pt; margin: 0; line-height: 1.45; }
+
+  /* Block detail page (pages 4-10) */
+  .block-head {
+    display: flex;
+    align-items: baseline;
+    gap: 4mm;
+    margin-bottom: 4mm;
+  }
+  .block-head .tag {
+    display: inline-block;
+    background: var(--gold);
+    color: #FFFFFF;
+    font-size: 8.5pt;
+    font-weight: 700;
+    padding: 1.5mm 3mm;
+    letter-spacing: 0.1em;
+    border-radius: 1mm;
+    text-transform: uppercase;
+  }
+  .block-head .label {
+    font-size: 9pt;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .deliverables {
+    background: var(--bg-soft);
+    border-radius: 2mm;
+    padding: 6mm 7mm;
+    margin-top: 4mm;
+  }
+  .deliverables h4 {
+    font-size: 9.5pt;
+    color: var(--gold-deep);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 3mm;
+    font-weight: 700;
+  }
+  .deliverables ul {
+    margin: 0 0 0 4mm;
+    font-size: 10pt;
+  }
+  .deliverables li {
+    margin-bottom: 2mm;
+    line-height: 1.45;
+  }
+
+  /* Pull quote */
+  .pull {
+    border-left: 2pt solid var(--gold);
+    padding: 2mm 0 2mm 6mm;
+    margin: 6mm 0 2mm;
+    font-size: 12pt;
+    line-height: 1.4;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Steps (methodology) */
+  .steps {
+    counter-reset: step;
+    margin-top: 4mm;
+  }
+  .step {
+    display: grid;
+    grid-template-columns: 12mm 30mm 1fr;
+    gap: 4mm;
+    padding: 3.5mm 0;
+    border-bottom: 0.5pt solid var(--line);
+    align-items: baseline;
+  }
+  .step:last-child { border-bottom: none; }
+  .step::before {
+    counter-increment: step;
+    content: counter(step, decimal-leading-zero);
+    color: var(--gold);
+    font-weight: 800;
+    font-size: 18pt;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .step .when {
+    font-size: 9.5pt;
+    color: var(--gold-deep);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .step .what {
+    font-size: 10.5pt;
+    color: var(--ink);
+  }
+  .step .what strong {
+    display: block;
+    font-size: 11.5pt;
+    margin-bottom: 0.5mm;
+  }
+
+  /* Matrix list (operational model 2x2) */
+  .matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+    margin-top: 4mm;
+  }
+  .matrix .cell {
+    border: 0.5pt solid var(--line);
+    border-radius: 2mm;
+    padding: 5mm 6mm;
+  }
+  .matrix .cell h4 {
+    font-size: 11pt;
+    color: var(--gold-deep);
+    margin-bottom: 2.5mm;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .matrix .cell ul { font-size: 9.5pt; margin-left: 4mm; }
+  .matrix .cell li { margin-bottom: 1.5mm; line-height: 1.4; }
+
+  /* Footer */
+  .footer {
+    position: absolute;
+    bottom: 10mm;
+    left: 24mm;
+    right: 24mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8pt;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding-top: 3mm;
+    border-top: 0.5pt solid var(--line);
+  }
+
+  /* CTA page */
+  .cta {
+    background: var(--bg-dark);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cta .brand-bar { border-bottom-color: rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); }
+  .cta .brand-bar .logo { color: #FFFFFF; }
+  .cta h2 { color: #FFFFFF; font-size: 36pt; }
+  .cta h2 .accent { color: var(--gold); }
+  .cta .lede { color: rgba(255,255,255,0.78); font-size: 13pt; }
+
+  .cta-box {
+    border: 1pt solid rgba(212, 165, 116, 0.4);
+    border-radius: 3mm;
+    padding: 6mm;
+    margin-top: 5mm;
+  }
+  .cta-box h3 { color: var(--gold); margin-bottom: 3mm; font-size: 12pt; }
+  .cta-box .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 2.2mm 0;
+    border-bottom: 0.5pt solid rgba(255,255,255,0.1);
+    font-size: 10.5pt;
+  }
+  .cta-box .row:last-child { border-bottom: none; }
+  .cta-box .row .label { color: rgba(255,255,255,0.55); }
+  .cta-box .row .val { color: #FFFFFF; font-weight: 600; }
+
+  .guarantee {
+    background: rgba(212, 165, 116, 0.08);
+    border: 0.5pt solid var(--gold);
+    border-radius: 2mm;
+    padding: 5mm 6mm;
+    margin-top: 4mm;
+    font-size: 10.5pt;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.55;
+  }
+  .guarantee strong {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 2mm;
+    font-size: 9.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* Case (было/стало) */
+  .case {
+    background: rgba(255,255,255,0.05);
+    border: 0.5pt solid rgba(255,255,255,0.12);
+    border-radius: 2mm;
+    padding: 5mm;
+  }
+  .case .case-tag {
+    font-size: 8pt;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 2mm;
+    font-weight: 600;
+  }
+  .case .case-title {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 3mm;
+  }
+  .case .case-row {
+    display: grid;
+    grid-template-columns: 18mm 1fr;
+    gap: 2mm;
+    padding: 2mm 0;
+    font-size: 9.5pt;
+    border-top: 0.5pt solid rgba(255,255,255,0.1);
+    line-height: 1.4;
+  }
+  .case .case-row:first-of-type { border-top: none; }
+  .case .case-row .label {
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 8pt;
+    letter-spacing: 0.1em;
+    padding-top: 1mm;
+  }
+  .case .case-row .val { color: rgba(255,255,255,0.88); }
+
+  /* Block-page mini stat row */
+  .mini-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4mm;
+    margin-top: 5mm;
+  }
+  .mini-stats .ms {
+    background: var(--bg-soft);
+    border-radius: 2mm;
+    padding: 4mm 5mm;
+  }
+  .mini-stats .ms .num {
+    font-size: 22pt;
+    font-weight: 800;
+    color: var(--gold-deep);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+  .mini-stats .ms .lbl {
+    font-size: 8.5pt;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 2mm;
+  }
+
+  /* Avoid awkward breaks */
+  h2, h3, h4, .outcome, .step, .pull, .case, .deliverables, .matrix .cell, .mini-stats .ms { page-break-inside: avoid; }
+  h2 { page-break-after: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ============== PAGE 1: COVER ============== -->
+<section class="page cover">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>Category Atlas · 2026</span>
+  </div>
+
+  <div>
+    <h1>Category<br><span class="accent">Atlas.</span></h1>
+    <p class="sub">Полная карта рынка мягкой мебели и поролоновых изделий на Wildberries и Ozon — для фабрик, которые заходят на маркетплейс с промышленной точностью. Девять подкатегорий, 180 карточек, 14 статей расхода, три сценария на пять лет.</p>
+  </div>
+
+  <div class="meta">
+    <div>
+      <strong>650 000 ₽ · 9 недель</strong>
+      Полное исследование + 3 мес сопровождения
+    </div>
+    <div style="text-align: right;">
+      <strong>Discovery-звонок 60 минут</strong>
+      Бесплатно, без продажи
+    </div>
+  </div>
+</section>
+
+<!-- ============== PAGE 2: КЛИЕНТ И ЗАДАЧА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>02 · для кого</span>
+  </div>
+
+  <div class="eyebrow">Если у вас фабрика</div>
+  <h2><span class="num">01</span>Огромный рынок.<br>И ставка в десятки миллионов.</h2>
+  <p class="lede">Вы производите мягкую мебель, матрасы, подушки, бескаркасную мебель или поролоновые изделия. У вас линии, материалы, люди, склад. И вы хотите зайти на маркетплейс. Главный вопрос — не «как выставить карточку», а что именно производить, по какой цене ставить, как управлять логистикой и запасами. На кону партия материалов и операционный бюджет — десятки миллионов рублей.</p>
+
+  <div class="grid-3">
+    <div class="card soft">
+      <div class="stat">47 млрд ₽</div>
+      <div class="stat-label">Годовая выручка категории «ткань + поролон» на WB и Ozon</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">9</div>
+      <div class="stat-label">Подкатегорий: диваны, кресла, кровати, матрасы, подушки, пуфы, бескаркасная, наматрасники, органайзеры</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">73%</div>
+      <div class="stat-label">Фабрик, заходящих на WB без стратегии, теряют деньги в первый год</div>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 8mm;">Чем рискуют фабрики на старте</h3>
+  <ul>
+    <li><strong>Партия «на глаз».</strong> Запустили 5 SKU одновременно без понимания, какой из них драйвер. Через 3 месяца 80% бюджета лежит на складе мёртвым грузом — и за него платится хранение.</li>
+    <li><strong>Оптовая логика в retail-канале.</strong> На маркетплейсе другая экономика: комиссии WB, логистика туда-обратно, возвраты 25-40%. То, что работало в B2B, на WB съедает маржу.</li>
+    <li><strong>Не та цена.</strong> Заложили рентабельность как в опте — не учли рекламу, упаковку, обратную логистику. На дистанции 6 месяцев — убыток.</li>
+    <li><strong>Зашли в перегретую подкатегорию.</strong> Где пять фабрик уже делят 90% спроса и новичка пускают только ценой — ниже своей себестоимости.</li>
+  </ul>
+
+  <div class="pull">
+    Наша работа — чтобы фабрика не вложила десятки миллионов в категорию, которая не продаётся. А если не подходит — сказать до запуска линии, не после.
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>02</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 3: ЧТО ПОЛУЧИТЕ — 7 ИСХОДОВ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>03 · что вы получаете</span>
+  </div>
+
+  <div class="eyebrow">Результат на руки</div>
+  <h2><span class="num">02</span>Семь блоков.<br>От карты рынка — до сопровождения.</h2>
+  <p class="lede">Это не «отчёт ради отчёта». На финале у вас семь конкретных артефактов, на которых совет директоров фабрики принимает решение о запуске. Без воды на 200 страниц — конкретика, цифры, ответы.</p>
+
+  <div>
+    <div class="outcome">
+      <div class="letter">A</div>
+      <div>
+        <h4>Карта рынка</h4>
+        <p>Объём категории «ткань + поролон» на WB и Ozon. 9 подкатегорий, топ-20 брендов, топ-50 SKU, ценовая карта, сезонность, гео. Ёмкость и динамика по каждой подкатегории.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">B</div>
+      <div>
+        <h4>Полная стоимость</h4>
+        <p>Юнит-экономика на ОСНО для 8-10 типов изделий. 14 статей расхода — от ткани и поролона до возвратов и налогов. 3 сценария на 12 месяцев, 5-летняя модель с NPV.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">C</div>
+      <div>
+        <h4>Конкурентная разведка</h4>
+        <p>180 карточек топ-20 в каждой из 9 подкатегорий. Reverse-engineering: материалы, конструкция, упаковка. Контент-разрывы и возможности отстройки.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">D</div>
+      <div>
+        <h4>Стратегия входа</h4>
+        <p>Категорийная матрица 5-10 SKU с приоритизацией. Позиционирование, визуальная отстройка, SEO-ядро 50-100 ключей, логистика, бюджет на рекламу.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">E</div>
+      <div>
+        <h4>Операционная модель</h4>
+        <p>Карта поставок: ткань, поролон, фурнитура (РФ / Китай / Беларусь). Объёмы первой закупки, складская стратегия, HR-план с должностными инструкциями.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">F</div>
+      <div>
+        <h4>Уроки и кейсы</h4>
+        <p>10+ кейсов «что работает и не работает» в категории мягкой мебели. Разбор провалов с цифрами потерь, успехи с моделью повторения, чек-листы «красных флагов».</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="letter">G</div>
+      <div>
+        <h4>Сопровождение 3 месяца</h4>
+        <p>9 еженедельных zoom с основателем Proxima, Telegram-чат с командой, 2 выезда (фабрика + подрядчики), QBR через 90 дней. Без этого отчёт не внедрится.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>03</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 4: БЛОК A · КАРТА РЫНКА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>04 · блок A</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок A</span>
+    <span class="label">Карта рынка · Market intelligence</span>
+  </div>
+  <h2><span class="num">03</span>Где деньги.<br>И где ловушки.</h2>
+  <p class="lede">Сначала разбираем всю категорию «ткань + поролон» на WB и Ozon. Девять подкатегорий — от диванов до органайзеров для хранения. По каждой: объём, динамика, топ-бренды, цены, сезонность, гео. Это каркас, на котором держатся все остальные блоки.</p>
+
+  <div class="grid-2">
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что входит</h3>
+      <ul style="font-size: 10pt;">
+        <li>Объём категории за 12 месяцев: выручка, штуки, средний чек — по WB и Ozon раздельно</li>
+        <li>Темп роста YoY по 9 подкатегориям: где растёт, где стагнирует, где падает</li>
+        <li>Топ-20 брендов и топ-50 SKU в каждой подкатегории с выручкой и долей рынка</li>
+        <li>Ценовая карта: в каких чеках 80% спроса, где есть пространство для маржи</li>
+        <li>Сезонность 12 месяцев: пики, провалы, оптимальные месяцы отгрузки</li>
+        <li>Гео-карта: где основной покупатель, под какие регионы складировать</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 3mm;">Подкатегории в исследовании</h3>
+      <ul style="font-size: 10pt;">
+        <li>Диваны (прямые, угловые, модульные)</li>
+        <li>Кресла и пуфы</li>
+        <li>Кровати с мягкой обивкой</li>
+        <li>Матрасы и наматрасники</li>
+        <li>Подушки декоративные и ортопедические</li>
+        <li>Бескаркасная мебель (бин-бэги, кресла-груши)</li>
+        <li>Мягкие органайзеры для хранения</li>
+        <li>Детские мягкие модули и игровые</li>
+        <li>Мебельные компоненты (на продажу другим селлерам)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mini-stats">
+    <div class="ms">
+      <div class="num">47 млрд ₽</div>
+      <div class="lbl">Объём категории, год</div>
+    </div>
+    <div class="ms">
+      <div class="num">180 SKU</div>
+      <div class="lbl">В топе разобрано</div>
+    </div>
+    <div class="ms">
+      <div class="num">12 мес</div>
+      <div class="lbl">Сезонности по каждой</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>04</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 5: БЛОК B · ПОЛНАЯ СТОИМОСТЬ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>05 · блок B</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок B</span>
+    <span class="label">Полная стоимость · Production-to-marketplace P&L</span>
+  </div>
+  <h2><span class="num">04</span>14 статей расхода.<br>От ткани до возвратов.</h2>
+  <p class="lede">Для 8-10 типов изделий считаем юнит-экономику на основной системе налогообложения. Не «прибыль в мечтах», а честный расчёт: что вы тратите на каждом этапе — от закупки ткани до возврата от покупателя. Если на ОСНО не сходится — товар не переживёт масштабирование.</p>
+
+  <div class="grid-2">
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что входит в расчёт</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Материалы:</strong> ткань, поролон, фурнитура, нитки, наполнители</li>
+        <li><strong>Производство:</strong> крой, шитьё, сборка, контроль качества, упаковка в гофроящик</li>
+        <li><strong>Маркировка:</strong> Честный ЗНАК, штрихкоды, этикетки WB/Ozon</li>
+        <li><strong>Логистика до склада:</strong> от фабрики до склада маркетплейса</li>
+        <li><strong>Хранение:</strong> FBO-склад WB, тарифы за м³/день</li>
+        <li><strong>Комиссия маркетплейса:</strong> 15-25% в зависимости от категории</li>
+        <li><strong>Last-mile:</strong> доставка до покупателя</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что часто забывают</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Возвраты:</strong> в мягкой мебели 25-40%. Обратная логистика + переупаковка + потеря товарного вида</li>
+        <li><strong>Брак:</strong> 3-7% производственного + 1-3% транспортного</li>
+        <li><strong>Реклама:</strong> ДРР 8-18% от выручки в первый год</li>
+        <li><strong>Промо:</strong> скидки WB, акции, участие в распродажах</li>
+        <li><strong>Налоги (ОСНО):</strong> НДС 20% + налог на прибыль 20%</li>
+        <li><strong>Кассовые разрывы:</strong> задержки выплат WB 14-30 дней</li>
+        <li><strong>Скрытые расходы:</strong> реквизиты, контент, перефотосессии, доработки карточек</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="deliverables">
+    <h4>Что получаете на руки</h4>
+    <div class="grid-2" style="font-size: 10pt;">
+      <ul>
+        <li>Excel-модель юнит-экономики по 8-10 типам изделий</li>
+        <li>3 сценария: conservative / base / optimistic</li>
+      </ul>
+      <ul>
+        <li>P&L на 12 месяцев и на 5 лет с NPV</li>
+        <li>Сравнение маржинальности с топ-3 конкурентами</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pull">
+    Если цифры не сходятся на ОСНО — товар не жизнеспособен при масштабировании. Лучше узнать это до запуска линии, а не после первой партии.
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>05</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 6: БЛОК C · КОНКУРЕНТНАЯ РАЗВЕДКА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>06 · блок C</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок C</span>
+    <span class="label">Конкурентная разведка · Competitive intelligence</span>
+  </div>
+  <h2><span class="num">05</span>180 карточек.<br>До каждого шва.</h2>
+  <p class="lede">Топ-20 карточек в каждой из 9 подкатегорий разбираем до деталей. Не «что они делают», а «как именно»: какие материалы, как сшито, как упаковано, какие отзывы, какая динамика. И главное — где их слабые места, которые можно занять.</p>
+
+  <div class="grid-2">
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что разбираем</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Визуал:</strong> фото, инфографика, видео в карточке. Что работает, что слабо</li>
+        <li><strong>УТП и оффер:</strong> на что цепляются покупатели, какие обещания</li>
+        <li><strong>Цены и динамика:</strong> история цен за 12 мес, скидки, акции</li>
+        <li><strong>Рейтинги и отзывы:</strong> средний балл, объём, скорость накопления</li>
+        <li><strong>Reverse-engineering:</strong> что внутри, какие материалы, как устроено</li>
+        <li><strong>ABC/XYZ-классификация топ-50 SKU</strong> конкурентов</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что ищем</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Контент-разрывы:</strong> где конкуренты слабы в визуале или описании</li>
+        <li><strong>Материальные разрывы:</strong> где используют дешёвые материалы, можно отстроиться качеством</li>
+        <li><strong>Ценовые разрывы:</strong> где есть «зажатый» сегмент без крупных игроков</li>
+        <li><strong>Жалобы покупателей:</strong> типовые проблемы = возможности для вашего продукта</li>
+        <li><strong>Слабые места в логистике:</strong> где долго едет, где возвраты, где упаковка fails</li>
+        <li><strong>Окна возможностей:</strong> подкатегории, где топ-10 меняется за 6 мес (значит, новичка пустят)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mini-stats">
+    <div class="ms">
+      <div class="num">180</div>
+      <div class="lbl">Карточек разобрано</div>
+    </div>
+    <div class="ms">
+      <div class="num">9</div>
+      <div class="lbl">Подкатегорий охвачено</div>
+    </div>
+    <div class="ms">
+      <div class="num">50</div>
+      <div class="lbl">SKU в ABC-матрице</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>06</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 7: БЛОК D · СТРАТЕГИЯ ВХОДА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>07 · блок D</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок D</span>
+    <span class="label">Стратегия входа · Go-to-market</span>
+  </div>
+  <h2><span class="num">06</span>Что, как,<br>в каком порядке.</h2>
+  <p class="lede">Получив карту рынка и зная сильные стороны фабрики (ваши мощности, материалы, компетенции), выходим к конкретному плану запуска. 5-10 SKU в матрице: флагман, драйвер продаж, допродажа. С логистикой, SEO и бюджетом на рекламу по периодам.</p>
+
+  <div class="deliverables">
+    <h4>Что получаете на руки</h4>
+    <div class="grid-2" style="font-size: 10pt;">
+      <ul>
+        <li><strong>Позиционирование фабрики:</strong> чем выделиться на фоне топов</li>
+        <li><strong>Категорийная матрица 5-10 SKU:</strong> флагман / драйвер / допродажа, с приоритизацией запуска</li>
+        <li><strong>Визуальная отстройка:</strong> концепции фото, инфографики, упаковки</li>
+      </ul>
+      <ul>
+        <li><strong>SEO-ядро:</strong> 50-100 ключей по категориям, оценка CPO</li>
+        <li><strong>Логистика:</strong> FBO/FBS, склады, объёмы, темпы поставок</li>
+        <li><strong>Бюджет на рекламу:</strong> прогноз ДРР по месяцам, точки масштабирования</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 7mm; margin-bottom: 3mm;">Логика матрицы запуска</h3>
+  <div class="grid-3">
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Флагман</h4>
+      <p style="font-size: 9.5pt; margin: 0;">1-2 SKU с самой высокой маржой и сильным УТП. Долго живут, тянут узнаваемость бренда.</p>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Драйвер</h4>
+      <p style="font-size: 9.5pt; margin: 0;">2-3 SKU с высоким оборотом и средней маржой. Приводят трафик, знакомят с брендом.</p>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Допродажа</h4>
+      <p style="font-size: 9.5pt; margin: 0;">2-5 SKU, которые докупают к флагману/драйверу. Подушки к диванам, пуфики к креслам.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>07</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 8: БЛОК E · ОПЕРАЦИОННАЯ МОДЕЛЬ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>08 · блок E</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок E</span>
+    <span class="label">Операционная модель · Operations</span>
+  </div>
+  <h2><span class="num">07</span>Кто, откуда,<br>как много.</h2>
+  <p class="lede">Стратегия без операционки — это слайды. Мы прописываем всю цепочку: откуда материалы, какие объёмы первой закупки, на каких складах, кто в команде клиента нужен. С конкретными цифрами и должностными инструкциями — чтобы после отчёта можно было стартовать в течение недели.</p>
+
+  <div class="matrix">
+    <div class="cell">
+      <h4>Карта поставок</h4>
+      <ul>
+        <li><strong>Ткань:</strong> РФ (Тверь, Иваново) / Китай / Беларусь</li>
+        <li><strong>Поролон:</strong> РФ (Екатеринбург, Дзержинск) / импорт</li>
+        <li><strong>Фурнитура:</strong> ноги, механизмы, молнии, застёжки</li>
+        <li><strong>Каркасы и ДСП/ДВП</strong> при необходимости</li>
+        <li>По каждому: 3-5 поставщиков, цены, MOQ, сроки</li>
+      </ul>
+    </div>
+    <div class="cell">
+      <h4>Объёмы первой закупки</h4>
+      <ul>
+        <li>По каждому SKU из матрицы (5-10 шт)</li>
+        <li>Учёт min партий на производство</li>
+        <li>Стратегия пополления: раз в 2 нед / раз в мес</li>
+        <li>Страховой запас на складе маркетплейса</li>
+        <li>Бюджет на первую партию — общий и по SKU</li>
+      </ul>
+    </div>
+    <div class="cell">
+      <h4>Складская стратегия</h4>
+      <ul>
+        <li>FBO-склад WB: регионы, объёмы</li>
+        <li>Свой склад / 3PL — что и когда</li>
+        <li>FBS для крупных/дорогих SKU</li>
+        <li>Тарифы хранения, обработка, маркировка</li>
+        <li>План на пиковые месяцы (ноябрь-декабрь)</li>
+      </ul>
+    </div>
+    <div class="cell">
+      <h4>HR-план</h4>
+      <ul>
+        <li>Контент-менеджер (фото, видео, карточки)</li>
+        <li>Аккаунт-менеджер WB/Ozon (операционка)</li>
+        <li>Маркетолог / таргетолог (реклама, ДРР)</li>
+        <li>Должностные инструкции, KPI, оклады</li>
+        <li>Что делегировать Proxima, что in-house</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>08</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 9: БЛОК F · УРОКИ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>09 · блок F</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок F</span>
+    <span class="label">Уроки и кейсы · Lessons learned</span>
+  </div>
+  <h2><span class="num">08</span>10+ кейсов.<br>Что работает. Что нет.</h2>
+  <p class="lede">За годы работы у Proxima накопилась библиотека кейсов в категории мягкой мебели. Мы делимся выводами: 10+ кейсов с цифрами, разбор провалов и успехов, типовые ошибки мебельных фабрик на маркетплейсах. Это знание, которое обычно стоит миллионов «сливов» — вы получаете его в комплекте.</p>
+
+  <div class="grid-3">
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Разбор провалов</h4>
+      <p style="font-size: 9.5pt; margin-bottom: 2mm;">Кейсы с конкретными цифрами потерь:</p>
+      <ul style="font-size: 9pt; margin-left: 4mm;">
+        <li>Пересток на 18 млн ₽ — запустили 6 SKU вместо 2</li>
+        <li>Не тот размер — 70% возвратов из-за габаритов</li>
+        <li>Логистика в одну сторону — забыли посчитать возвратную</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Разбор успехов</h4>
+      <p style="font-size: 9.5pt; margin-bottom: 2mm;">Что сработало и как повторить:</p>
+      <ul style="font-size: 9pt; margin-left: 4mm;">
+        <li>5-кратный рост на нишевом диване за 4 мес</li>
+        <li>Matrix-запуск: пуф + кресло + подушка = LTV ×3</li>
+        <li>Вход в подкатегорию без топ-3 за 60 дней</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Чек-листы красных флагов</h4>
+      <p style="font-size: 9.5pt; margin-bottom: 2mm;">Для вашей команды:</p>
+      <ul style="font-size: 9pt; margin-left: 4mm;">
+        <li>«Не запускать SKU если…» — 12 критериев</li>
+        <li>«Остановить партию если…» — 7 триггеров</li>
+        <li>«Пересмотреть цену если…» — 5 сигналов</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pull">
+    Знание, которое обычно стоит миллионов «сливов». Вы получаете его в комплекте с исследованием — как бонус, который может спасти следующий десяток миллионов.
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>09</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 10: БЛОК G · СОПРОВОЖДЕНИЕ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>10 · блок G</span>
+  </div>
+
+  <div class="block-head">
+    <span class="tag">Блок G</span>
+    <span class="label">Сопровождение · 3 месяца после отчёта</span>
+  </div>
+  <h2><span class="num">09</span>Отчёт — половина дела.<br>Вторая половина — внедрение.</h2>
+  <p class="lede">После доставки документов мы остаёмся рядом. Без этого команда клиента часто застревает на «все поняли, но ничего не сделали». Личный контакт с основателем Proxima, еженедельные разборы,Telegram-чат для операционных вопросов, два выезда и квартальный обзор результатов.</p>
+
+  <div class="grid-2">
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что входит в сопровождение</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>9 еженедельных zoom-сессий</strong> с основателем Proxima, по 60 минут. Разбор прогресса, корректировки, вопросы</li>
+        <li><strong>Telegram-чат с командой</strong> Proxima. Бизнес-часы, ответ в течение 4 часов</li>
+        <li><strong>1 выезд на фабрику клиента.</strong> Личное знакомство с производством, аудит линий</li>
+        <li><strong>1 выезд к ключевым подрядчикам.</strong> Ткань / поролон / упаковка — помощь в переговорах</li>
+        <li><strong>QBR через 90 дней.</strong> Подведение итогов, корректировка стратегии на следующий квартал</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-bottom: 3mm;">Что это даёт</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Скорость запуска:</strong> первый SKU на маркетплейсе за 6-8 недель после отчёта, а не за 6 месяцев</li>
+        <li><strong>Решение «а что если»:</strong> оперативный ответ, когда реальность отличается от плана</li>
+        <li><strong>Переговорная сила:</strong> мы поможем выбить лучшие условия у поставщиков и WB</li>
+        <li><strong>Обучение команды:</strong> ваши люди за 3 месяца начинают работать самостоятельно</li>
+        <li><strong>Мост к Enterprise retainer:</strong> если пойдёт хорошо — обсуждаем долгосрочное ведение</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mini-stats">
+    <div class="ms">
+      <div class="num">9</div>
+      <div class="lbl">Zoom с основателем</div>
+    </div>
+    <div class="ms">
+      <div class="num">3 мес</div>
+      <div class="lbl">Telegram-чат</div>
+    </div>
+    <div class="ms">
+      <div class="num">2</div>
+      <div class="lbl">Выезда</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>10</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 11: МЕТОДОЛОГИЯ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>11 · как работаем</span>
+  </div>
+
+  <div class="eyebrow">Прозрачно, без сюрпризов</div>
+  <h2><span class="num">10</span>9 недель.<br>10 этапов. 150 часов.</h2>
+  <p class="lede">Чёткий процесс от первого звонка до финального отчёта. На каждом этапе понимаете, что происходит, кто отвечает и когда получите артефакт. Две точки контроля: midpoint в конце 4-й недели и финальная презентация в конце 8-й.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="when">Неделя 1</div>
+      <div class="what"><strong>Discovery + NDA + предоплата 50%</strong>Звонок с советом директоров фабрики. Уточняем производственные мощности, цели, бюджет. Подписание NDA, договор, старт.</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 1-2</div>
+      <div class="what"><strong>Каркас категории</strong>Сбор статистики по 9 подкатегориям. Формируем карту рынка (блок A) и проверяем гипотезы фабрики о въходных категориях.</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 2-3</div>
+      <div class="what"><strong>Конкурентная разведка</strong>Парсинг 180 карточек топ-20 × 9 подкатегорий. Reverse-engineering материалов, разбор отзывов (блок C).</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 3-4</div>
+      <div class="what"><strong>Финансовая модель</strong>Юнит-экономика × 8-10 типов изделий, P&L на 5 лет, 3 сценария (блок B).</div>
+    </div>
+    <div class="step">
+      <div class="when">Неделя 5</div>
+      <div class="what"><strong>Midpoint review</strong>Звонок с фабрикой: показываем черновики A/B/C. Уточняем гипотезы, ценовые сегменты, материалы.</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 5-6</div>
+      <div class="what"><strong>Стратегия входа</strong>GTM, категорийная матрица 5-10 SKU, SEO-ядро, визуальная отстройка (блок D).</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 6-7</div>
+      <div class="what"><strong>Операционная модель</strong>Карта поставок, складская стратегия, HR-план с должностными инструкциями (блок E).</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 7-8</div>
+      <div class="what"><strong>Сборка уроков</strong>10+ кейсов, чек-листы, «красные флаги» (блок F). Готовим финальную презентацию.</div>
+    </div>
+    <div class="step">
+      <div class="when">Неделя 8</div>
+      <div class="what"><strong>Финальный отчёт</strong>Доставка PDF + Excel-моделей + презентации для совета директоров. Постоплата 50%.</div>
+    </div>
+    <div class="step">
+      <div class="when">Недели 9-12+</div>
+      <div class="what"><strong>Сопровождение</strong>Старт блока G: еженедельные zoom, Telegram, 2 выезда, QBR через 90 дней.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>11</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 12: ГАРАНТИЯ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>12 · гарантия</span>
+  </div>
+
+  <div class="eyebrow">Гарантия Proxima</div>
+  <h2><span class="num">11</span>«Не входить» —<br>тоже результат.<br>Бесплатно.</h2>
+  <p class="lede">Ставка фабрики на маркетплейс — десятки миллионов. Партия материалов, логистика, склад, реклама, упаковка. Наша работа — чтобы вы не слили бюджет на категорию, которая не продаётся. А если не подходит — сказать до закупки, не после. И бесплатно разобрать соседнюю.</p>
+
+  <div class="deliverables">
+    <h4>Что значит гарантия</h4>
+    <ul>
+      <li><strong>Если финальный вердикт — «не входить»:</strong> мы бесплатно делаем разбор 2-3 смежных подкатегорий. Возможно, входить надо не в диваны, а в пуфы — найдём где.</li>
+      <li><strong>Если вердикт «входить с условиями»:</strong> помогаем скорректировать матрицу до того, как подписан договор с подрядчиками.</li>
+      <li><strong>Если вердикт «входить»:</strong> сопровождаем реализацию 3 месяца. Без доплат — это входит в цену.</li>
+    </ul>
+  </div>
+
+  <div class="pull">
+    Зарабатываем на результате, не на объёме. Один несчастный клиент фабричного масштаба стоит дороже, чем 10 довольных селлеров-одиночек.
+  </div>
+
+  <h3 style="margin-top: 7mm; margin-bottom: 3mm;">Почему мы можем это обещать</h3>
+  <ul>
+    <li>Proxima специализируется на WB и Ozon — это не «дополнительная услуга» в списке</li>
+    <li>У нас собственная аналитическая платформа и команда из 9 менеджеров</li>
+    <li>Мы работали с 13 клиентами в смежных категориях и видели достаточно, чтобы неpromise то, что не сможем сделать</li>
+  </ul>
+
+  <div class="footer">
+    <span>Proxima · Category Atlas</span>
+    <span>12</span>
+  </div>
+</section>
+
+<!-- ============== PAGE 13: КЕЙСЫ ============== -->
+<section class="page cta">
+  <div class="brand-bar">
+    <span class="logo" style="color: #FFFFFF;">PROXIMA<span class="dot">.</span></span>
+    <span style="color: rgba(255,255,255,0.55);">13 · кейсы из практики</span>
+  </div>
+
+  <div>
+    <div class="eyebrow" style="color: var(--gold);">Структура кейсов</div>
+    <h2 style="font-size: 30pt; margin-bottom: 4mm;">Что было у фабрик <span class="accent">до и после.</span></h2>
+    <p class="lede" style="margin-bottom: 6mm;">Конкретные кейсы с числами — по запросу, после соглашения о конфиденциальности. Ниже — три примера формата работы. Каждый кейс разворачивается в 4-5 страниц с P&L, фото «до/после», и разбором решающих решений.</p>
+
+    <div class="grid-3">
+      <div class="case">
+        <div class="case-tag">Кейс 1 · матрасы</div>
+        <div class="case-title">[Производитель ортопедических матрасов, Урал]</div>
+        <div class="case-row"><span class="label">Было</span><span class="val">[сила B2B-канала, пытались выйти на WB 2 раза, обе попытки убыточные]</span></div>
+        <div class="case-row"><span class="label">Гипотеза</span><span class="val">[матрасы для детских кроватей — underserved ниша]</span></div>
+        <div class="case-row"><span class="label">Вердикт</span><span class="val">[go с 3 SKU, не 12 как планировали]</span></div>
+        <div class="case-row"><span class="label">Результат</span><span class="val">[через N мес — выручка, маржа, ROI]</span></div>
+      </div>
+      <div class="case">
+        <div class="case-tag">Кейс 2 · бескаркасная мебель</div>
+        <div class="case-title">[Фабрика кресел-груш, Москва]</div>
+        <div class="case-row"><span class="label">Было</span><span class="val">[сильное производство, но не понимали, какой размер/цвет запускать]</span></div>
+        <div class="case-row"><span class="label">Гипотеза</span><span class="val">[крупногабаритные бин-бэги премиум-сегмента]</span></div>
+        <div class="case-row"><span class="label">Вердикт</span><span class="val">[go + матрица 4 SKU: 2 драйвера + 2 флагмана]</span></div>
+        <div class="case-row"><span class="label">Результат</span><span class="val">[через N мес — вход в топ-10 категории]</span></div>
+      </div>
+      <div class="case">
+        <div class="case-tag">Кейс 3 · мягкая мебель</div>
+        <div class="case-title">[Производитель мягких диванов, Красноярск]</div>
+        <div class="case-row"><span class="label">Было</span><span class="val">[сеть региональных шоурумов, хотели национальный WB-масштаб]</span></div>
+        <div class="case-row"><span class="label">Гипотеза</span><span class="val">[угловые диваны средне-ценового сегмента]</span></div>
+        <div class="case-row"><span class="label">Вердикт</span><span class="val">[no-go — перегрето, но ортопедические пуфы — go]</span></div>
+        <div class="case-row"><span class="label">Результат</span><span class="val">[сэкономили N млн ₽ на перестоке]</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="pull" style="color: #FFFFFF; border-color: var(--gold); margin-top: 8mm;">
+      Каждый кейс — это 5-7 страниц P&L, фотографии «до и после», разбор решающих решений. Запросите полный портфель под NDA — пришлю в день обращения.
+    </div>
+  </div>
+</section>
+
+<!-- ============== PAGE 14: CTA ============== -->
+<section class="page cta">
+  <div class="brand-bar">
+    <span class="logo" style="color: #FFFFFF;">PROXIMA<span class="dot">.</span></span>
+    <span style="color: rgba(255,255,255,0.55);">14 · следующий шаг</span>
+  </div>
+
+  <div>
+    <div class="eyebrow" style="color: var(--gold);">Discovery-звонок</div>
+    <h2>60 минут,<br><span class="accent">чтобы понять — наше ли это.</span></h2>
+    <p class="lede">Бесплатно, без продажи. Разбираем вашу фабрику, производственные мощности, цели выхода на маркетплейс, бюджет и сроки. По итогам — честный ответ: подойдёт ли Category Atlas вашей задаче, или вам нужно другое решение (возможно, не у нас).</p>
+
+    <div class="cta-box">
+      <h3>Что разберём за 60 минут</h3>
+      <div class="row"><span class="label">Ваше производство</span><span class="val">что производите, мощности, материалы</span></div>
+      <div class="row"><span class="label">Опыт на маркетплейсах</span><span class="val">были попытки / с нуля / действующие аккаунты</span></div>
+      <div class="row"><span class="label">Бюджет и горизонт</span><span class="val">сколько готовы вложить, на какой срок</span></div>
+      <div class="row"><span class="label">Цели</span><span class="val">выручка, доля рынка, диверсификация канала</span></div>
+      <div class="row"><span class="label">Что получите</span><span class="val">рекомендацию — подходит ли Atlas вашей задаче</span></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="grid-2" style="margin-top: 6mm;">
+      <div>
+        <h3 style="color: var(--gold); font-size: 11pt; margin-bottom: 2mm;">Telegram</h3>
+        <p style="font-size: 13pt; color: #FFFFFF; font-weight: 600; margin: 0;">@mike_proxima</p>
+        <p style="font-size: 9.5pt; color: rgba(255,255,255,0.6); margin-top: 1mm;">Основатель Proxima. Ответ в течение 4 часов в бизнес-часы.</p>
+      </div>
+      <div>
+        <h3 style="color: var(--gold); font-size: 11pt; margin-bottom: 2mm;">Календарь</h3>
+        <p style="font-size: 13pt; color: #FFFFFF; font-weight: 600; margin: 0;">calendly.com/proxima-atlas</p>
+        <p style="font-size: 9.5pt; color: rgba(255,255,255,0.6); margin-top: 1mm;">Выберите удобный слот: 60 минут, zoom или оффлайн в Москве.</p>
+      </div>
+    </div>
+
+    <div class="guarantee">
+      <strong>Без продажи</strong>
+      На звонке разберём вашу ситуацию и скажем — поможем мы или нет. Если нет — подскажем, к кому обратиться. Зарабатываем на результате, а не на количестве клиентов.
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

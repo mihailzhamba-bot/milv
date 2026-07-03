@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adri's Tree - Коммерческое предложение · Proxima</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #0E0E0E; color: #ECECEC;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11pt; line-height: 1.55;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 210mm; height: 297mm; padding: 22mm 20mm; page-break-after: always; position: relative; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  .label { font-size: 8pt; font-weight: 600; letter-spacing: 2.5pt; text-transform: uppercase; color: #777; }
+  .label.accent { color: #B8956A; }
+  h1 { font-size: 42pt; font-weight: 700; letter-spacing: -1.5pt; line-height: 1; color: #ECECEC; }
+  h2 { font-size: 26pt; font-weight: 600; letter-spacing: -0.6pt; line-height: 1.1; margin-bottom: 6mm; color: #ECECEC; }
+  h2 .light { font-weight: 300; color: #888; }
+  h3 { font-size: 14pt; font-weight: 600; color: #ECECEC; margin-bottom: 4mm; letter-spacing: -0.2pt; }
+  p { color: #B8B8B8; font-size: 10.5pt; line-height: 1.7; margin-bottom: 4mm; }
+  p.lede { font-size: 13pt; color: #ECECEC; line-height: 1.55; font-weight: 400; margin-bottom: 8mm; }
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
+
+  .cover { padding: 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover-top { padding: 22mm 20mm 0; display: flex; justify-content: space-between; align-items: flex-start; }
+  .cover-mark { font-family: 'Georgia', serif; font-size: 14pt; font-style: italic; color: #B8956A; letter-spacing: 1pt; }
+  .cover-meta { text-align: right; font-size: 8pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; line-height: 1.8; }
+  .cover-center { padding: 0 20mm; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+  .cover-pre-title { font-size: 9pt; letter-spacing: 3pt; text-transform: uppercase; color: #B8956A; margin-bottom: 12mm; font-weight: 600; }
+  .cover-title { font-size: 64pt; font-weight: 700; letter-spacing: -2.5pt; line-height: 0.95; color: #ECECEC; margin-bottom: 10mm; }
+  .cover-subtitle { font-family: 'Georgia', serif; font-style: italic; font-size: 16pt; color: #888; line-height: 1.4; max-width: 140mm; font-weight: 400; }
+  .cover-rule { height: 1px; background: #2A2A2A; margin: 0 20mm; }
+  .cover-bottom { padding: 10mm 20mm 22mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  .cover-bottom-item .lbl { font-size: 7.5pt; letter-spacing: 2pt; text-transform: uppercase; color: #555; margin-bottom: 2mm; }
+  .cover-bottom-item .val { font-size: 10pt; color: #ECECEC; font-weight: 500; }
+
+  .page-head { position: absolute; top: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: #555; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .page-head::after { content: ''; position: absolute; bottom: -4mm; left: 0; right: 0; height: 1px; background: #2A2A2A; }
+  .page-foot { position: absolute; bottom: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: #555; letter-spacing: 1pt; }
+  .page-foot-num { font-family: 'Georgia', serif; font-style: italic; color: #B8956A; font-size: 10pt; }
+
+  /* HERO OFFER */
+  .hero-offer { background: #1A1A1A; border-top: 1px solid #B8956A; border-bottom: 1px solid #B8956A; padding: 14mm 12mm; margin: 8mm 0; text-align: center; }
+  .hero-label { font-size: 8pt; letter-spacing: 3pt; text-transform: uppercase; color: #B8956A; font-weight: 600; margin-bottom: 4mm; }
+  .hero-price { font-family: 'Helvetica Neue', sans-serif; font-size: 52pt; font-weight: 700; letter-spacing: -2pt; color: #ECECEC; line-height: 1; margin-bottom: 4mm; }
+  .hero-price .unit { font-size: 16pt; color: #777; font-weight: 400; margin-left: 6px; }
+  .hero-tagline { font-family: 'Georgia', serif; font-style: italic; font-size: 14pt; color: #B8956A; line-height: 1.45; margin-top: 4mm; }
+  .hero-equation { display: flex; justify-content: center; gap: 6mm; margin-top: 8mm; padding-top: 8mm; border-top: 1px solid #2A2A2A; font-family: 'Georgia', serif; font-style: italic; color: #888; font-size: 11pt; }
+  .hero-equation strong { color: #B8956A; font-weight: 600; }
+
+  /* ROI TABLE */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 10pt; margin: 5mm 0; }
+  .data-table th { text-align: left; padding: 3mm 4mm; font-size: 8pt; font-weight: 600; color: #777; text-transform: uppercase; letter-spacing: 1.2pt; border-bottom: 1px solid #2A2A2A; border-top: 1px solid #2A2A2A; }
+  .data-table th.r { text-align: right; }
+  .data-table td { padding: 3mm 4mm; border-bottom: 1px solid #1C1C1C; color: #C8C8C8; font-variant-numeric: tabular-nums; }
+  .data-table td.r { text-align: right; }
+  .data-table td.strong { color: #ECECEC; font-weight: 600; }
+  .data-table td.accent { color: #B8956A; font-weight: 500; }
+  .data-table td.good { color: #6FAF7A; font-weight: 600; }
+  .data-table tr.total td { border-top: 1px solid #2A2A2A; border-bottom: none; padding-top: 4mm; color: #ECECEC; font-weight: 700; }
+
+  /* GUARANTEE BLOCK */
+  .guarantee { background: #1A1A1A; border-left: 3px solid #B8956A; padding: 8mm 10mm; margin: 8mm 0; }
+  .guarantee-label { font-size: 8pt; letter-spacing: 2.5pt; text-transform: uppercase; color: #B8956A; font-weight: 600; margin-bottom: 4mm; }
+  .guarantee-title { font-size: 18pt; font-weight: 600; color: #ECECEC; line-height: 1.25; margin-bottom: 4mm; letter-spacing: -0.3pt; }
+  .guarantee-body { font-size: 10pt; color: #B0B0B0; line-height: 1.65; }
+  .guarantee-body em { font-family: 'Georgia', serif; font-style: italic; color: #B8956A; }
+
+  /* PACKAGES */
+  .packages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 8mm 0; border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+  .pkg { padding: 7mm 6mm; border-right: 1px solid #2A2A2A; position: relative; }
+  .pkg:last-child { border-right: none; }
+  .pkg.featured { background: #1A1A1A; }
+  .pkg.featured::before { content: 'РЕКОМЕНДУЕМ'; position: absolute; top: 0; left: 50%; transform: translateX(-50%); background: #B8956A; color: #0E0E0E; font-size: 7pt; letter-spacing: 1.5pt; font-weight: 700; padding: 1.5mm 4mm; }
+  .pkg-name { font-size: 12pt; font-weight: 600; color: #ECECEC; margin-bottom: 2mm; margin-top: 4mm; letter-spacing: -0.2pt; }
+  .pkg.featured .pkg-name { color: #B8956A; }
+  .pkg-term { font-size: 8pt; color: #777; letter-spacing: 1pt; text-transform: uppercase; margin-bottom: 6mm; }
+  .pkg-price { font-size: 26pt; font-weight: 700; color: #ECECEC; letter-spacing: -1pt; line-height: 1; margin-bottom: 1mm; font-variant-numeric: tabular-nums; }
+  .pkg-price .unit { font-size: 11pt; color: #777; font-weight: 400; margin-left: 3px; }
+  .pkg-desc { font-size: 9pt; color: #888; line-height: 1.5; margin-top: 5mm; }
+  .pkg-desc ul { list-style: none; padding: 0; margin: 3mm 0 0 0; }
+  .pkg-desc li { padding: 1mm 0; color: #A8A8A8; font-size: 8.5pt; line-height: 1.4; }
+  .pkg-desc li::before { content: '— '; color: #B8956A; margin-right: 2mm; }
+
+  /* CLOSING */
+  .closing { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; height: 100%; }
+  .closing-mark { font-family: 'Georgia', serif; font-style: italic; color: #B8956A; font-size: 14pt; margin-bottom: 8mm; }
+  .closing-title { font-size: 36pt; font-weight: 600; letter-spacing: -1pt; line-height: 1.1; color: #ECECEC; margin-bottom: 8mm; }
+  .closing-body { font-size: 12pt; color: #B0B0B0; line-height: 1.6; max-width: 140mm; margin-bottom: 12mm; }
+  .signoff { margin-top: 14mm; padding-top: 8mm; border-top: 1px solid #2A2A2A; width: 100%; display: flex; justify-content: space-between; align-items: flex-end; }
+  .signoff-left .name { font-family: 'Georgia', serif; font-style: italic; font-size: 14pt; color: #ECECEC; margin-bottom: 2mm; }
+  .signoff-left .role { font-size: 9pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .signoff-right { text-align: right; font-size: 9pt; color: #777; letter-spacing: 1pt; line-height: 1.7; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 - COVER ============ -->
+<div class="page cover">
+  <div class="cover-top">
+    <div class="cover-mark">Proxima.</div>
+    <div class="cover-meta">
+      Коммерческое предложение<br>
+      Июль 2026 · Сопровождение STANDARD
+    </div>
+  </div>
+
+  <div class="cover-center">
+    <div class="cover-pre-title">Сопровождение WB-кабинета</div>
+    <div class="cover-title">Adri's Tree.</div>
+    <div class="cover-subtitle">Сопровождение за 125 000 руб./мес — возвращает 200-300 тыс. руб./мес дополнительной выручки.</div>
+  </div>
+
+  <div class="cover-rule"></div>
+  <div class="cover-bottom">
+    <div class="cover-bottom-item">
+      <div class="lbl">Клиент</div>
+      <div class="val">ИП Степанян Лерник Арменакович</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Срок</div>
+      <div class="val">6 месяцев · сопровождение</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Действует до</div>
+      <div class="val">01.08.2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PAGE 2 - HERO OFFER ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · КП</span>
+    <span>Оффер</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">01 - Оффер</span>
+    <h2>Инвестиция, которая<br><span class="light">возвращает 200%.</span></h2>
+    <p class="lede">По итогам аудита нашли 580 тыс. руб./мес потерь - замороженный капитал, отсутствие рекламы, OOS на топ-SKU, два бренда в разных регистрах, повышенные возвраты. На основе этих находок собираем сопровождение: вы инвестируете 125 тыс. руб./мес, мы возвращаем 200-300 тыс. руб./мес дополнительной выручки.</p>
+
+    <div class="hero-offer">
+      <div class="hero-label">Сопровождение STANDARD · 6 месяцев</div>
+      <div class="hero-price num">125 000<span class="unit">руб./мес</span></div>
+      <div class="hero-tagline">Чистыми сверху: +75 000 - 175 000 руб./мес</div>
+      <div class="hero-equation">
+        <span>инвестиция <strong>125 тыс.</strong></span>
+        <span>+</span>
+        <span>РК <strong>30 тыс.</strong></span>
+        <span>=</span>
+        <span>возврат <strong>+260 тыс.</strong></span>
+      </div>
+    </div>
+
+    <p style="margin-top: 6mm;">За 6 месяцев: +630 тыс. руб. чистой выручки сверху + 1 млн руб. размороженного капитала = примерно <strong style="color:#B8956A">1.6 млн руб. общего прироста</strong>.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">02</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 3 - ROI ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · КП</span>
+    <span>ROI</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">02 - ROI расчёт</span>
+    <h2>Арифметика,<br><span class="light">не обещания.</span></h2>
+    <p>Все цифры - на основе Q2 actuals и базовых бенчмарков WB. Не «потенциально», а «при реализации Спринтов 1-2».</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Метрика</th>
+          <th class="r">Без сопровождение</th>
+          <th class="r">С сопровождение</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Текущая месячная выручка</td><td class="r num">175 000 руб.</td><td class="r num">175 000 руб.</td></tr>
+        <tr><td>Запуск РК на топ-3 SKU</td><td class="r num">0</td><td class="r num good">+150 000 руб.</td></tr>
+        <tr><td>Пополнение FBO на топ-SKU</td><td class="r num">0</td><td class="r num good">+80 000 руб.</td></tr>
+        <tr><td>Унификация бренда (через 2 мес)</td><td class="r num">0</td><td class="r num good">+30 000 руб.</td></tr>
+        <tr><td>Распродажа неликвидов (разово)</td><td class="r num">0</td><td class="r num good">+1 000 000 руб.</td></tr>
+        <tr><td class="strong">Доп. выручка в месяц</td><td class="r num strong">0</td><td class="r num strong">+260 000 руб.</td></tr>
+        <tr><td>- Сопровождение PROxima</td><td class="r num">0</td><td class="r num">-125 000 руб.</td></tr>
+        <tr><td>- Доп. бюджет на РК</td><td class="r num">0</td><td class="r num">-30 000 руб.</td></tr>
+        <tr class="total">
+          <td>Чистыми сверху в месяц</td>
+          <td class="r num">0</td>
+          <td class="r num accent">+105 000 руб.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 8mm;">ROI на сопровождение: (260 000 - 125 000) / 125 000 = <strong style="color:#B8956A">108%</strong>. Каждый вложенный рубль возвращается через 30 дней с копией.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">03</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 4 - ГАРАНТИЯ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · КП</span>
+    <span>Гарантия</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">03 - Гарантия результата</span>
+    <h2>Если не вышли<br><span class="light">- работаем бесплатно.</span></h2>
+
+    <div class="guarantee">
+      <div class="guarantee-label">Гарантия результата</div>
+      <div class="guarantee-title">Если через 60 дней сопровождение мы не вышли на +100 000 руб./мес дополнительной выручки - следующий месяц бесплатно.</div>
+      <div class="guarantee-body">
+        Условия простые и прозрачные:
+        <br><br>
+        <em>1.</em> Соблюдение наших рекомендаций по закупкам и контенту.<br>
+        <em>2.</em> Своевременная отгрузка на FBO по нашему плану.<br>
+        <em>3.</em> Бюджет на РК - не меньше 30 000 руб./мес.
+        <br><br>
+        Мы убеждены в цифрах - все они из официального WB financial report за квартал. Если не сможем вернуть хотя бы 100 тыс. руб./мес - это наша ответственность, не ваша.
+      </div>
+    </div>
+
+    <p style="margin-top: 8mm; font-size: 9.5pt; color: #777; font-style: italic;">Гарантия действует с момента подписания договора и предоплаты первого месяца. Замер additional revenue - на основе WB financial report v5 за соответствующий период.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">04</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 5 - ПАКЕТЫ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · КП</span>
+    <span>Опции контракта</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">04 - Опции</span>
+    <h2>Три пакета<br><span class="light">под разный горизонт.</span></h2>
+    <p>Если 6 месяцев STANDARD кажется большим сроком - есть MINI на 3 месяца или PILOT на 1 месяц (тест-драйв).</p>
+
+    <div class="packages">
+      <div class="pkg">
+        <div class="pkg-name">MINI</div>
+        <div class="pkg-term">3 месяца</div>
+        <div class="pkg-price num">80 000<span class="unit">руб./мес</span></div>
+        <div class="pkg-desc">
+          Что входит:
+          <ul>
+            <li>Ежедневный мониторинг</li>
+            <li>РК-менеджмент</li>
+            <li>Ответы на отзывы</li>
+            <li>P&L и маржа-контроль</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pkg featured">
+        <div class="pkg-name">STANDARD</div>
+        <div class="pkg-term">6 месяцев</div>
+        <div class="pkg-price num">125 000<span class="unit">руб./мес</span></div>
+        <div class="pkg-desc">
+          Всё из MINI плюс:
+          <ul>
+            <li>Q4-стратегия и подготовка коллекции</li>
+            <li>Построение бренда</li>
+            <li>Найм команды WB</li>
+            <li>SMM Reels/Shorts</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name">PREMIUM</div>
+        <div class="pkg-term">12 месяцев</div>
+        <div class="pkg-price num">180 000<span class="unit">руб./мес</span></div>
+        <div class="pkg-desc">
+          Всё из STANDARD плюс:
+          <ul>
+            <li>Контент-продакшн</li>
+            <li>Influencer outreach</li>
+            <li>Приоритетная поддержка 24/7</li>
+            <li>Quarterly check-in</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top: 8mm;">Скидки: <strong style="color:#B8956A">-10%</strong> при оплате 3+ мес вперёд, <strong style="color:#B8956A">-15%</strong> при оплате 6 мес (экономия 112 500 руб.). Есть опция <strong>PILOT</strong> - 1 месяц за 125 000 руб., чтобы попробовать.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">05</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 6 - ЧТО ВХОДИТ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · КП</span>
+    <span>Что входит</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">05 - Скоуп работ</span>
+    <h2>Что мы делаем<br><span class="light">каждую неделю.</span></h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Блок</th>
+          <th>Что делаем</th>
+          <th class="r">Частота</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="strong">Ежедневный мониторинг</td><td>Утренняя сводка по продажам, просадкам, остаткам</td><td class="r">Каждый день</td></tr>
+        <tr><td class="strong">РК-менеджмент</td><td>Запуск, оптимизация, масштабирование на топ-SKU</td><td class="r">Каждый день</td></tr>
+        <tr><td class="strong">Финансы</td><td>P&L по SKU, маржа, ROI, ДРР</td><td class="r">Раз в неделю</td></tr>
+        <tr><td class="strong">Остатки</td><td>Контроль FBO/FBS, предупреждение out-of-stock, ABC</td><td class="r">Раз в неделю</td></tr>
+        <tr><td class="strong">Отзывы и CX</td><td>Ответы (SLA 24ч), мониторинг рейтинга</td><td class="r">Каждый день</td></tr>
+        <tr><td class="strong">SEO и контент</td><td>Оптимизация карточек, A/B тесты обложек</td><td class="r">По плану</td></tr>
+        <tr><td class="strong">Стратегия</td><td>1-часовая встреча с собственником, корректировка плана</td><td class="r">Раз в неделю</td></tr>
+        <tr><td class="strong">Отчётность</td><td>панель показателей + executive summary</td><td class="r">Еженедельно + ежемесячно</td></tr>
+        <tr><td class="strong">Подготовка к Q4</td><td>Готовим коллекцию к сезонному пику</td><td class="r">Со 2-го месяца</td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 8mm; font-size: 9.5pt; color: #777; font-style: italic;">Не входит: производство и закупка товара (за клиентом), фото-съёмка (рекомендуем подрядчиков), юр. консультации (партнёрская сеть).</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">06</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 7 - ЗАКЛЮЧЕНИЕ ============ -->
+<div class="page">
+  <div class="closing">
+    <div class="closing-mark">- Следующий шаг</div>
+    <div class="closing-title">Один звонок.<br>30 минут.</div>
+    <div class="closing-body">
+      Это КП построено на ваших цифрах за Q2 2026 - 700 тыс. руб. выручки, 23 млн руб. замороженного стока, 580 тыс. руб./мес потерь. Не на общих рассуждениях и не на «у нас есть опыт».
+      <br><br>
+      Следующий шаг - 30-минутный звонок. Бесплатно. Отвечу на вопросы по цифрам, обсудим формат работы, подберём пакет под ваш горизонт планирования.
+      <br><br>
+      Если после звонка решите не запускаться - просто не запуститесь. Никаких обязательств.
+    </div>
+
+    <div class="signoff">
+      <div class="signoff-left">
+        <div class="name">Mike · Proxima</div>
+        <div class="role">Директор · @longgama</div>
+      </div>
+      <div class="signoff-right">
+        Telegram: @longgama<br>
+        КП действует до 01.08.2026<br>
+        Конфиденциально · Для клиента
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">07</span>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+    "title": "unauthorized",
+    "detail": "token scope not allowed",
+    "code": "461a0b83d6bd a53a3d31f8b003bce 8d7a4aaab17a",
+    "requestId": "2250eae7f820a6c1cbb27e53f870192e",
+    "origin": "s2s-api-auth-feedbacks",
+    "status": 401,
+    "statusText": "Unauthorized",
+    "timestamp": "2026-07-02T05:40:37Z"
+}
+
+HTTP_CODE=401

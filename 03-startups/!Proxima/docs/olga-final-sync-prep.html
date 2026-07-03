@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Prep созвона Mike-Ольга - 60 мин</title>
+<style>
+  @page {
+    size: A4;
+    margin: 14mm 12mm 16mm 12mm;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #1f2937;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .header {
+    border-bottom: 2pt solid #1a365d;
+    padding-bottom: 8pt;
+    margin-bottom: 12pt;
+  }
+  .header .eyebrow {
+    color: #d97706;
+    font-size: 9pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 4pt;
+  }
+  .header h1 {
+    font-size: 18pt;
+    color: #1a365d;
+    margin: 0;
+    line-height: 1.2;
+  }
+  .header .meta {
+    margin-top: 5pt;
+    font-size: 9pt;
+    color: #6b7280;
+  }
+
+  h2 {
+    font-size: 13pt;
+    color: #1a365d;
+    margin: 14pt 0 5pt 0;
+    padding-bottom: 3pt;
+    border-bottom: 1pt solid #e5e7eb;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 10.5pt;
+    color: #1a365d;
+    margin: 8pt 0 3pt 0;
+    page-break-after: avoid;
+  }
+  h4 {
+    font-size: 10pt;
+    color: #d97706;
+    margin: 6pt 0 2pt 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    page-break-after: avoid;
+  }
+  p { margin: 4pt 0; }
+  ul, ol { margin: 4pt 0; padding-left: 16pt; }
+  li { margin: 2pt 0; }
+  strong { color: #111827; }
+  em { color: #4b5563; }
+
+  .callout {
+    background: #f8fafc;
+    border-left: 3pt solid #1a365d;
+    padding: 6pt 10pt;
+    margin: 8pt 0;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  .callout.warm { border-left-color: #d97706; background: #fffbeb; }
+  .callout.blue { border-left-color: #1a365d; background: #eff6ff; }
+  .callout.green { border-left-color: #059669; background: #ecfdf5; }
+  .callout.red { border-left-color: #dc2626; background: #fef2f2; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6pt 0;
+    font-size: 9pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #1a365d;
+    color: #fff;
+    text-align: left;
+    padding: 4pt 6pt;
+    font-weight: 600;
+    font-size: 8.5pt;
+  }
+  td {
+    padding: 4pt 6pt;
+    border-bottom: 0.5pt solid #e5e7eb;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+
+  .block {
+    page-break-inside: avoid;
+    border: 0.5pt solid #e5e7eb;
+    border-radius: 4pt;
+    padding: 8pt 10pt;
+    margin: 6pt 0;
+    background: #fafafa;
+  }
+  .block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1pt solid #e5e7eb;
+    padding-bottom: 4pt;
+    margin-bottom: 5pt;
+  }
+  .block-title {
+    color: #1a365d;
+    font-weight: 700;
+    font-size: 11pt;
+  }
+  .block-time {
+    color: #d97706;
+    font-weight: 600;
+    font-size: 9pt;
+    background: #fffbeb;
+    padding: 2pt 6pt;
+    border-radius: 3pt;
+  }
+
+  .questions li {
+    margin: 4pt 0;
+    padding-left: 4pt;
+  }
+  .questions li:before {
+    content: "→ ";
+    color: #d97706;
+    font-weight: 700;
+  }
+
+  .objection {
+    background: #fef2f2;
+    border-left: 3pt solid #dc2626;
+    padding: 5pt 9pt;
+    margin: 5pt 0;
+    page-break-inside: avoid;
+    font-size: 9.5pt;
+  }
+  .objection strong { color: #991b1b; }
+
+  .response {
+    background: #ecfdf5;
+    border-left: 3pt solid #059669;
+    padding: 5pt 9pt;
+    margin: 2pt 0 6pt 0;
+    page-break-inside: avoid;
+    font-size: 9.5pt;
+  }
+  .response strong { color: #065f46; }
+
+  .phrase-do, .phrase-dont {
+    padding: 4pt 9pt;
+    margin: 3pt 0;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  .phrase-do {
+    background: #ecfdf5;
+    border-left: 3pt solid #059669;
+  }
+  .phrase-dont {
+    background: #fef2f2;
+    border-left: 3pt solid #dc2626;
+  }
+  .phrase-do:before { content: "✓ "; color: #059669; font-weight: 700; }
+  .phrase-dont:before { content: "✕ "; color: #dc2626; font-weight: 700; }
+
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding-left: 18pt; position: relative; margin: 3pt 0; }
+  .checklist li:before {
+    content: "☐";
+    color: #1a365d;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+  }
+
+  .pagebreak { page-break-before: always; }
+
+  .footer-note {
+    margin-top: 12pt;
+    padding-top: 5pt;
+    border-top: 0.5pt solid #e5e7eb;
+    font-size: 8.5pt;
+    color: #6b7280;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="eyebrow">Prep · Финальный созвон · 60 мин</div>
+  <h1>Созвон с Ольгой И. - структура, вопросы, предложения</h1>
+  <div class="meta">
+    Mike · 4 июля 2026 · цель - финальное решение по CEO-партнёрству
+  </div>
+</div>
+
+<p>
+  Это рабочий документ Mike'а. Не для Ольги. Ольга получила CEO Memo заранее - этот документ
+  твои вопросы, предложения и тактика на созвон.
+</p>
+
+<div class="callout warm">
+  <strong>Главная цель созвона:</strong> Финальное «да» или конкретный deadline решения
+  к 7 июля (пятница). Не «обсудить и подумать», а закрыть сделку или выяснить что мешает.
+</div>
+
+<h2>Карта созвона - 60 минут</h2>
+
+<table>
+  <tr>
+    <th style="width:8%">Мин</th>
+    <th style="width:32%">Блок</th>
+    <th style="width:60%">Что делаем</th>
+  </tr>
+  <tr><td><strong>0-3</strong></td><td>Opening + small talk</td><td>Краснодар, лето, контекст «CEO Memo прочитала?»</td></tr>
+  <tr><td><strong>3-13</strong></td><td>Страхи Ольги по Mike'у</td><td>Accusation audit: вытащить все сомнения в открытое</td></tr>
+  <tr><td><strong>13-23</strong></td><td>Диагноз агентства</td><td>4/13 без цели, RED FLAGS, ИП Амирова, bus factor</td></tr>
+  <tr><td><strong>23-33</strong></td><td>3 приоритета 60 дней</td><td>Кристина → Head of Client Delivery · система delivery · закрыть RED FLAGS</td></tr>
+  <tr><td><strong>33-43</strong></td><td>Comp и партнёрство</td><td>Встречное предложение, опцион, notice period</td></tr>
+  <tr><td><strong>43-50</strong></td><td>Академия</td><td>Phase 0 не трогать 60 дней, audit в сентябре</td></tr>
+  <tr><td><strong>50-57</strong></td><td>Решение и deadline</td><td>Что ещё нужно от меня? Когда финальный ответ?</td></tr>
+  <tr><td><strong>57-60</strong></td><td>Закрытие</td><td>Резюме договорённостей, follow-up в течение 24ч</td></tr>
+</table>
+
+<!-- ============ БЛОК 1: OPENING ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 1. Opening</span>
+    <span class="block-time">0-3 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Снять напряжение, настроить на деловой ритм, подтвердить что CEO Memo прочитан.</p>
+  <h4>Вопросы</h4>
+  <ul class="questions">
+    <li>«Как ты, как настроение? Краснодар летом - всё так же тяжело?» (она упоминала что не любит лето в Краснодаре)</li>
+    <li>«CEO Memo получил(a)? Хочу пройтись по нему вместе, чтобы ты могла сразу задавать вопросы.»</li>
+  </ul>
+  <h4>Предложение</h4>
+  <ul>
+    <li>«Давай так: я веду по блокам, ты перебиваешь в любой момент. Если что-то не работает - говори прямо.»</li>
+  </ul>
+  <h4>Анти-паттерн</h4>
+  <div class="phrase-dont">Долгий preamble про себя, своё видение, свои цели. Ольга терпеть не может self-promotion.</div>
+</div>
+
+<!-- ============ БЛОК 2: СТРАХИ ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 2. Страхи Ольги по Mike'у</span>
+    <span class="block-time">3-13 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Вытащить все сомнения Ольги в открытое. Не defensiveness, а эмпатия. Используем accusation audit из FBI-переговоров.</p>
+
+  <h4>Вопросы (прямо так и спрашивать)</h4>
+  <ul class="questions">
+    <li>«Что тебя смущает по мне после CEO Memo?»</li>
+    <li>«Что по второму кандидату кажется сильнее, чем по мне?»</li>
+    <li>«Ты уже дважды пробовала отдать операционку - Кристина, предыдущий руководитель. Что сломалось? Что именно не сработало?»</li>
+    <li>«Если бы у тебя было одно опасение по мне - какое?»</li>
+    <li>«Что должно пойти не так в первые 60 дней, чтобы ты пожалела о выборе?»</li>
+  </ul>
+
+  <h4>Что Mike предлагает (фрейминг)</h4>
+  <div class="phrase-do">«Я знаю твой главный страх - что я слишком амбициозен, увижу масштаб и уйду через 3 мес. Поэтому 12-мес vesting cliff на опцион. Если я ухожу раньше - опцион не активируется. Skin in the game с моей стороны.»</div>
+  <div class="phrase-do">«Ты не обязана верить на слово. Поэтому 60-дневный пилот с QBR 1 сентября. Если не работает - расходимся.»</div>
+
+  <h4>Анти-паттерны</h4>
+  <div class="phrase-dont">Defensiveness: «Нет, я не такой, я точно не уйду». Ольга не поверит словам.</div>
+  <div class="phrase-dont">Давить: «Поверь мне». У неё был плохой опыт с previous руководителем - давить бесполезно.</div>
+  <div class="phrase-dont">Хвалить себя: «Я сделаю всё». Ольгу тошнит от self-promotion.</div>
+</div>
+
+<!-- ============ БЛОК 3: ДИАГНОЗ ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 3. Диагноз агентства</span>
+    <span class="block-time">13-23 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Показать что Mike уже внутри ситуации. Не «пришёл с улицы», а провёл 1-on-1 с Кристиной и знает конкретику. Это закрывает страх «розовых очков».</p>
+
+  <h4>Цифры (3 stat-карточки на стол)</h4>
+  <ul>
+    <li><strong>4 из 13 клиентов</strong> без цели на июнь (ИП Палькин, ООО Там, ИП Яшагина, ИП Панов)</li>
+    <li><strong>5 RED FLAGS</strong> по менеджерам (документы Ольги расходятся с реальностью)</li>
+    <li><strong>−13.9% YoY</strong> на ИП Амирова (Ольга Исакова ведёт)</li>
+    <li><strong>303k/мес</strong> чистая прибыль июня при цели 500k</li>
+  </ul>
+
+  <h4>Вопросы к Ольге</h4>
+  <ul class="questions">
+    <li>«Что ты сама видишь как главную боль агентства прямо сейчас?»</li>
+    <li>«Если бы мы могли починить только одну вещь за 60 дней - что бы это было?»</li>
+    <li>«Есть ли клиенты, от которых ты бы хотела отказаться? Отказаться - это нормально.»</li>
+    <li>«Кого из менеджеров ты бы удержала любой ценой? Кто - «если уйдёт, не страшно»?»</li>
+    <li>«Самовыкупы - какая у нас сейчас политика? Tolerated или forbidden? Я не спрашиваю чтобы осудить, мне нужна правда для расчёта рисков.»</li>
+  </ul>
+
+  <h4>Что Mike предлагает</h4>
+  <ul>
+    <li>3 приоритета на 60 дней (Кристина → Head of Client Delivery · backup roster + тикеты + дашборд · закрыть RED FLAGS и клиентов без цели)</li>
+    <li>Каждый приоритет имеет метрику успеха (см. CEO Memo раздел 4)</li>
+  </ul>
+</div>
+
+<div class="pagebreak"></div>
+
+<!-- ============ БЛОК 4: 3 ПРИОРИТЕТА ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 4. 3 приоритета 60 дней</span>
+    <span class="block-time">23-33 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Получить согласие Ольги на конкретный план действий. Не абстрактный «всё починим», а три измеримых приоритета.</p>
+
+  <h3>Приоритет 1: Кристина → Head of Client Delivery</h3>
+  <ul class="questions">
+    <li>«Ты готова к тому, что Кристина получит apex-подпись на дорожных картах клиентов? Без её подписи работа не запускается.»</li>
+    <li>«Если Кристина скажет нет реформе на разговоре 4 июля - что делаем? Какой plan B?»</li>
+    <li>«Какие у тебя отношения с Кристиной лично? Она чувствует угрозу от моего прихода?»</li>
+  </ul>
+
+  <h3>Приоритет 2: Система delivery</h3>
+  <ul class="questions">
+    <li>«Ты готова инвестировать вhire ассистента Ольге Исаковой? Без неё ИП Амирова не вытащить из RED.»</li>
+    <li>«YouGile уже в работе - или ты выбрала другую систему? Я не хочу вводить новый инструмент без необходимости.»</li>
+    <li>«Дашборд агентства - Power BI, Looker Studio, или что-то уже есть? Бюджет на разработку готова заложить?»</li>
+  </ul>
+
+  <h3>Приоритет 3: Закрыть RED FLAGS и клиентов без цели</h3>
+  <ul class="questions">
+    <li>«Готова ли ты отказать 1-2 клиентам из «без цели»? Это высвободит время менеджеров.»</li>
+    <li>«5 RED FLAGS по менеджерам - это turnover или дыры в документах? Кто-то уже уходит?»</li>
+    <li>«Самовыкупы - я задавал вопрос выше. Это часть починки RED FLAGS, особенно по Амировой с 148 zero-SKU.»</li>
+  </ul>
+</div>
+
+<!-- ============ БЛОК 5: COMP ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 5. Comp и партнёрство</span>
+    <span class="block-time">33-43 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Закрыть финансовую часть. Принять базу Ольги, предложить milestone-апгрейд и опцион.</p>
+
+  <h4>Что Mike предлагает (повтор из CEO Memo)</h4>
+  <table>
+    <tr>
+      <th style="width:30%">Параметр</th>
+      <th style="width:30%">Предложение Ольги</th>
+      <th style="width:40%">Встречное Mike'а</th>
+    </tr>
+    <tr><td>Испытательный (3 мес)</td><td>100k + 15%</td><td>100k + 15% <em>(принимаю)</em></td></tr>
+    <tr><td>После 3 мес</td><td>120k + 20%</td><td><strong>130-150k + 20%</strong></td></tr>
+    <tr><td>Milestone bonus</td><td>нет</td><td><strong>+100k при 500k P&amp;L</strong></td></tr>
+    <tr><td>Опцион</td><td>нет</td><td><strong>5-10% через 12 мес (vesting cliff)</strong></td></tr>
+    <tr><td>Notice period</td><td>не обсуждалось</td><td>60 дней с обеих сторон</td></tr>
+  </table>
+
+  <h4>Вопросы</h4>
+  <ul class="questions">
+    <li>«Базу 100k + 15% на испытательный - принимаю. Это работает?»</li>
+    <li>«После 3 мес я предлагаю 130-150k + 20% + milestone 100k при достижении 500k. Что для тебя здесь сложно?»</li>
+    <li>«Опцион 5-10% через 12 мес vesting cliff - это моё условие партнёрства. Без доли я наёмник, с долей - партнёр. Что ты об этом думаешь?»</li>
+    <li>«Что для тебя означает опцион юридически? Ownership %, право голоса, дивиденды - как ты это видишь?»</li>
+    <li>«Notice period 60 дней с обеих сторон - работает?»</li>
+  </ul>
+
+  <h4>Фразы которые работают с Ольгой</h4>
+  <div class="phrase-do">«Деньги = безопасность, ты сама так сказала. Я предлагаю тебе безопасность через мой milestone bonus и систему которая выводит P&L на 500k.»</div>
+  <div class="phrase-do">«Skin in the game с обеих сторон. Я рискую 12 месяцами работы на 100k окладе. Ты рискуешь долей 5-10%. Симметрия.»</div>
+</div>
+
+<!-- ============ БЛОК 6: АКАДЕМИЯ ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 6. Академия</span>
+    <span class="block-time">43-50 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Показать что Mike не угрожает Академии (это любимый ребёнок Ольги, 400-450k/мес). Предложить фазный подход.</p>
+
+  <h4>Вопросы</h4>
+  <ul class="questions">
+    <li>«Что в Академии работает идеально - что бы ты не трогала ни при каких условиях?»</li>
+    <li>«Какой % комьюнити Академии (450 чел) реалистично может стать лидами для Агентства?»</li>
+    <li>«Если мы объединяем в экосистему - какой брендинг? Proxima + Академия под одним зонтом, или два бренда?»</li>
+    <li>«Ты хочешь, чтобы я вообще лез в Академию в первые 12 мес, или пусть работает автономно?»</li>
+  </ul>
+
+  <h4>Что Mike предлагает</h4>
+  <div class="phrase-do">«Phase 0: 60 дней не трогаю Академию. Фокус - починить Агентство. Phase 1: audit Академии в сентябре (read-only доступ к данным). Phase 2: cross-sell с октября - 450 человек комьюнити как тёплая база лидов для Агентства. Phase 3: QBR в декабре, решение об интеграции.»</div>
+</div>
+
+<!-- ============ БЛОК 7: РЕШЕНИЕ ============ -->
+<div class="block">
+  <div class="block-header">
+    <span class="block-title">Блок 7. Решение и deadline</span>
+    <span class="block-time">50-57 мин</span>
+  </div>
+  <h4>Цель</h4>
+  <p>Получить финальное «да», «нет» или конкретный deadline. Не уйти с «я подумаю».</p>
+
+  <h4>Вопросы</h4>
+  <ul class="questions">
+    <li>«Что ещё тебе нужно от меня для решения?»</li>
+    <li>«Какой срок тебе реалистичен - сегодня, завтра, к концу недели? Я не давлю, но мне нужно планировать.»</li>
+    <li>«Если ты выберешь второго кандидата - что мне сказать, чтобы ты рассказала про мой «нет»? Это улучшит мой следующий шаг.»</li>
+    <li>«Если «да» - когда готова подписать контракт? Я бы хотел начать 8 июля, в понедельник.»</li>
+  </ul>
+
+  <h4>Закрывающая фраза (если «да»)</h4>
+  <div class="phrase-do">«Спасибо за доверие. Я пришлю follow-up с резюме в течение 24 часов. Контракт подготовим с юристом к 10 июля. Старт - понедельник 13 июля.»</div>
+
+  <h4>Закрывающая фраза (если «подумаю»)</h4>
+  <div class="phrase-do">«Понимаю. Давай так: deadline 7 июля, пятница. Если к этому дню не ответишь - я понимаю как «нет». Что тебе нужно от меня до 7 июля для решения?»</div>
+
+  <h4>Закрывающая фраза (если «нет»)</h4>
+  <div class="phrase-do">«Понимаю и уважаю выбор. Спасибо за откровенность. Можно feedback - что не сработало? Это поможет мне в следующих шагах.»</div>
+</div>
+
+<div class="pagebreak"></div>
+
+<h2>Anticipated objections - заготовленные ответы</h2>
+
+<div class="objection">
+  <strong>O1. «Опцион 5-10% - это много, я не готова отдать долю бизнеса»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Понимаю. Давай так: опцион активируется только если мы достигаем 500k P&L к февралю 2027. Если не достигаем - ничего не активируется, я остаюсь наёмным CEO. Skin in the game с обеих сторон. Без этого механизма я сгорю через 12 мес - буду работать как наёмник, а не партнёр. И ты это почувствуешь.»
+</div>
+
+<div class="objection">
+  <strong>O2. «130-150k оклад после испытательного - выше рынка для агентства нашего размера»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Рынок CEO малого агентства - 150-200k + %. Я прошу нижнюю границу + bonus. Альтернатива: оставить 120k, но поднять мой % до 25%. Что тебе ближе?»
+</div>
+
+<div class="objection">
+  <strong>O3. «Мне нужно подумать, я не могу решить прямо сейчас»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Конечно. Какой срок тебе нужен - 24 часа, до пятницы, неделя? И что именно нужно для решения - ещё данные, разговор с юристом, ещё один созвон со мной? Я не давлю, но мне нужно планировать свою жизнь.»
+</div>
+
+<div class="objection">
+  <strong>O4. «Кристина может не принять реформу, она обидится»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Разговор с ней 4 июля. Это повышение с окладом 130-150k + бонус до 80k/квартал. Она не дура, чтобы отказаться. Но если отказывается - у нас есть план B: gradual переход, либо другой человек на её роль. Я не пытаюсь её выдавить, наоборот - удержать через формализацию.»
+</div>
+
+<div class="objection">
+  <strong>O5. «Я боюсь, что ты всё изменишь за месяц, команда не выдержит»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «60-дневный пилот с grace-периодом 2 недели. Mike первым ставит тикеты, показывает пример. Кристина как мост к команде - она уже повышена, реформа запущена до моего прихода. Никаких резких движений. 90% изменений - в формате, не в людях.»
+</div>
+
+<div class="objection">
+  <strong>O6. «Ты можешь уйти через 3 мес, когда увидишь реальный масштаб»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «12-мес vesting cliff на опцион. Я ухожу раньше - опцион не активируется, теряю всё. Это и есть моя страховка для тебя. Плюс notice period 60 дней - не сбегу за одну ночь.»
+</div>
+
+<div class="objection">
+  <strong>O7. «Второй кандидат готов на меньшие условия»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Понимаю. Тогда честный вопрос - что для тебя важнее: сэкономить 30k в месяц на окладе, или получить партнёра на 5 лет с skin in the game? Если второе - мы на одной волне. Если первое - я не подхожу, и это нормально.»
+</div>
+
+<div class="objection">
+  <strong>O8. «Я не готова давать hire/fire финал - вдруг ты уволишь кого-то нужного»</strong>
+</div>
+<div class="response">
+  <strong>Ответ:</strong> «Ты уже сказала в интервью - «могу уволить слабого без моего вета? - Да». Я это принял. Если передумала - обсудим. Но без этого рычага я не смогу починить команду. Альтернатива - любой hire/fire через 24ч cooldown с тобой, но без права вето.»
+</div>
+
+<h2>Фразы которые работают с Ольгой</h2>
+
+<div class="phrase-do"><strong>«Деньги = безопасность»</strong> - использовать этот фрейминг (её собственные слова из интервью).</div>
+<div class="phrase-do"><strong>«Ты сильна в привлечении клиентов»</strong> - подтверждать её сильную сторону, выводить в Head of Sales как honour, не потерю.</div>
+<div class="phrase-do"><strong>«Я строю систему»</strong> - её прямой запрос из интервью.</div>
+<div class="phrase-do"><strong>«Skin in the game с обеих сторон»</strong> - симметрия риска.</div>
+<div class="phrase-do"><strong>Конкретика, цифры, факты</strong> - Ольга быстро впитывает и использует информацию.</div>
+<div class="phrase-do"><strong>«Как тебе удобнее?»</strong> - Ольге важно чувствовать контроль над форматом.</div>
+<div class="phrase-do"><strong>«Ты уже говорила, что...»</strong> - цитировать её собственные слова из интервью. Это создаёт доверие.</div>
+
+<h2>Фразы которые НЕ работают с Ольгой</h2>
+
+<div class="phrase-dont"><strong>«Я крутой, я справлюсь»</strong> - Ольга тошнит от self-promotion.</div>
+<div class="phrase-dont"><strong>«Я всё изменю к лучшему»</strong> - Ольга уже обожглась на previous руководителе с такими обещаниями.</div>
+<div class="phrase-dont"><strong>«Доверься мне»</strong> - доверие зарабатывается, не запрашивается.</div>
+<div class="phrase-dont"><strong>Критика Кристины</strong> - Ольга защищает Кристину, даже если сама её ругает. Не присоединяться.</div>
+<div class="phrase-dont"><strong>«Результат через 30 дней»</strong> - нереалистично, Ольга почувствует фальшь.</div>
+<div class="phrase-dont"><strong>Долгие preamble, общие слова</strong> - Ольга хаотичная, но не терпит воды.</div>
+<div class="phrase-dont"><strong>«Ты должна...»</strong> - давление. Ольгу это отталкивает.</div>
+<div class="phrase-dont"><strong>Ультиматумы</strong> - даже мягкие. «Или так, или я ухожу» = отказ.</div>
+
+<h2>Pre-sync чек-лист (за час до созвона)</h2>
+
+<ul class="checklist">
+  <li>Перечитать `Звонки/Olga_agenstvo.m4a.md` (ключевые цитаты)</li>
+  <li>Перечитать CEO Memo PDF - знать структуру наизусть</li>
+  <li>Подготовить экран: CEO Memo PDF + KPI таблица Кристины + план реформы</li>
+  <li>Тихое место, наушники, запись разговора (с согласия Ольги)</li>
+  <li>Бутылка воды, late-night DJ voice - тихий, медленный тон</li>
+  <li>Настроение: партнёр, не продавец. Учусь у неё, не «продаю» себя.</li>
+  <li>5-сек паузы после её ответов - часто добавляет главное после паузы</li>
+  <li>Mirror 5+ раз за созвон (повторить ключевое слово из её фразы)</li>
+  <li>Не «почему», а «что/как». Почему = обвинение.</li>
+</ul>
+
+<h2>Post-sync - в течение 24 часов</h2>
+
+<ul class="checklist">
+  <li><strong>Follow-up email</strong> Ольге с резюме договорённостей (даже если «нет»)</li>
+  <li>Если «да» - связаться с юристом для подготовки контракта к 10 июля</li>
+  <li>Если «подумаю» - назначить deadline 7 июля, прислать дополнительные материалы если просила</li>
+  <li>Если «нет» - запросить feedback, что не сработало. Не arguing.</li>
+  <li>Заполнить post-sync notes: что решила, что осталось открытым, какие next steps</li>
+  <li>Обновить plan-файл раздел 12 статусом переговоров</li>
+</ul>
+
+<h2>Если созвон идёт не по плану</h2>
+
+<div class="callout red">
+  <strong>Если Ольга начинает давить на условия сверх合理ного:</strong>
+  «Ольга, я понимаю что ты хочешь лучшие условия для агентства. Но я не готов работать без
+  кожи в игре. Если my условия не работают - давай честно скажем друг другу спасибо и
+  разойдёмся. Это лучше, чем притворяться, что мы сработаемся.»
+</div>
+
+<div class="callout blue">
+  <strong>Если Ольга уходит от ответа дольше 10 минут:</strong>
+  «Давай остановимся. Я чувствую, что мы ходим вокруг решения. Что тебе мешает прямо сейчас
+  сказать «да» или «нет»? Что внутри тебя сопротивляется?»
+</div>
+
+<div class="callout green">
+  <strong>Если Ольга сказала «да» в первой половине созвона:</strong>
+  Не продлевать. Закрыть соглашение на месте, перейти к следующим шагам (контракт, дата
+  старта). Не «дожимать» дополнительные discussion - это может раскрыть новые страхи.
+</div>
+
+<div class="footer-note">
+  Mike · Proxima · 30 июня 2026 · Prep для финального созвона с Ольгой<br>
+  Источники: `Olga_agenstvo.m4a.md`, CEO Memo, plan-файл раздел 12.
+</div>
+
+</body>
+</html>

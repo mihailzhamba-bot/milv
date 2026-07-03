@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CEO Memo для Ольги — Mike</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 14mm 18mm 14mm;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    color: #1f2937;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .header {
+    border-bottom: 2pt solid #1a365d;
+    padding-bottom: 8pt;
+    margin-bottom: 14pt;
+  }
+  .header .eyebrow {
+    color: #d97706;
+    font-size: 9pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 4pt;
+  }
+  .header h1 {
+    font-size: 18pt;
+    color: #1a365d;
+    margin: 0;
+    line-height: 1.2;
+  }
+  .header .meta {
+    margin-top: 6pt;
+    font-size: 9pt;
+    color: #6b7280;
+  }
+
+  h2 {
+    font-size: 13pt;
+    color: #1a365d;
+    margin: 14pt 0 6pt 0;
+    padding-bottom: 3pt;
+    border-bottom: 1pt solid #e5e7eb;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11pt;
+    color: #1a365d;
+    margin: 10pt 0 4pt 0;
+    page-break-after: avoid;
+  }
+  p { margin: 5pt 0; }
+  ul { margin: 5pt 0; padding-left: 16pt; }
+  li { margin: 3pt 0; }
+  strong { color: #111827; }
+
+  .lead {
+    font-size: 11.5pt;
+    line-height: 1.55;
+    color: #374151;
+    margin: 8pt 0 12pt 0;
+  }
+
+  .callout {
+    background: #f8fafc;
+    border-left: 3pt solid #1a365d;
+    padding: 8pt 12pt;
+    margin: 10pt 0;
+    font-size: 10pt;
+  }
+  .callout.orange { border-left-color: #d97706; background: #fffbeb; }
+  .callout.red { border-left-color: #dc2626; background: #fef2f2; }
+  .callout.green { border-left-color: #059669; background: #ecfdf5; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8pt 0;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #1a365d;
+    color: #fff;
+    text-align: left;
+    padding: 5pt 7pt;
+    font-weight: 600;
+    font-size: 9pt;
+  }
+  td {
+    padding: 5pt 7pt;
+    border-bottom: 0.5pt solid #e5e7eb;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+
+  .stat-row {
+    display: flex;
+    gap: 6pt;
+    margin: 8pt 0;
+  }
+  .stat {
+    flex: 1;
+    background: #f8fafc;
+    border: 0.5pt solid #e5e7eb;
+    border-radius: 4pt;
+    padding: 6pt 8pt;
+  }
+  .stat .num {
+    font-size: 14pt;
+    color: #d97706;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .stat .label {
+    font-size: 8pt;
+    color: #4b5563;
+    margin-top: 2pt;
+    line-height: 1.3;
+  }
+
+  .quote {
+    font-style: italic;
+    color: #4b5563;
+    padding: 4pt 12pt;
+    border-left: 2pt solid #9ca3af;
+    margin: 6pt 0;
+    font-size: 9.5pt;
+  }
+
+  .priority {
+    background: #fffbeb;
+    border: 0.5pt solid #fde68a;
+    border-radius: 4pt;
+    padding: 8pt 10pt;
+    margin: 6pt 0;
+    page-break-inside: avoid;
+  }
+  .priority .num {
+    color: #d97706;
+    font-weight: 700;
+    font-size: 11pt;
+  }
+  .priority .title {
+    color: #1a365d;
+    font-weight: 600;
+    margin-left: 4pt;
+  }
+
+  .signoff {
+    margin-top: 18pt;
+    padding-top: 8pt;
+    border-top: 1pt solid #e5e7eb;
+    font-size: 10pt;
+    color: #374151;
+  }
+  .signoff strong { color: #1a365d; }
+
+  .footer-note {
+    margin-top: 12pt;
+    padding-top: 6pt;
+    border-top: 0.5pt solid #e5e7eb;
+    font-size: 8.5pt;
+    color: #6b7280;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="eyebrow">CEO Memo · Proxima</div>
+  <h1>Партнёрство по операционному управлению Proxima</h1>
+  <div class="meta">
+    От Mike · Для Ольги И. · 4 июля 2026<br>
+    К финальному созвону: контекст, диагноз, условия, 12-мес горизонт
+  </div>
+</div>
+
+<p class="lead">
+  Ольга, готовлюсь к нашему финальному разговору. Чтобы не тратить время созвона
+  на презентации - посылаю всё заранее. Тут мой взгляд на текущее состояние агентства,
+  3 приоритета на 60 дней, встречное предложение по условиям и горизонт на 12 месяцев.
+</p>
+
+<h2>1. Что я вижу сейчас</h2>
+
+<div class="stat-row">
+  <div class="stat">
+    <div class="num">4 / 13</div>
+    <div class="label">клиентов без цели на июнь</div>
+  </div>
+  <div class="stat">
+    <div class="num">5</div>
+    <div class="label">RED FLAGS по менеджерам (документы расходятся с реальностью)</div>
+  </div>
+  <div class="stat">
+    <div class="num">−13.9%</div>
+    <div class="label">ИП Амирова YoY (90 дней)</div>
+  </div>
+  <div class="stat">
+    <div class="num">303k</div>
+    <div class="label">чистая прибыль за июнь (цель - 500k)</div>
+  </div>
+</div>
+
+<p>
+  Это не критика - это стартовая точка. Я знаю, что масштаб пока не «10 клиентов ломятся
+  в дверь», как ты сказала на созвоне. Это нормально. Дальше - конкретика:
+</p>
+<ul>
+  <li><strong>Кристина</strong> - сильна как воспитатель менеджеров, слаба как операционный управленец (синдром спасателя, 3-часовые созвоны, не ставит границы). Это решаемо - уже собрал план реформы её роли.</li>
+  <li><strong>Менеджеры</strong> - держатся, но не растут. Ольга Исакова ведёт 3 клиента × 3 площадки с риском выгорания, ассистент исчез.</li>
+  <li><strong>Данные</strong> - разбросаны по 4 таблицам. Нет общего дашборда. Кристина сама говорит: «реально структуры не хватает».</li>
+  <li><strong>Bus factor</strong> - критический. Если Кристина уйдёт - агентство теряет организационную память.</li>
+</ul>
+
+<div class="quote">
+  «Реально структуры как таковой нет. Под каждый магазин получается какая-то своя история
+  выработана.» - Кристина, 1-on-1, 30 июня 2026
+</div>
+
+<h2>2. Три приоритета на 60 дней</h2>
+
+<div class="priority">
+  <span class="num">1.</span><span class="title">Кристина → Head of Client Delivery</span>
+  <p style="margin: 4pt 0 0 0; font-size: 10pt;">
+    Повышение с apex-подписью на дорожных картах клиентов. Фикс 130-150k + бонус 30-80k/квартал
+    за 5 метрик (выполнение планов, retention, roadmap coverage, SLA, личная - без переработок).
+    60-дневный пилот, QBR 1 сентября. План готов, презентую ей 4 июля.
+  </p>
+</div>
+
+<div class="priority">
+  <span class="num">2.</span><span class="title">Система delivery вместо пожаротушения</span>
+  <p style="margin: 4pt 0 0 0; font-size: 10pt;">
+    Backup roster на 100% клиентов (если менеджер уходит - клиент не падает на Кристину).
+    Тикет-система YouGile с SLA 1ч/4ч/24ч. Единый дашборд агентства -GMV, планы, остатки, RED FLAGS
+    в одном окне. К августу - interim Notion-таблица, к сентябрю - Power BI/Looker.
+  </p>
+</div>
+
+<div class="priority">
+  <span class="num">3.</span><span class="title">Закрыть RED FLAGS и 4 клиентов без цели</span>
+  <p style="margin: 4pt 0 0 0; font-size: 10pt;">
+    ИП Амирова под weekly check-in до выхода из RED (−13.9% YoY). 4 клиента без цели получают
+    планы (или offboarding). 5 RED FLAGS по именам менеджеров - разбираем на 1-on-1, обновляем
+    документы собственницы в соответствие с реальностью.
+  </p>
+</div>
+
+<h2>3. Что я предлагаю по условиям</h2>
+
+<p>Твоё базовое предложение я принимаю. Добавляю skin in the game:</p>
+
+<table>
+  <tr>
+    <th style="width:30%">Параметр</th>
+    <th style="width:25%">Твоё предложение</th>
+    <th style="width:25%">Моё встречное</th>
+    <th>Логика</th>
+  </tr>
+  <tr>
+    <td><strong>Оклад (испытательный)</strong></td>
+    <td>100k</td>
+    <td>100k <em>(принимаю)</em></td>
+    <td>Готов рискнуть вместе с тобой. 100k = минимальный базис на первые 3 мес.</td>
+  </tr>
+  <tr>
+    <td><strong>Бонус (испытательный)</strong></td>
+    <td>15% от чистой прибыли</td>
+    <td>15% <em>(принимаю)</em></td>
+    <td>15% от роста = прямой incentive тащить P&amp;L.</td>
+  </tr>
+  <tr>
+    <td><strong>Оклад (после 3 мес)</strong></td>
+    <td>120k</td>
+    <td><strong>130-150k</strong></td>
+    <td>Если к 1 сент пилот пройдёт - поднимаем базу. 120k - рынок middle PM, не CEO.</td>
+  </tr>
+  <tr>
+    <td><strong>Бонус (после)</strong></td>
+    <td>20% от чистой прибыли</td>
+    <td><strong>20% + milestone 100k</strong></td>
+    <td>+ единоразовый бонус 100k при достижении 500k/мес чистой прибыли.</td>
+  </tr>
+  <tr>
+    <td><strong>Vesting</strong></td>
+    <td>нет</td>
+    <td><strong>Опцион 5-10% через 12 мес</strong></td>
+    <td>Это ключевое. Без доли я наёмник. С долей - партнёр. Если хочешь удержать меня надолго - это единственный механизм.</td>
+  </tr>
+  <tr>
+    <td><strong>Оформление</strong></td>
+    <td>АОСН</td>
+    <td>АОСН <em>(принимаю)</em></td>
+    <td>Подходит.</td>
+  </tr>
+  <tr>
+    <td><strong>Полномочия</strong></td>
+    <td>Hire/fire без вета (уже дано)</td>
+    <td>Подтверждаем в трудовом договоре</td>
+    <td>+ месячный notice с обеих сторон.</td>
+  </tr>
+</table>
+
+<div class="callout orange">
+  <strong>Логика встречного:</strong> согласен начать на твоих условиях, чтобы показать
+  результат. Но на горизонте 12 мес мне нужна ясность - я строю бизнес вместе с тобой,
+  не работаю по найму. Опцион и milestone-апгрейд - это та цена, которая делает партнёрство
+  партнёрством, а не работой.
+</div>
+
+<h2>4. 12-месячный горизонт</h2>
+
+<table>
+  <tr>
+    <th style="width:18%">Когда</th>
+    <th style="width:42%">Что</th>
+    <th>Метрика успеха</th>
+  </tr>
+  <tr>
+    <td><strong>1 июля</strong></td>
+    <td>Старт. Подписание контракта.</td>
+    <td>Контракт подписан</td>
+  </tr>
+  <tr>
+    <td><strong>1 сент</strong></td>
+    <td>QBR-1: реформа Кристины + я как CEO 60 дней</td>
+    <td>≥4 из 6 критериев реформы Кристины · P&amp;L не просел</td>
+  </tr>
+  <tr>
+    <td><strong>1 окт</strong></td>
+    <td>Запуск единого дашборда · Voice of Client пилот</td>
+    <td>Дашборд v1 в проде · NPS собран по 5 клиентам</td>
+  </tr>
+  <tr>
+    <td><strong>1 дек</strong></td>
+    <td>QBR-2: первые результаты по P&amp;L</td>
+    <td>P&amp;L ≥ 400k/мес · pipeline Ольги ≥ 5 новых клиентов</td>
+  </tr>
+  <tr>
+    <td><strong>1 фев 2027</strong></td>
+    <td>Достижение 500k чистой прибыли - milestone bonus</td>
+    <td>P&amp;L ≥ 500k · выплата 100k bonus</td>
+  </tr>
+  <tr>
+    <td><strong>1 апр 2027</strong></td>
+    <td>QBR-3 + review опциона</td>
+    <td>Условия опциона подтверждены / активированы</td>
+  </tr>
+  <tr>
+    <td><strong>1 июля 2027</strong></td>
+    <td>12 мес - vesting cliff</td>
+    <td>Опцион 5-10% активирован · долгосрочное партнёрство</td>
+  </tr>
+</table>
+
+<h2>5. Стратегия по Академии</h2>
+
+<p>
+  Ты хочешь объединить Агентство и Академию в экосистему. Я согласен с направлением,
+  но предлагаю не трогать Академию первые 60 дней. Фокус - починить Агентство. После QBR
+  1 сентября предлагаю такой план:
+</p>
+<ul>
+  <li><strong>Сент:</strong> Audit Академии - продукты, маржа, когорты. Доступ к дашборду Mike'а (read-only).</li>
+  <li><strong>Окт-ноя:</strong> Cross-sell. 450 человек комьюнити Академии = тёплая база лидов для Агентства. Ты ведёшь top-of-funnel оттуда.</li>
+  <li><strong>Дек:</strong> QBR по объединённой экосистеме. Решение о формальной интеграции.</li>
+</ul>
+
+<h2>6. Мои страхи (честно)</h2>
+
+<div class="callout red">
+  <strong>Чтобы не было сюрпризов - озвучиваю честно:</strong>
+  <ul style="margin: 4pt 0 0 0;">
+    <li>Боюсь, что через 60 дней ты «соскучишься по управлению» и начнёшь возвращаться в операционку. Решение - юридическое закрепление ролей + weekly sync, где ты видишь результаты и не нужна в операционке.</li>
+    <li>Боюсь, что里程碑 500k/мес не достижим без инвестиций в команду (ещё один senior, ассистент на замену исчезнувшей Анастасии). Решение - обсудить бюджет на hire в первые 30 дней.</li>
+    <li>Боюсь, что без доли через 12 мес я сгорю. Решение - опцион в контракте.</li>
+  </ul>
+</div>
+
+<h2>7. Что мне нужно от тебя на созвоне</h2>
+
+<ul>
+  <li><strong>Решение по кандидату</strong> - я или второй. Честный разговор про страхи по мне.</li>
+  <li><strong>Компромисс по условиям</strong> - базу принимаю, что по опциону и milestone?</li>
+  <li><strong>Бюджет на hire</strong> - согласие на ассистента Ольге Исаковой + возможный senior в месяц 2-3.</li>
+  <li><strong>Частота sync</strong> - weekly 30 мин работает? Или лучше чаще в первые 30 дней?</li>
+  <li><strong>Партнёрство по решениям</strong> - готова ли ты, что я принимаю решения без согласования, но с отчётностью?</li>
+</ul>
+
+<div class="signoff">
+  <p>
+    Я понимаю твой главный страх - «Mike слишком амбициозен, увидит масштаб и уйдёт через
+    3 месяца». Поэтому честно: масштаб сейчас маленький (303k/мес, 15 клиентов). Это не
+    то, куда я иду. Я иду в <strong>партнёрство на 5+ лет</strong>, где через 12 мес у меня
+    доля, через 24 мес - P&amp;L 1M/мес, через 36 мес - экосистема Агентство + Академия.
+    Если ты готова идти туда вместе - я твой оператор. Если нет - лучше выяснить сейчас.
+  </p>
+  <p style="margin-top: 10pt;">
+    <strong>Mike</strong><br>
+    <span style="color: #6b7280; font-size: 9.5pt;">Готов к созвону в любой день, удобный тебе.</span>
+  </p>
+</div>
+
+<div class="footer-note">
+  Mike · 30 июня 2026 · Proxima CEO Memo v1<br>
+  Полный дизайн-документ реформы Кристины + план 60 дней - в приложенном плане, доступен по запросу.
+</div>
+
+</body>
+</html>

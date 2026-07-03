@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Valeria&Home — Аудит · Proxima</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: #0E0E0E;
+    color: #ECECEC;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 22mm 20mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  /* ============ TYPOGRAPHY ============ */
+  .label {
+    font-size: 8pt;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #777;
+  }
+  .label.accent { color: #B8956A; }
+  .section-num {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 11pt;
+    color: #B8956A;
+    margin-right: 12px;
+  }
+  h1 {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 42pt;
+    font-weight: 700;
+    letter-spacing: -1.5pt;
+    line-height: 1;
+    color: #ECECEC;
+  }
+  h2 {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 26pt;
+    font-weight: 600;
+    letter-spacing: -0.6pt;
+    line-height: 1.1;
+    margin-bottom: 6mm;
+    color: #ECECEC;
+  }
+  h2 .light { font-weight: 300; color: #888; }
+  h3 {
+    font-size: 14pt;
+    font-weight: 600;
+    color: #ECECEC;
+    margin-bottom: 4mm;
+    letter-spacing: -0.2pt;
+  }
+  p {
+    color: #B8B8B8;
+    font-size: 10.5pt;
+    line-height: 1.7;
+    margin-bottom: 4mm;
+  }
+  p.lede {
+    font-size: 13pt;
+    color: #ECECEC;
+    line-height: 1.55;
+    font-weight: 400;
+    margin-bottom: 8mm;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+  }
+
+  /* ============ COVER ============ */
+  .cover {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cover-top {
+    padding: 22mm 20mm 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .cover-mark {
+    font-family: 'Georgia', serif;
+    font-size: 14pt;
+    font-style: italic;
+    color: #B8956A;
+    letter-spacing: 1pt;
+  }
+  .cover-meta {
+    text-align: right;
+    font-size: 8pt;
+    color: #777;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+    line-height: 1.8;
+  }
+  .cover-center {
+    padding: 0 20mm;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .cover-pre-title {
+    font-size: 9pt;
+    letter-spacing: 3pt;
+    text-transform: uppercase;
+    color: #B8956A;
+    margin-bottom: 12mm;
+    font-weight: 600;
+  }
+  .cover-title {
+    font-size: 64pt;
+    font-weight: 700;
+    letter-spacing: -2.5pt;
+    line-height: 0.95;
+    color: #ECECEC;
+    margin-bottom: 10mm;
+  }
+  .cover-subtitle {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 16pt;
+    color: #888;
+    line-height: 1.4;
+    max-width: 140mm;
+    font-weight: 400;
+  }
+  .cover-bottom {
+    padding: 0 20mm 22mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #2A2A2A;
+    padding-top: 10mm;
+    margin: 0 20mm;
+  }
+  .cover-bottom-item .lbl {
+    font-size: 7.5pt;
+    letter-spacing: 2pt;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 2mm;
+  }
+  .cover-bottom-item .val {
+    font-size: 10pt;
+    color: #ECECEC;
+    font-weight: 500;
+  }
+  .cover-rule {
+    height: 1px;
+    background: #2A2A2A;
+    margin: 0 20mm;
+  }
+
+  /* ============ RUNNING HEAD / FOOTER ============ */
+  .page-head {
+    position: absolute;
+    top: 10mm;
+    left: 20mm;
+    right: 20mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8pt;
+    color: #555;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+  }
+  .page-head::after {
+    content: '';
+    position: absolute;
+    bottom: -4mm;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #2A2A2A;
+  }
+  .page-foot {
+    position: absolute;
+    bottom: 10mm;
+    left: 20mm;
+    right: 20mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8pt;
+    color: #555;
+    letter-spacing: 1pt;
+  }
+  .page-foot-num {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #B8956A;
+    font-size: 10pt;
+  }
+
+  /* ============ KEY NUMBERS ============ */
+  .keynums {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    margin: 8mm 0;
+    border-top: 1px solid #2A2A2A;
+    border-bottom: 1px solid #2A2A2A;
+  }
+  .keynum {
+    padding: 7mm 6mm;
+    border-right: 1px solid #2A2A2A;
+    border-bottom: 1px solid #2A2A2A;
+  }
+  .keynum:nth-child(2n) { border-right: none; }
+  .keynum:nth-last-child(-n+2) { border-bottom: none; }
+  .keynum .lbl {
+    font-size: 8pt;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+    color: #777;
+    margin-bottom: 3mm;
+  }
+  .keynum .val {
+    font-size: 28pt;
+    font-weight: 600;
+    letter-spacing: -1pt;
+    color: #ECECEC;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .keynum .val .unit {
+    font-size: 14pt;
+    color: #777;
+    font-weight: 400;
+    margin-left: 4px;
+  }
+  .keynum .delta {
+    font-size: 9pt;
+    color: #B8956A;
+    margin-top: 3mm;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+  .keynum .delta.neutral { color: #888; }
+
+  /* ============ TABLES ============ */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+    margin: 5mm 0;
+  }
+  .data-table th {
+    text-align: left;
+    padding: 3mm 4mm;
+    font-size: 8pt;
+    font-weight: 600;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 1.2pt;
+    border-bottom: 1px solid #2A2A2A;
+    border-top: 1px solid #2A2A2A;
+  }
+  .data-table th.r { text-align: right; }
+  .data-table td {
+    padding: 3mm 4mm;
+    border-bottom: 1px solid #1C1C1C;
+    color: #C8C8C8;
+    font-variant-numeric: tabular-nums;
+  }
+  .data-table td.r { text-align: right; }
+  .data-table td.strong { color: #ECECEC; font-weight: 600; }
+  .data-table td.accent { color: #B8956A; font-weight: 500; }
+  .data-table tr.total td {
+    border-top: 1px solid #2A2A2A;
+    border-bottom: none;
+    padding-top: 4mm;
+    color: #ECECEC;
+    font-weight: 700;
+  }
+  .delta-up { color: #B8956A; }
+  .delta-down { color: #888; }
+
+  /* ============ FINDINGS ============ */
+  .finding {
+    padding: 6mm 0;
+    border-top: 1px solid #2A2A2A;
+  }
+  .finding:first-of-type { border-top: none; padding-top: 0; }
+  .finding-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8mm;
+    margin-bottom: 4mm;
+  }
+  .finding-num {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 22pt;
+    color: #B8956A;
+    line-height: 1;
+    flex-shrink: 0;
+    width: 16mm;
+  }
+  .finding-title {
+    font-size: 16pt;
+    font-weight: 600;
+    color: #ECECEC;
+    letter-spacing: -0.3pt;
+    flex-grow: 1;
+    line-height: 1.2;
+  }
+  .finding-potential {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 12pt;
+    color: #B8956A;
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .finding-body {
+    margin-left: 24mm;
+  }
+  .finding-body p {
+    font-size: 10pt;
+    color: #B0B0B0;
+    line-height: 1.65;
+    margin-bottom: 3mm;
+  }
+  .finding-list {
+    list-style: none;
+    margin-top: 3mm;
+    padding: 0;
+  }
+  .finding-list li {
+    padding: 2mm 0;
+    color: #A8A8A8;
+    font-size: 9.5pt;
+    border-top: 1px dotted #2A2A2A;
+    display: grid;
+    grid-template-columns: 28mm 1fr 22mm;
+    gap: 4mm;
+    align-items: baseline;
+  }
+  .finding-list li:first-child { border-top: none; }
+  .finding-list li .sku {
+    font-variant-numeric: tabular-nums;
+    color: #888;
+    font-size: 9pt;
+  }
+  .finding-list li .name {
+    color: #C8C8C8;
+  }
+  .finding-list li .metric {
+    text-align: right;
+    color: #B8956A;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    font-size: 9pt;
+  }
+
+  /* ============ PULL QUOTE ============ */
+  .pullquote {
+    border-left: 2px solid #B8956A;
+    padding: 2mm 0 2mm 8mm;
+    margin: 8mm 0;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 14pt;
+    color: #ECECEC;
+    line-height: 1.45;
+  }
+  .pullquote .attr {
+    display: block;
+    font-style: normal;
+    font-family: 'Helvetica Neue', sans-serif;
+    font-size: 9pt;
+    color: #777;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+    margin-top: 4mm;
+  }
+
+  /* ============ FORECAST ============ */
+  .forecast-wrap {
+    margin: 8mm 0;
+    padding: 10mm 0;
+    border-top: 1px solid #2A2A2A;
+    border-bottom: 1px solid #2A2A2A;
+  }
+  .forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    align-items: end;
+  }
+  .fc-item {
+    text-align: left;
+    padding: 0 5mm;
+    border-right: 1px solid #2A2A2A;
+    position: relative;
+  }
+  .fc-item:last-child { border-right: none; }
+  .fc-item:first-child { padding-left: 0; }
+  .fc-stage {
+    font-size: 8pt;
+    color: #777;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+    margin-bottom: 2mm;
+  }
+  .fc-bar-wrap {
+    height: 60mm;
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 4mm;
+  }
+  .fc-bar {
+    width: 100%;
+    background: linear-gradient(180deg, #B8956A 0%, #6B5436 100%);
+    border-top: 1px solid #B8956A;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 3mm;
+    color: #0E0E0E;
+    font-weight: 700;
+    font-size: 11pt;
+    font-variant-numeric: tabular-nums;
+  }
+  .fc-bar.current {
+    background: #2A2A2A;
+    color: #ECECEC;
+    border-top-color: #555;
+  }
+  .fc-value {
+    font-size: 18pt;
+    font-weight: 600;
+    color: #ECECEC;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.5pt;
+    margin-bottom: 1mm;
+  }
+  .fc-delta {
+    font-size: 9pt;
+    color: #B8956A;
+    font-weight: 500;
+  }
+
+  /* ============ ACTION TABLE ============ */
+  .actions .data-table td.idx {
+    color: #B8956A;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 12pt;
+    width: 10mm;
+  }
+  .actions .data-table td .desc-sub {
+    display: block;
+    color: #777;
+    font-size: 8.5pt;
+    margin-top: 1mm;
+    line-height: 1.4;
+  }
+
+  /* ============ QUESTIONS ============ */
+  .questions {
+    margin: 6mm 0;
+    counter-reset: q;
+  }
+  .q-item {
+    counter-increment: q;
+    padding: 5mm 0 5mm 14mm;
+    border-bottom: 1px solid #1C1C1C;
+    position: relative;
+    color: #C8C8C8;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+  .q-item::before {
+    content: counter(q, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 5mm;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #B8956A;
+    font-size: 12pt;
+  }
+
+  /* ============ CLOSING ============ */
+  .closing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100%;
+  }
+  .closing-mark {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #B8956A;
+    font-size: 14pt;
+    margin-bottom: 8mm;
+  }
+  .closing-title {
+    font-size: 36pt;
+    font-weight: 600;
+    letter-spacing: -1pt;
+    line-height: 1.1;
+    color: #ECECEC;
+    margin-bottom: 8mm;
+  }
+  .closing-body {
+    font-size: 12pt;
+    color: #B0B0B0;
+    line-height: 1.6;
+    max-width: 140mm;
+    margin-bottom: 12mm;
+  }
+  .signoff {
+    margin-top: 14mm;
+    padding-top: 8mm;
+    border-top: 1px solid #2A2A2A;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .signoff-left .name {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 14pt;
+    color: #ECECEC;
+    margin-bottom: 2mm;
+  }
+  .signoff-left .role {
+    font-size: 9pt;
+    color: #777;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+  }
+  .signoff-right {
+    text-align: right;
+    font-size: 9pt;
+    color: #777;
+    letter-spacing: 1pt;
+    line-height: 1.7;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 — COVER ============ -->
+<div class="page cover">
+  <div class="cover-top">
+    <div class="cover-mark">Proxima.</div>
+    <div class="cover-meta">
+      Аналитический отчёт<br>
+      Июнь 2026 · Выпуск 01
+    </div>
+  </div>
+
+  <div class="cover-center">
+    <div class="cover-pre-title">Аудит магазина на Wildberries</div>
+    <div class="cover-title">Valeria&amp;Home.</div>
+    <div class="cover-subtitle">Премиальная мебель для кухни — диагностика, точки роста и план работы на ближайшие 90 дней.</div>
+  </div>
+
+  <div class="cover-rule"></div>
+  <div class="cover-bottom">
+    <div class="cover-bottom-item">
+      <div class="lbl">Клиент</div>
+      <div class="val">Valeria&amp;Home · ИП Хромов А. Д.</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Период анализа</div>
+      <div class="val">25.03.2026 — 25.06.2026</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Подготовлено</div>
+      <div class="val">25.06.2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PAGE 2 — КОНСПЕКТ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Конспект</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">01 — Конспект</span>
+    <h2>Крепкий растущий бизнес<span class="light"> <br>с понятным потенциалом.</span></h2>
+
+    <p class="lede">За последние 90 дней магазин сделал <strong style="color:#ECECEC">13.5 млн ₽</strong> выручки и вырос на <strong style="color:#B8956A">+136%</strong> к предыдущему кварталу. Премиальное позиционирование работает: ведущие карточки с рейтингом 10/10 приносят по 1.5 млн ₽ за квартал. Найдено пять конкретных точек роста с общим потенциалом <strong style="color:#B8956A">+3.85 млн ₽ в месяц</strong> в течение 90 дней.</p>
+
+    <div class="keynums">
+      <div class="keynum">
+        <div class="lbl">Выручка за 90 дней</div>
+        <div class="val num">13.5<span class="unit">млн ₽</span></div>
+        <div class="delta">▲ +136% к пред. периоду</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">Рост заказов</div>
+        <div class="val num">+145<span class="unit">%</span></div>
+        <div class="delta">2 375 шт за 90 дней</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">Средний чек</div>
+        <div class="val num">7 102<span class="unit">₽</span></div>
+        <div class="delta neutral">Цена выше рынка</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">Активных карточек</div>
+        <div class="val num">175<span class="unit">из 321</span></div>
+        <div class="delta neutral">54% ассортимента</div>
+      </div>
+    </div>
+
+    <div class="pullquote">
+      Это не магазин «с нуля» и не проект «на спасении». Это здоровый растущий бизнес, где за 90 дней работы можно удвоить выручку — без костылей и без надрыва.
+      <span class="attr">Резюме диагностики</span>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">02</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 3 — ДИНАМИКА ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Динамика</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">02 — Динамика</span>
+    <h2>Сравнение<br>с предыдущим кварталом.</h2>
+    <p>Равномерный рост по всем ступеням воронки. Поток посетителей вырос на 74%, заказы на 145% — значит, доля переходов в корзину тоже растёт, а не только посещаемость. Это качественный рост, а не инфляционный.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Метрика</th>
+          <th class="r">Текущий 90д</th>
+          <th class="r">Предыдущий 90д</th>
+          <th class="r">Δ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Переходы в карточку</td><td class="r num strong">423 102</td><td class="r num">242 879</td><td class="r delta-up">+74%</td></tr>
+        <tr><td>Положили в корзину</td><td class="r num strong">28 432</td><td class="r num">14 761</td><td class="r delta-up">+93%</td></tr>
+        <tr><td>Заказано единиц</td><td class="r num strong">2 375</td><td class="r num">969</td><td class="r delta-up">+145%</td></tr>
+        <tr><td>Заказано на сумму</td><td class="r num strong">16 866 987 ₽</td><td class="r num">7 157 754 ₽</td><td class="r delta-up">+136%</td></tr>
+        <tr><td>Выкуплено на сумму</td><td class="r num accent strong">13 524 780 ₽</td><td class="r num">5 729 708 ₽</td><td class="r delta-up">+136%</td></tr>
+        <tr><td>Средняя цена</td><td class="r num">7 102 ₽</td><td class="r num">7 387 ₽</td><td class="r delta-down">−4%</td></tr>
+        <tr><td>Доля переходов в корзину</td><td class="r num">7.0%</td><td class="r num">6.0%</td><td class="r delta-up">+1 п.п.</td></tr>
+        <tr><td>Процент выкупа</td><td class="r num">84%</td><td class="r num">83%</td><td class="r delta-up">+1.2 п.п.</td></tr>
+        <tr><td>Заказов в день (среднее)</td><td class="r num strong">25.5</td><td class="r num">10.4</td><td class="r delta-up">+145%</td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 8mm; font-size: 9.5pt; color: #777; font-style: italic;">Источник: выгрузка из аналитики продавца Wildberries, лист «Фильтры». Удалённые товары учтены.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">03</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 4 — АССОРТИМЕНТ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Структура выручки</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">03 — Структура выручки</span>
+    <h2>Где живёт<br>выручка.</h2>
+    <p>Семьдесят пять процентов выручки делают пятнадцать ведущих позиций. Все с рейтингом карточки 10/10 — премиальная упаковка на уровне лидеров рынка. Это здоровая концентрация: точечная работа с лидерами даст основной прирост.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Артикул WB</th>
+          <th>Название</th>
+          <th class="r">Заказы</th>
+          <th class="r">Выкуп</th>
+          <th class="r">Цена</th>
+          <th class="r">Выручка</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="strong">63243250</td><td>Стол кухонный пристенный раздвижной</td><td class="r num">236</td><td class="r num">94%</td><td class="r num">6 368 ₽</td><td class="r num strong">1 502 859 ₽</td></tr>
+        <tr><td class="strong">112444005</td><td>Стол кухонный обеденный раскладной</td><td class="r num">146</td><td class="r num">85%</td><td class="r num">7 824 ₽</td><td class="r num strong">1 142 265 ₽</td></tr>
+        <tr><td class="strong">112444004</td><td>Стол кухонный обеденный раскладной</td><td class="r num">98</td><td class="r num">85%</td><td class="r num">7 980 ₽</td><td class="r num strong">782 014 ₽</td></tr>
+        <tr><td class="strong">76256797</td><td>Стол круглый 90×90 см</td><td class="r num">87</td><td class="r num">84%</td><td class="r num">8 638 ₽</td><td class="r num strong">751 495 ₽</td></tr>
+        <tr><td class="strong">112411645</td><td>Стол раздвижной 108 (138)×68×75</td><td class="r num">91</td><td class="r num">86%</td><td class="r num">7 207 ₽</td><td class="r num strong">655 814 ₽</td></tr>
+        <tr><td class="strong">349837371</td><td>Стол кухонный обеденный раскладной</td><td class="r num">80</td><td class="r num">88%</td><td class="r num">7 753 ₽</td><td class="r num strong">620 271 ₽</td></tr>
+        <tr><td class="strong">112444003</td><td>Стол кухонный обеденный раскладной</td><td class="r num">74</td><td class="r num">86%</td><td class="r num">7 762 ₽</td><td class="r num strong">574 365 ₽</td></tr>
+        <tr><td class="strong">76250490</td><td>Стол кухонный</td><td class="r num">60</td><td class="r num">84%</td><td class="r num">9 517 ₽</td><td class="r num strong">571 041 ₽</td></tr>
+        <tr><td class="strong">112444006</td><td>Стол кухонный обеденный раскладной</td><td class="r num">73</td><td class="r num">82%</td><td class="r num">7 777 ₽</td><td class="r num strong">567 734 ₽</td></tr>
+        <tr><td class="strong">112411644</td><td>Стол раздвижной 108 (138)×68×75</td><td class="r num">67</td><td class="r num">89%</td><td class="r num">6 934 ₽</td><td class="r num strong">464 602 ₽</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">04</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 5 — ТОЧКИ РОСТА 1-2 ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Точки роста · I</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">04 — Точки роста</span>
+    <h2>Где возьмём<br><span class="light">+3.85 млн ₽ в месяц.</span></h2>
+    <p>Не общие рассуждения, а конкретные действия с оценкой потенциала по данным из кабинета продавца.</p>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">01</div>
+        <div class="finding-title">Карточки без остатка: возобновить поставки</div>
+        <div class="finding-potential">+1.2 млн ₽/мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Сто четыре активные карточки приводят покупателей — 92 285 переходов за 90 дней — но на складе ноль остатка. Человек кладёт товар в корзину и уходит ни с чем. Это прямой потерянный спрос, который возвращается за одно действие: произвести и завезти товар.</p>
+        <ul class="finding-list">
+          <li><span class="sku">76250490</span><span class="name">Стол кухонный</span><span class="metric">11 498 кликов</span></li>
+          <li><span class="sku">112401713</span><span class="name">Стол овальный раздвижной</span><span class="metric">8 826 кликов</span></li>
+          <li><span class="sku">144719837</span><span class="name">Стол круглый раздвижной</span><span class="metric">3 292 клика</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">02</div>
+        <div class="finding-title">Падающие звёзды: вернуть в строй</div>
+        <div class="finding-potential">+0.6 млн ₽/мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Шесть позиций с падением заказов более чем наполовину за квартал. Все — из-за отсутствия остатка. Раньше продавались стабильно, теперь стоят.</p>
+        <ul class="finding-list">
+          <li><span class="sku">439553048</span><span class="name">Тумба напольная узкая</span><span class="metric">110 → 0</span></li>
+          <li><span class="sku">112428197</span><span class="name">Табурет для кухни, 2 шт</span><span class="metric">75 → 34</span></li>
+          <li><span class="sku">146283273</span><span class="name">Барная стойка для кухни</span><span class="metric">10 → 2</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">05</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 6 — ТОЧКИ РОСТА 3-5 ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Точки роста · II</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">04 — Точки роста (продолжение)</span>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">03</div>
+        <div class="finding-title">Звёзды: масштабировать рекламой</div>
+        <div class="finding-potential">+0.8 млн ₽/мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Тридцать семь позиций показали рост заказов более чем наполовину за квартал. Пять лидеров готовы переварить значительно больше спроса — нужно дать им остаток и влить рекламу.</p>
+        <ul class="finding-list">
+          <li><span class="sku">63243250</span><span class="name">Стол пристенный раздвижной</span><span class="metric">73 → 236</span></li>
+          <li><span class="sku">112411645</span><span class="name">Стол раздвижной 108 (138)</span><span class="metric">4 → 91</span></li>
+          <li><span class="sku">112444005</span><span class="name">Стол обеденный раскладной</span><span class="metric">56 → 146</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">04</div>
+        <div class="finding-title">Низкая конверсия: пересобрать карточки</div>
+        <div class="finding-potential">+0.4 млн ₽/мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Двадцать пять позиций с переходами более 500, но доля добавлений в корзину ниже 4% — при норме для мебели 6–10%. Почти все в нише «Стол кухонный раздвижной 108×68×75». Нужно пересобрать обложки, описания и характеристики.</p>
+        <ul class="finding-list">
+          <li><span class="sku">852746628</span><span class="name">Стол раздвижной 108 (138)×68×75</span><span class="metric">2.8% конв.</span></li>
+          <li><span class="sku">852746629</span><span class="name">Стол раздвижной 108 (138)×68×75</span><span class="metric">2.4% конв.</span></li>
+          <li><span class="sku">852746625</span><span class="name">Стол раздвижной 108 (138)×68×75</span><span class="metric">2.5% конв.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">05</div>
+        <div class="finding-title">Низкий выкуп: разбор причин отмен</div>
+        <div class="finding-potential">+0.15 млн ₽/мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Четыре позиции с заказами более 20 штук, но выкуп ниже 80% при норме 85% и выше. Нужно разобраться с причинами отмен и возвратов: качество, рассогласование описания и реальности, логистика.</p>
+        <ul class="finding-list">
+          <li><span class="sku">337507541</span><span class="name">Крепление для мебельных ножек</span><span class="metric">62% выкуп</span></li>
+          <li><span class="sku">144719837</span><span class="name">Стол раздвижной круглый</span><span class="metric">63% выкуп</span></li>
+          <li><span class="sku">120160785</span><span class="name">Стол раздвижной круглый</span><span class="metric">65% выкуп</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">06</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 7 — ПРОГНОЗ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Прогноз</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">05 — Прогноз</span>
+    <h2>Траектория<br><span class="light">на 90 дней.</span></h2>
+    <p>Сдержанный сценарий при реализации пяти точек роста. Учитывает естественный тренд плюс эффект от восстановления остатков и усиления рекламы на звёзды.</p>
+
+    <div class="forecast-wrap">
+      <div class="forecast-grid">
+        <div class="fc-item">
+          <div class="fc-stage">Сейчас</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar current" style="height: 54%;">4.5</div>
+          </div>
+          <div class="fc-value num">4.5M ₽</div>
+          <div class="fc-delta">Июнь 2026</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">+30 дней</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 76%;">6.3</div>
+          </div>
+          <div class="fc-value num">6.3M ₽</div>
+          <div class="fc-delta">+40%</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">+60 дней</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 90%;">7.5</div>
+          </div>
+          <div class="fc-value num">7.5M ₽</div>
+          <div class="fc-delta">+67%</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">+90 дней</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 100%;">8.4</div>
+          </div>
+          <div class="fc-value num">8.4M ₽</div>
+          <div class="fc-delta">+85%</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top: 8mm; font-size: 9.5pt; color: #777; font-style: italic;">Прогноз сдержанный. Не учитывает запуск новых позиций и сезонные пики (август-сентябрь — подготовка к учебному году, ноябрь-декабрь — новогодний пик).</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">07</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 8 — ПЛАН ДЕЙСТВИЙ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>План работы</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">06 — План работы</span>
+    <h2>Что делаем<br>и в каком порядке.</h2>
+
+    <div class="actions">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Действие</th>
+            <th class="r">Усилие</th>
+            <th class="r">Срок</th>
+            <th class="r">Потенциал</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="idx">i</td>
+            <td class="strong">Восстановить остатки на 20 ведущих карточек без товара<span class="desc-sub">Был спрос, нет товара — моментальная выручка</span></td>
+            <td class="r">Низкое</td>
+            <td class="r">0–7 дн.</td>
+            <td class="r accent num">+1 200 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">ii</td>
+            <td class="strong">Завезти остатки на 10 падающих звёзд<span class="desc-sub">Падение из-за отсутствия товара</span></td>
+            <td class="r">Низкое</td>
+            <td class="r">0–14 дн.</td>
+            <td class="r accent num">+600 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">iii</td>
+            <td class="strong">Усилить рекламу на 5 звёзд<span class="desc-sub">63243250, 112444005, 112411645, 76256797, 112444004</span></td>
+            <td class="r">Среднее</td>
+            <td class="r">7–30 дн.</td>
+            <td class="r accent num">+800 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">iv</td>
+            <td class="strong">Пересобрать 25 карточек с низкой долей добавлений в корзину<span class="desc-sub">Обложки, описания, характеристики</span></td>
+            <td class="r">Среднее</td>
+            <td class="r">14–45 дн.</td>
+            <td class="r accent num">+400 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">v</td>
+            <td class="strong">Разобрать позиции с низким выкупом<span class="desc-sub">Отзывы, причины отмен, качество</span></td>
+            <td class="r">Низкое</td>
+            <td class="r">14–30 дн.</td>
+            <td class="r accent num">+150 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">vi</td>
+            <td class="strong">Удалить 104 устаревших карточки<span class="desc-sub">Очистка каталога, фокус на активных</span></td>
+            <td class="r">Низкое</td>
+            <td class="r">30–60 дн.</td>
+            <td class="r num">—</td>
+          </tr>
+          <tr>
+            <td class="idx">vii</td>
+            <td class="strong">Расширить премиальную линейку<span class="desc-sub">Столы 8–12 тыс. ₽ — конкуренты здесь слабы</span></td>
+            <td class="r">Высокое</td>
+            <td class="r">60–90 дн.</td>
+            <td class="r accent num">+500 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">viii</td>
+            <td class="strong">Сократить время доставки<span class="desc-sub">5д 10ч → 4д, региональные склады</span></td>
+            <td class="r">Среднее</td>
+            <td class="r">30–60 дн.</td>
+            <td class="r accent num">+200 000 ₽</td>
+          </tr>
+          <tr class="total">
+            <td colspan="4">Всего потенциал</td>
+            <td class="r num">+3 850 000 ₽/мес</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">08</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 9 — ВОПРОСЫ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Valeria&amp;Home · Аудит</span>
+    <span>Вопросы</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">07 — Диалог с клиентом</span>
+    <h2>Пять вопросов<br>перед стартом.</h2>
+    <p>Эти вопросы помогут точнее настроить план под производственные возможности и стратегические цели клиента. Ответы определят, в каком порядке реализовывать шаги.</p>
+
+    <div class="questions">
+      <div class="q-item">Почему 104 карточки без остатка — это разовая заминка на производстве или постоянная практика работы?</div>
+      <div class="q-item">Пятнадцать ведущих позиций делают 75% выручки. Готовы снижать зависимость от лидеров или, наоборот, усиливать именно их?</div>
+      <div class="q-item">Какой текущий рекламный бюджет и его структура — автореклама, ручные кампании, реклама в чужих карточках?</div>
+      <div class="q-item">Какой минимальный объём партий вы готовы произвести за один цикл? Это определит, сколько карточек без товара удастся вернуть в строй одновременно.</div>
+      <div class="q-item">Какой процент выручки готовы вкладывать в рост в первые 90 дней? Обычный ориентир — 10–15%.</div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">09</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 10 — ЗАКЛЮЧЕНИЕ ============ -->
+<div class="page">
+  <div class="closing">
+    <div class="closing-mark">— Заключение</div>
+    <div class="closing-title">Берём.<br>Огонь.</div>
+    <div class="closing-body">
+      Valeria&amp;Home — редкий случай, когда магазин уже работает как часы, и задача агентства не «спасать», а ускорять. Растущая выручка, здоровая экономика, премиальное позиционирование, которое выдерживает цену 7 000+ ₽ в нише, где массовый рынок играет вокруг 2 000 ₽. И пять конкретных точек роста, которые за квартал добавляют столько же, сколько магазин делает сейчас.
+      <br><br>
+      Готовы приступить на следующей неделе.
+    </div>
+
+    <div class="signoff">
+      <div class="signoff-left">
+        <div class="name">Команда Proxima</div>
+        <div class="role">Аналитика · Продвижение · Контент</div>
+      </div>
+      <div class="signoff-right">
+        Аудит подготовлен 25.06.2026<br>
+        Источники · Кабинет WB, MPStats<br>
+        Конфиденциально · Для клиента
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">10</span>
+  </div>
+</div>
+
+</body>
+</html>

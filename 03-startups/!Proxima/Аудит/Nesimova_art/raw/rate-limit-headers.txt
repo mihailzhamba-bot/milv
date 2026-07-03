@@ -1,0 +1,21 @@
+HTTP/2 429 
+server: Angie
+date: Thu, 02 Jul 2026 05:44:30 GMT
+content-type: application/problem+json
+content-length: 407
+content-language: en
+content-language: ru
+x-s2s-server: s2sauth-ca
+x-request-id: 6b4ce1b94c83490cb184aa55b723e346
+access-control-allow-methods: GET, HEAD, POST, PUT, DELETE, CONNECT, OPTIONS, TRACE, PATCH
+access-control-max-age: 100
+x-s2s-response-by: itself
+x-s2s-request-id-mirrored: 6b4ce1b94c83490cb184aa55b723e346
+x-ratelimit-reset: 437
+x-ratelimit-limit: 1
+x-ratelimit-retry: 437
+access-control-allow-origin: *
+access-control-allow-headers: Content-Type, Authorization, Limit
+strict-transport-security: max-age=31536000; includeSubDomains
+strict-transport-security: max-age=31536000; preload;
+

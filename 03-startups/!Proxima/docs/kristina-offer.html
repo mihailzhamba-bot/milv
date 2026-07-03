@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Кристине - предложение от Mike</title>
+<style>
+  @page {
+    size: A4;
+    margin: 16mm 14mm 18mm 14mm;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    color: #1f2937;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .cover {
+    page-break-after: always;
+    padding-top: 12mm;
+  }
+  .cover .eyebrow {
+    color: #d97706;
+    font-size: 9.5pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 14pt;
+  }
+  .cover h1 {
+    font-size: 26pt;
+    line-height: 1.15;
+    margin: 0 0 12pt 0;
+    color: #1a365d;
+    font-weight: 700;
+  }
+  .cover .lead {
+    font-size: 12pt;
+    line-height: 1.55;
+    color: #374151;
+    margin: 14pt 0 0 0;
+  }
+  .cover .meta {
+    margin-top: 30mm;
+    border-top: 2pt solid #1a365d;
+    padding-top: 10pt;
+    font-size: 10pt;
+    color: #4b5563;
+  }
+  .cover .meta strong { color: #1a365d; }
+
+  h2 {
+    font-size: 14pt;
+    color: #1a365d;
+    margin: 16pt 0 6pt 0;
+    padding-bottom: 3pt;
+    border-bottom: 1pt solid #e5e7eb;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11pt;
+    color: #1a365d;
+    margin: 10pt 0 4pt 0;
+    page-break-after: avoid;
+  }
+  p { margin: 6pt 0; }
+  ul { margin: 5pt 0; padding-left: 16pt; }
+  li { margin: 3pt 0; }
+  strong { color: #111827; }
+
+  .callout {
+    background: #f8fafc;
+    border-left: 3pt solid #d97706;
+    padding: 8pt 12pt;
+    margin: 10pt 0;
+    font-size: 10pt;
+  }
+  .callout.warm { border-left-color: #d97706; background: #fffbeb; }
+  .callout.blue { border-left-color: #1a365d; background: #eff6ff; }
+  .callout.green { border-left-color: #059669; background: #ecfdf5; }
+  .callout.red { border-left-color: #dc2626; background: #fef2f2; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8pt 0;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #1a365d;
+    color: #fff;
+    text-align: left;
+    padding: 5pt 7pt;
+    font-weight: 600;
+    font-size: 9pt;
+  }
+  td {
+    padding: 5pt 7pt;
+    border-bottom: 0.5pt solid #e5e7eb;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+
+  .two-col {
+    display: flex;
+    gap: 8pt;
+    margin: 8pt 0;
+    page-break-inside: avoid;
+  }
+  .two-col > div { flex: 1; }
+
+  .quote {
+    font-style: italic;
+    color: #4b5563;
+    padding: 6pt 14pt;
+    border-left: 2pt solid #d97706;
+    margin: 8pt 0;
+    font-size: 10pt;
+  }
+
+  .priority {
+    background: #fffbeb;
+    border: 0.5pt solid #fde68a;
+    border-radius: 4pt;
+    padding: 7pt 10pt;
+    margin: 5pt 0;
+    page-break-inside: avoid;
+  }
+  .priority .num {
+    color: #d97706;
+    font-weight: 700;
+    font-size: 11pt;
+  }
+  .priority .title {
+    color: #1a365d;
+    font-weight: 600;
+    margin-left: 4pt;
+  }
+
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding-left: 18pt; position: relative; margin: 4pt 0; }
+  .checklist li:before {
+    content: "✓";
+    color: #059669;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+  }
+  .xlist { list-style: none; padding-left: 0; }
+  .xlist li { padding-left: 18pt; position: relative; margin: 4pt 0; }
+  .xlist li:before {
+    content: "✕";
+    color: #dc2626;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+  }
+
+  .signoff {
+    margin-top: 16pt;
+    padding-top: 8pt;
+    border-top: 1pt solid #e5e7eb;
+    font-size: 10pt;
+    color: #374151;
+  }
+
+  .footer-note {
+    margin-top: 12pt;
+    padding-top: 6pt;
+    border-top: 0.5pt solid #e5e7eb;
+    font-size: 8.5pt;
+    color: #6b7280;
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= СТРАНИЦА 1: ОБЛОЖКА ======================= -->
+<section class="cover">
+  <div class="eyebrow">Личное предложение · Proxima</div>
+  <h1>Кристина,<br>я предлагаю тебе<br>повышение</h1>
+  <p class="lead">
+    9 лет ты тащила операционку агентства. Выращивала менеджеров с нуля. Закрывала магазины
+    за ушедшими. Сидела в личных кабинетах WB/Ozon, потому что «лучше я сама». Вела
+    трёхчасовые созвоны, потому что не умеешь расставлять границы. Это была нужная работа -
+    без тебя агентство бы не выжило.
+  </p>
+  <p class="lead">
+    Но так дальше не пойдёт. Ты выгоришь. И агентство потеряет bus factor, который сейчас
+    держится только на тебе. Я предлагаю тебе <strong>повышение до Head of Client Delivery</strong> -
+    управленческую роль с apex-подписью на дорожных картах, KPI, бонусом до 80k в квартал
+    и свободой от пожаротушения.
+  </p>
+  <div class="meta">
+    <p><strong>От:</strong> Mike</p>
+    <p><strong>Кому:</strong> Кристина</p>
+    <p><strong>Дата:</strong> 4 июля 2026</p>
+    <p><strong>Разговор:</strong> 90 минут, один на один</p>
+  </div>
+</section>
+
+<!-- ======================= СТРАНИЦА 2: ЧТО Я ВИЖУ + ЧТО МЕНЯЕТСЯ ======================= -->
+<h2>Что я в тебе вижу</h2>
+
+<p>Я провёл с тобой несколько 1-on-1. Вот что я услышал и увидел:</p>
+
+<ul>
+  <li><strong>Ты выращиваешь людей.</strong> Из тебя выходят сильные менеджеры - ты их впитываешь с нуля, менторишь, отдаёшь в свободное плавание. Это редкий навык.</li>
+  <li><strong>Ты лояльна до последнего.</strong> «Гору сверну, когда чувствую себя нужной». Это твой главный драйвер - и твоя уязвимость.</li>
+  <li><strong>Ты хранишь агентство в голове.</strong> Кто чем занимается, где доступы, что сломается без тебя. Это делает тебя незаменимой - и это же тебя убивает.</li>
+  <li><strong>Ты понимаешь P&amp;L клиентов глубже, чем кто-либо в команде.</strong> Ты знаешь, какой магазин какой выручки стоит, где просадки, где рост.</li>
+</ul>
+
+<p>И я увидел другое - то, от чего ты устала:</p>
+
+<ul>
+  <li>3-часовые созвоны с менеджерами, которые приходят «поныть» или спросить.</li>
+  <li>Сидение в личных кабинетах WB/Ozon - потому что «если не я, то кто».</li>
+  <li>«Синдром спасателя», как это называет Ольга. Бежишь тушить пожары, которые не твои.</li>
+  <li>К 5 вечера у тебя не остаётся сил на стратегию. Только операционка.</li>
+</ul>
+
+<div class="quote">
+  «Она во мне хотела видеть стратега, а я понимаю то, что я, даже не тут вопрос желания,
+  я физически не могу перестроиться на этот лад, потому что я реально постоянно
+  в операционке.» - ты, 1-on-1, 30 июня 2026
+</div>
+
+<h2>Что меняется</h2>
+
+<p>Я предлагаю тебе формальную роль <strong>Head of Client Delivery</strong> - руководителя
+клиентского сервиса. Это не «другая работа», это <strong>оформление того, чем ты уже
+занимаешься</strong>, но с двумя критическими изменениями:</p>
+
+<div class="two-col">
+  <div class="callout red">
+    <strong>Что уходит из твоих рук:</strong>
+    <ul class="xlist" style="margin: 6pt 0 0 0;">
+      <li>Личные кабинеты WB/Ozon (3+ часа/день)</li>
+      <li>3-часовые созвоны-вентиляции</li>
+      <li>Закрытие магазинов за ушедшими</li>
+      <li>Долгий онбординг менеджеров</li>
+      <li>Решение личных проблем команды</li>
+      <li>Личка после 18:00 и в выходные</li>
+      <li>Запоминание «где что лежит»</li>
+      <li>Пожаротушение как образ жизни</li>
+    </ul>
+  </div>
+  <div class="callout green">
+    <strong>Что приходит в твои руки:</strong>
+    <ul class="checklist" style="margin: 6pt 0 0 0;">
+      <li>Apex-подпись на дорожных картах</li>
+      <li>QBR раз в квартал с Ольгой и Mike'ом</li>
+      <li>Voice of Client - NPS по 15 клиентам</li>
+      <li>Распределение нагрузки менеджеров</li>
+      <li>Hire/fire рекомендация</li>
+      <li>Единый дашборд агентства</li>
+      <li>Office hours 10-14 + 15-18, после - недоступна</li>
+      <li>Тихий час 14-15 - для стратегии</li>
+    </ul>
+  </div>
+</div>
+
+<p>
+  Смысл простой: <strong>ты больше не «мамочка Кристина», к которой все бегут</strong>.
+  Ты - управленец с формальным авторитетом. Без твоей apex-подписи на дорожной карте клиент
+  не запущен в работу. Это и есть твой новый рычаг.
+</p>
+
+<!-- ======================= СТРАНИЦА 3: KPI + ГРАНИЦЫ ======================= -->
+<div class="pagebreak"></div>
+<h2>Зарплата и KPI</h2>
+
+<p>
+  Сейчас у тебя оклад 150k без формальных KPI. Я предлагаю <strong>фикс 130-150k + квартальный
+  бонус 30-80k</strong> за 5 измеримых метрик. Итого - effective 180-230k при достижении.
+</p>
+
+<table>
+  <tr>
+    <th style="width:5%">#</th>
+    <th style="width:33%">Метрика</th>
+    <th style="width:32%">Формула</th>
+    <th style="width:20%">Пороги → бонус</th>
+    <th style="width:10%">Weight</th>
+  </tr>
+  <tr>
+    <td><strong>1.1</strong></td>
+    <td><strong>CPA</strong><br>выполнение планов клиентами</td>
+    <td>Σ (факт GMVᵢ / план GMVᵢ) / N × 100%</td>
+    <td>≥80% → 15k<br>≥95% → 25k<br>≥110% → 40k</td>
+    <td><strong>40k</strong></td>
+  </tr>
+  <tr>
+    <td><strong>1.2</strong></td>
+    <td><strong>CRR</strong><br>client retention rate</td>
+    <td>N на конец / N на начало квартала × 100%</td>
+    <td>≥90% → 5k<br>≥95% → 10k<br>100% → 18k</td>
+    <td><strong>18k</strong></td>
+  </tr>
+  <tr>
+    <td><strong>2.1</strong></td>
+    <td><strong>Roadmap Coverage</strong></td>
+    <td>N клиентов с подписанной roadmap (обновлена ≤30 дней) / 15</td>
+    <td>≥80% → 6k<br>≥95% → 10k<br>100% → 12k</td>
+    <td><strong>12k</strong></td>
+  </tr>
+  <tr>
+    <td><strong>2.2</strong></td>
+    <td><strong>SLA Escalation Adherence</strong></td>
+    <td>N эскалаций решённых в SLA / N эскалаций × 100%</td>
+    <td>≥85% → 6k<br>≥95% → 10k<br>100% → 12k</td>
+    <td><strong>12k</strong></td>
+  </tr>
+  <tr>
+    <td><strong>3.1</strong></td>
+    <td><strong>Office Hours + No Firefighting</strong></td>
+    <td>(a) ≤45 ч/нед (Toggl)<br>И (b) ≤N нарушений «сама сделала за менеджера»</td>
+    <td>≤2 наруш. → 8k<br>≤5 → 5k<br>&gt;5 → 0k</td>
+    <td><strong>8k</strong></td>
+  </tr>
+</table>
+
+<div class="callout warm">
+  <strong>Метрика 3.1 - это твоё здоровье.</strong> 9 лет переработок, спина, магний Б6,
+  успокоительные. Я не хочу, чтобы ты повторила этот цикл. Метрика принудительно ограничивает
+  тебя 45 часами в неделю и штрафует за «сама сделаю». Это защита тебя от себя же.
+</div>
+
+<p>
+  <strong>Защита от нереалистичных планов</strong> (о которых ты сама говорила - «в некоторых
+  магазинах планы нереальные выставляются»): план каждого клиента подписываешь ты + я. Базовая
+  формула - <code>plan = avg(GMV last 3 months) × seasonal × growth_target</code>, где
+  growth_target ≤30% без письменного обоснования. План без твоей подписи - не валиден.
+</p>
+
+<h2>Границы с менеджерами</h2>
+
+<p>Это самая болезненная часть - ломаем паттерн «Кристина всегда рядом». Правила:</p>
+
+<ul>
+  <li><strong>Office hours:</strong> 10:00-14:00 и 15:00-18:00 МСК. С 14:00 до 15:00 - тихий час, ты недоступна. После 18:00 - только тикеты, на следующий день.</li>
+  <li><strong>SLA:</strong> Blocking (магазин встал) - 1 час. Standard (вопрос по процессу) - 4 часа. FYI - 24 часа. Это в твою пользу - ты знаешь, когда отвечать.</li>
+  <li><strong>Тикет в YouGile вместо лички.</strong> Шаблон: клиент, класс, что случилось, что уже попробовал менеджер, что нужно от тебя, дедлайн. Личка - только для blocking.</li>
+  <li><strong>Созвоны - 30 минут hard cut.</strong> Agenda обязательна, за 2 часа до. No agenda = no meeting. Это убивает 3-часовые «поговорим».</li>
+  <li><strong>Для эмоциональной вентиляции</strong> - отдельный канал #vent без SLA. Это не «менеджерская работа», это поддержка. Но не в твоё рабочее время.</li>
+</ul>
+
+<div class="callout blue">
+  <strong>Логика простая:</strong> ты не теряешь связь с командой. Ты теряешь хаос.
+  Менеджеры взбунтуются первые 2 недели - и это нормально. Mike первым начинает ставить
+  тикеты, показывает пример. Пилот со старшими (Ольга Исакова + 2 senior), потом rollout.
+  Grace-период 2 недели - нарушения не наказываются.
+</div>
+
+<!-- ======================= СТРАНИЦА 4: СТРАХИ + ПЛАН + ЧТО НУЖНО ======================= -->
+<div class="pagebreak"></div>
+<h2>Что я знаю про твои страхи</h2>
+
+<p>Ты в 1-on-1 была честной. Я тебя услышал. Отвечаю на каждый страх:</p>
+
+<table>
+  <tr>
+    <th style="width:35%">Твой страх (из разговора)</th>
+    <th>Что я предлагаю</th>
+  </tr>
+  <tr>
+    <td><strong>«Если я почувствую себя ненужной - это будет концом»</strong></td>
+    <td>Ты не станешь ненужной. Ты станешь нужной по-другому - не как мамочка, а как управленец. Apex-подпись на дорожных картах = формальный символ: без тебя работа не запускается.</td>
+  </tr>
+  <tr>
+    <td><strong>«Я боюсь этого исправления, мы уже не раз пробовали»</strong></td>
+    <td>Это не «исправление команды». Это формализация твоей роли и твоих границ. Команда не меняется - меняется то, как ты с ними работааешь. И есть grace-период 60 дней.</td>
+  </tr>
+  <tr>
+    <td><strong>«Менеджеры не будут воспринимать меня серьёзно»</strong></td>
+    <td>Apex-подпись на дорожной карте клиента - это формальный авторитет. Менеджер не может запустить работу без твоего одобрения. Это и есть «меня воспринимают серьёзно».</td>
+  </tr>
+  <tr>
+    <td><strong>«Я физически не могу перестроиться на стратега»</strong></td>
+    <td>Я не требую, чтобы ты стала стратегом за день. Метрика 3.1 (≤45 ч/нед) + тихий час 14-15 - это механизм, который <em>заставляет</em> тебя иметь время на стратегию. Постепенно.</td>
+  </tr>
+  <tr>
+    <td><strong>«У меня включается режим спасателя»</strong></td>
+    <td>Метрика 3.1 штрафует за «сама сделала за менеджера». Это внешняя рамка, которая помогает тебе остановиться. Не воля, а структура.</td>
+  </tr>
+  <tr>
+    <td><strong>«Структуры нет, у каждого магазина своя история»</strong></td>
+    <td>Это меняется. Единый дашборд, дорожные карты в Notion, backup roster. Твоя работа - owner этого, а не хранитель в голове.</td>
+  </tr>
+</table>
+
+<h2>60-дневный пилот</h2>
+
+<table>
+  <tr>
+    <th style="width:25%">Когда</th>
+    <th>Что происходит</th>
+  </tr>
+  <tr><td><strong>Неделя 1-2 (1-14 июля)</strong></td><td>Этот документ, разговор 4 июля. Пишешь feedback в пятницу 5 июля. Mike sync с Ольгой 10 июля, объявление команде 12 июля.</td></tr>
+  <tr><td><strong>Неделя 3-4 (15-28 июля)</strong></td><td>Пилот с тобой, Ольгой Исаковой и 2 senior. Roadmaps на 5 клиентов. Backup roster на 5 клиентов. Weekly retro 30 мин по пятницам с Mike'ом.</td></tr>
+  <tr><td><strong>Месяц 2 (29 июля - 31 авг)</strong></td><td>Rollout на всех 9 менеджеров. Roadmaps на все 15 клиентов. Backup roster 100%. Interim дашборд в Notion.</td></tr>
+  <tr><td><strong>1 сентября - QBR</strong></td><td>Презентация результатов Ольге и Mike'у. Решение: продолжаем / корректируем / откатываем.</td></tr>
+</table>
+
+<h2>Критерии успеха - что значит «пилот прошёл»</h2>
+
+<p>Пилот успешен, если к 31 августа выполнены <strong>≥4 из 6</strong>:</p>
+
+<ul class="checklist">
+  <li>Ты работаешь ≤45 часов в неделю (Toggl tracker)</li>
+  <li>100% клиентов имеют подписанную дорожную карту</li>
+  <li>≥90% обращений менеджеров идут через тикеты (не личку)</li>
+  <li>CPA по портфелю ≥80% (предварительный замер)</li>
+  <li>Backup roster покрывает 100% клиентов</li>
+  <li>На 1-on-1 ты сама говоришь: «я чувствую себя управленцем, а не спасателем»</li>
+</ul>
+
+<p>Если ≥4 - роль закрепляется постоянно, KPI переутверждается на Q4.<br>
+Если меньше - разбираемся на QBR, что сломалось. Это не провал, это diagnosis.</p>
+
+<h2>Что мне нужно от тебя на разговоре 4 июля</h2>
+
+<ul>
+  <li><strong>Честный ответ</strong> - принимаешь ли ты эту роль, или есть сомнения.</li>
+  <li><strong>Feedback по KPI</strong> - что не так, что изменить. Метрики будут жить с тобой.</li>
+  <li><strong>Свои границы</strong> - что ещё убрать из твоей зоны, что я не описал.</li>
+  <li><strong>Страхи, которые я не услышал</strong> - озвучь, даже если они кажутся нелепыми.</li>
+  <li><strong>Имя роли</strong> - «Head of Client Delivery» режет слух? Предложи свой вариант.</li>
+</ul>
+
+<div class="signoff">
+  <p>
+    Кристина, я здесь не для того, чтобы тебя «починить». Ты не сломана. Ты 9 лет тащила
+    агентство, потому что больше было некому. Сейчас я прошу тебя перестать быть единственным
+    человеком, на котором всё держится - и стать управленцем, который строит систему.
+    Это <em>повышение</em>. Голос менеджеров будет слышен через тебя, не через твою личку.
+  </p>
+  <p style="margin-top: 10pt;">
+    <strong>Mike</strong><br>
+    <span style="color: #6b7280; font-size: 9.5pt;">Если на разговоре 4 июля скажешь «нет» - без обид, обсудим что не так.</span>
+  </p>
+</div>
+
+<div class="footer-note">
+  Mike · Proxima · 30 июня 2026 · Предложение для Кристины v1
+</div>
+
+</body>
+</html>

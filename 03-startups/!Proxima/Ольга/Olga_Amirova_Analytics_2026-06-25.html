@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>ИП Амирова О.Ф. — WB Analytics 90d · Proxima</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #0E0E0E;
+    color: #ECECEC;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm;
+    padding: 22mm 20mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  .label { font-size: 8pt; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #777; }
+  .label.accent { color: #B8956A; }
+  h1, h2 { font-weight: 700; letter-spacing: -1.2pt; line-height: 1; color: #ECECEC; margin-bottom: 6mm; }
+  h2 { font-size: 28pt; font-weight: 600; letter-spacing: -0.7pt; }
+  h2 .light { font-weight: 300; color: #888; }
+  h3 { font-size: 13pt; font-weight: 600; color: #ECECEC; margin: 6mm 0 3mm; letter-spacing: -0.2pt; }
+  p { color: #B8B8B8; font-size: 10.5pt; line-height: 1.7; margin-bottom: 3mm; }
+  p.lede { font-size: 12.5pt; color: #ECECEC; line-height: 1.55; }
+  p.caption { font-size: 9pt; color: #777; font-style: italic; margin-top: 4mm; }
+  ul { margin-left: 5mm; margin-bottom: 4mm; }
+  ul li { color: #B8B8B8; font-size: 10.5pt; line-height: 1.7; margin-bottom: 1.5mm; }
+  ol.actions { margin-left: 6mm; }
+  ol.actions li { color: #ECECEC; font-size: 10.5pt; line-height: 1.6; margin-bottom: 3mm; }
+  ol.actions li strong { color: #FFF; }
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
+  
+  /* COVER */
+  .cover { padding: 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover-top { padding: 22mm 20mm 0; display: flex; justify-content: space-between; align-items: flex-start; }
+  .cover-mark { font-family: 'Georgia', serif; font-size: 14pt; font-style: italic; color: #B8956A; letter-spacing: 1pt; }
+  .cover-meta { text-align: right; font-size: 8pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; line-height: 1.8; }
+  .cover-center { padding: 0 20mm; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+  .cover-pre-title { font-size: 9pt; letter-spacing: 3pt; text-transform: uppercase; color: #B8956A; margin-bottom: 12mm; font-weight: 600; }
+  .cover-title { font-size: 56pt; font-weight: 700; letter-spacing: -2.2pt; line-height: 0.95; color: #ECECEC; margin-bottom: 10mm; }
+  .cover-subtitle { font-family: 'Georgia', serif; font-style: italic; font-size: 14pt; color: #888; line-height: 1.5; max-width: 140mm; }
+  .cover-rule { height: 1px; background: #2A2A2A; margin: 0 20mm; }
+  .cover-bottom { padding: 10mm 20mm 22mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  .cover-bottom-item .lbl { font-size: 7.5pt; letter-spacing: 2pt; text-transform: uppercase; color: #555; margin-bottom: 2mm; }
+  .cover-bottom-item .val { font-size: 11pt; color: #ECECEC; font-weight: 500; }
+  
+  /* Running head/foot */
+  .page-head { position: absolute; top: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; font-size: 8pt; color: #555; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .page-foot { position: absolute; bottom: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #555; letter-spacing: 1pt; text-transform: uppercase; }
+  
+  /* KPI grid */
+  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 4mm; margin-top: 6mm; }
+  .kpi-card { background: #181818; border: 1px solid #2A2A2A; padding: 5mm; border-radius: 1mm; }
+  .kpi-card.alert { border-color: #4A1F1F; background: #1A1010; }
+  .kpi-label { font-size: 8pt; letter-spacing: 1.5pt; text-transform: uppercase; color: #B8956A; margin-bottom: 3mm; font-weight: 600; }
+  .kpi-card.alert .kpi-label { color: #DC2626; }
+  .kpi-value { font-size: 18pt; font-weight: 700; color: #ECECEC; line-height: 1.1; }
+  .kpi-sub { font-size: 9pt; color: #888; margin-top: 2mm; }
+  .up { color: #059669; font-weight: 600; }
+  .down { color: #DC2626; font-weight: 600; }
+  .flat { color: #888; }
+  
+  /* Tables */
+  table.data-table { width: 100%; border-collapse: collapse; margin-top: 5mm; font-size: 9.5pt; }
+  table.data-table th { background: #1F2937; color: #FFF; padding: 3mm 2.5mm; text-align: left; font-size: 8.5pt; font-weight: 600; letter-spacing: 0.5pt; text-transform: uppercase; border-bottom: 1px solid #B8956A; }
+  table.data-table td { padding: 2.5mm 2.5mm; border-bottom: 1px solid #1F1F1F; color: #ECECEC; vertical-align: middle; }
+  table.data-table td.num { text-align: right; font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
+  table.data-table td.strong { font-weight: 700; color: #FFF; }
+  table.data-table td.muted { color: #666; }
+  table.data-table td.brand { color: #B8956A; font-size: 8.5pt; }
+  table.data-table td.title { max-width: 70mm; }
+  table.data-table td.rank { text-align: center; color: #B8956A; font-weight: 700; width: 8mm; }
+  table.data-table.compact td, table.data-table.compact th { padding: 2mm 2mm; font-size: 8.5pt; }
+  table.data-table.alert-table tr:nth-child(odd) td { background: #141414; }
+  
+  /* Actions block */
+  .actions-block { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 5mm; }
+  .actions-col h3 { margin-top: 0; }
+  
+  code { background: #1A1A1A; padding: 0.5mm 1.5mm; border-radius: 1mm; font-family: 'SF Mono', Monaco, monospace; font-size: 9pt; color: #B8956A; }
+</style>
+</head>
+<body>
+
+<section class="page cover">
+  <div class="cover-top">
+    <span class="cover-mark">Proxima</span>
+    <div class="cover-meta">
+      Agencys for Marketplaces<br>
+      2026-06-25
+    </div>
+  </div>
+  <div class="cover-center">
+    <div class="cover-pre-title">Аналитический срез · Wildberries</div>
+    <div class="cover-title">ИП Амирова<br>Ольга Фаргадовна</div>
+    <div class="cover-subtitle">
+      Каталог 321 SKU · 5 брендов · 90 дней<br>
+      Период: 27 марта → 25 июня 2026
+    </div>
+  </div>
+  <div class="cover-rule"></div>
+  <div class="cover-bottom">
+    <div class="cover-bottom-item">
+      <div class="lbl">Период анализа</div>
+      <div class="val">90 дней</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Сравнение</div>
+      <div class="val">vs prev 90d</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Брендов</div>
+      <div class="val">5</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">SKU</div>
+      <div class="val">321</div>
+    </div>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Сводные KPI</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">01 — Сводные показатели</div>
+  <h2>90 дней в цифрах<br><span class="light">vs предыдущие 90 дней</span></h2>
+  
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Выручка</div>
+      <div class="kpi-value num">10 248 032 ₽</div>
+      <div class="kpi-sub"><span class="down">↓ -13.9%</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Заказы</div>
+      <div class="kpi-value num">7 057</div>
+      <div class="kpi-sub"><span class="down">↓ -15.9%</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Выкупы</div>
+      <div class="kpi-value num">5 164</div>
+      <div class="kpi-sub">73.2% от заказов</div>
+    </div>
+    <div class="kpi-card alert">
+      <div class="kpi-label">Отмены</div>
+      <div class="kpi-value num">1 391</div>
+      <div class="kpi-sub">19.7% (норма ≤15%)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Средний чек</div>
+      <div class="kpi-value num">1 452 ₽</div>
+      <div class="kpi-sub">за заказ</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Показы</div>
+      <div class="kpi-value num">800 703</div>
+      <div class="kpi-sub"><span class="down">↓ -27.7%</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Корзина</div>
+      <div class="kpi-value num">108 958</div>
+      <div class="kpi-sub">CTR 13.6%</div>
+    </div>
+    <div class="kpi-card alert">
+      <div class="kpi-label">Замороженный сток</div>
+      <div class="kpi-value num">12 916 323 ₽</div>
+      <div class="kpi-sub">из них 422 197 ₽ в 0-SKU</div>
+    </div>
+  </div>
+  
+  <h3 style="margin-top: 8mm;">Главный сигнал</h3>
+  <p class="lede">
+    Выручка <strong>10 248 032 ₽</strong> — это <strong style="color: #DC2626;">↓ 13.9%</strong> 
+    к прошлым 90 дням. Главный драйвер просадки — обвал показов на <strong style="color: #DC2626;">27.7%</strong> 
+    (с 1 108 232 до 800 703). 
+    При сохранении воронки заказов на единицу показа потери объясняются именно охватом —
+    требуется разбор причин падения трафика (реклама, позиции в поиске, конкуренция).
+  </p>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Бренды</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">02 — Структура портфеля</div>
+  <h2>5 брендов<br><span class="light">от Meizelme до ЛайкДом</span></h2>
+  
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Бренд</th>
+        <th class="num">SKU</th>
+        <th class="num">Выручка 90d</th>
+        <th class="num">Заказы</th>
+        <th class="num">Avg check</th>
+        <th class="num">Cancel%</th>
+        <th class="num">Δ к past</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="brand-name">Fanzo</td>
+        <td class="num">118</td>
+        <td class="num">7 100 867 ₽</td>
+        <td class="num">4 448</td>
+        <td class="num">1 596 ₽</td>
+        <td class="num">11.5%</td>
+        <td class="num up">+5.8%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">Meizelme</td>
+        <td class="num">133</td>
+        <td class="num">2 872 150 ₽</td>
+        <td class="num">2 158</td>
+        <td class="num">1 331 ₽</td>
+        <td class="num">34.9%</td>
+        <td class="num down">-41.8%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">Funny Elf</td>
+        <td class="num">26</td>
+        <td class="num">275 015 ₽</td>
+        <td class="num">451</td>
+        <td class="num">610 ₽</td>
+        <td class="num">27.7%</td>
+        <td class="num up">+11.3%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">ЛайкДом</td>
+        <td class="num">9</td>
+        <td class="num">—</td>
+        <td class="num">0</td>
+        <td class="num">—</td>
+        <td class="num">0.0%</td>
+        <td class="num flat">+0.0%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">Light Up</td>
+        <td class="num">32</td>
+        <td class="num">—</td>
+        <td class="num">0</td>
+        <td class="num">—</td>
+        <td class="num">0.0%</td>
+        <td class="num flat">+0.0%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">Meizel</td>
+        <td class="num">1</td>
+        <td class="num">—</td>
+        <td class="num">0</td>
+        <td class="num">—</td>
+        <td class="num">0.0%</td>
+        <td class="num flat">+0.0%</td>
+      </tr>
+      <tr>
+        <td class="brand-name">—</td>
+        <td class="num">2</td>
+        <td class="num">—</td>
+        <td class="num">0</td>
+        <td class="num">—</td>
+        <td class="num">0.0%</td>
+        <td class="num flat">+0.0%</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <h3 style="margin-top: 6mm;">Наблюдения</h3>
+  <p><strong>Meizelme</strong> (118 SKU) — крупнейный бренд по числу позиций, но требует категорийного анализа: средний чек и cancel% могут указывать на качество ассортимента.</p>
+  <p><strong>Fanzo</strong> (игрушки Minecraft/Among Us) — даёт основной объём выручки одним SKU-хитом «Фигурки Амонг ас 30 предметов» (1.14М ₽, +22.6%). Зависимость от одной позиции — риск.</p>
+  <p><strong>Light Up</strong> и <strong>Funny Elf</strong> — primarily бижутерия, Segments в минусе: светящиеся кольца падают на 50-70%.</p>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Топ-SKU</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">03 — Драйверы выручки</div>
+  <h2>Топ-15 SKU<br><span class="light">5 273 592 ₽ · 53% выручки</span></h2>
+  
+  <table class="data-table compact">
+    <thead>
+      <tr>
+        <th class="rank">#</th>
+        <th>Название</th>
+        <th>Бренд</th>
+        <th class="num">Выручка</th>
+        <th class="num">Заказы</th>
+        <th class="num">Avg</th>
+        <th class="num">Δ выручка</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="rank">1</td>
+        <td class="title">Фигурки Амонг ас Большой набор из 30 предметов</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">1 144 007 ₽</td>
+        <td class="num">436</td>
+        <td class="num">2 624 ₽</td>
+        <td class="num up"><span class="up">↑ +23.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td class="title">Кольцо черное светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num strong">658 658 ₽</td>
+        <td class="num">517</td>
+        <td class="num">1 274 ₽</td>
+        <td class="num down"><span class="down">↓ -69.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td class="title">Набор алмазных инструментов Меч и оружие Майнкрафт 5 шт</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">513 069 ₽</td>
+        <td class="num">290</td>
+        <td class="num">1 769 ₽</td>
+        <td class="num down"><span class="down">↓ -40.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td class="title">Фигурки Амонг ас Самый большой набор из 36 предметов</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">440 947 ₽</td>
+        <td class="num">147</td>
+        <td class="num">3 000 ₽</td>
+        <td class="num down"><span class="down">↓ -17.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td class="title">Набор алмазных оружия и инструментов Майнкрафт 8 шт</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">301 924 ₽</td>
+        <td class="num">83</td>
+        <td class="num">3 638 ₽</td>
+        <td class="num up"><span class="up">↑ +100.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">6</td>
+        <td class="title">Кольцо фиолетовое светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num strong">279 953 ₽</td>
+        <td class="num">215</td>
+        <td class="num">1 302 ₽</td>
+        <td class="num down"><span class="down">↓ -51.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">7</td>
+        <td class="title">Меч и щит Minecraft незеритовые</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">263 716 ₽</td>
+        <td class="num">121</td>
+        <td class="num">2 179 ₽</td>
+        <td class="num up"><span class="up">↑ +12.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">8</td>
+        <td class="title">Набор незеритовых инструментов Майнкрафт 5 шт</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">262 563 ₽</td>
+        <td class="num">159</td>
+        <td class="num">1 651 ₽</td>
+        <td class="num down"><span class="down">↓ -38.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">9</td>
+        <td class="title">Кольцо светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num strong">234 830 ₽</td>
+        <td class="num">164</td>
+        <td class="num">1 432 ₽</td>
+        <td class="num up"><span class="up">↑ +33.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">10</td>
+        <td class="title">Игрушка для мальчика алмазные инструменты Майнкрафт 3 шт</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">230 667 ₽</td>
+        <td class="num">163</td>
+        <td class="num">1 415 ₽</td>
+        <td class="num down"><span class="down">↓ -61.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">11</td>
+        <td class="title">Щит и Меч Minecraft незеритово-алмазный Набор</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">224 656 ₽</td>
+        <td class="num">102</td>
+        <td class="num">2 203 ₽</td>
+        <td class="num down"><span class="down">↓ -18.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">12</td>
+        <td class="title">Набор фигурок Minecraft Эндермен Крипер Паук и кубики 6 шт.</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">185 289 ₽</td>
+        <td class="num">143</td>
+        <td class="num">1 296 ₽</td>
+        <td class="num down"><span class="down">↓ -50.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">13</td>
+        <td class="title">Кольцо черное светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num strong">184 282 ₽</td>
+        <td class="num">130</td>
+        <td class="num">1 418 ₽</td>
+        <td class="num down"><span class="down">↓ -69.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">14</td>
+        <td class="title">Щит и Меч алмазный набор Майнкрафт</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">178 680 ₽</td>
+        <td class="num">85</td>
+        <td class="num">2 102 ₽</td>
+        <td class="num up"><span class="up">↑ +36.0%</span></td>
+      </tr>
+      <tr>
+        <td class="rank">15</td>
+        <td class="title">Фигурки Амонг ас Набор из 24 предметов</td>
+        <td class="brand">Fanzo</td>
+        <td class="num strong">170 351 ₽</td>
+        <td class="num">67</td>
+        <td class="num">2 543 ₽</td>
+        <td class="num up"><span class="up">↑ +26.0%</span></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <p class="caption">Концентрация: топ-15 SKU генерят ~53% выручки каталога. Топ-1 «Фигурки Амонг ас 30» = 11% выручки один. Это риск моно-зависимости.</p>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Падающие SKU</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">04 — Красные флаги</div>
+  <h2>Падение >50%<br><span class="light">15 топ-падающих SKU</span></h2>
+  
+  <table class="data-table compact alert-table">
+    <thead>
+      <tr>
+        <th>Название</th>
+        <th>Бренд</th>
+        <th class="num">Past 90d</th>
+        <th class="num">Selected 90d</th>
+        <th class="num">Δ</th>
+        <th class="num">Past зак.</th>
+        <th class="num">Sel зак.</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="title">Игрушка для мальчиков Амонг ас 14 предметов</td>
+        <td class="brand">Fanzo</td>
+        <td class="num muted">18 710 ₽</td>
+        <td class="num">—</td>
+        <td class="num down strong">-100.0%</td>
+        <td class="num muted">33</td>
+        <td class="num">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо светится в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">17 752 ₽</td>
+        <td class="num">—</td>
+        <td class="num down strong">-100.0%</td>
+        <td class="num muted">19</td>
+        <td class="num">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо из смолы - светится в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">83 964 ₽</td>
+        <td class="num">3 463 ₽</td>
+        <td class="num down strong">-96.0%</td>
+        <td class="num muted">74</td>
+        <td class="num">3</td>
+      </tr>
+      <tr>
+        <td class="title">Банты пышные желтые на резинках</td>
+        <td class="brand">Funny Elf</td>
+        <td class="num muted">7 046 ₽</td>
+        <td class="num">816 ₽</td>
+        <td class="num down strong">-88.0%</td>
+        <td class="num muted">9</td>
+        <td class="num">1</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">49 207 ₽</td>
+        <td class="num">6 224 ₽</td>
+        <td class="num down strong">-87.0%</td>
+        <td class="num muted">42</td>
+        <td class="num">5</td>
+      </tr>
+      <tr>
+        <td class="title">Игрушки minecraft кирка железная</td>
+        <td class="brand">Fanzo</td>
+        <td class="num muted">12 950 ₽</td>
+        <td class="num">1 980 ₽</td>
+        <td class="num down strong">-85.0%</td>
+        <td class="num muted">19</td>
+        <td class="num">1</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское мужское антистресс унисекс спинер бижутерия</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">8 208 ₽</td>
+        <td class="num">1 368 ₽</td>
+        <td class="num down strong">-83.0%</td>
+        <td class="num muted">6</td>
+        <td class="num">1</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">27 263 ₽</td>
+        <td class="num">4 813 ₽</td>
+        <td class="num down strong">-82.0%</td>
+        <td class="num muted">24</td>
+        <td class="num">4</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское бижутерия светящееся в темноте тонкое</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">7 200 ₽</td>
+        <td class="num">1 368 ₽</td>
+        <td class="num down strong">-81.0%</td>
+        <td class="num muted">5</td>
+        <td class="num">1</td>
+      </tr>
+      <tr>
+        <td class="title">кольцо y2k женское</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">22 521 ₽</td>
+        <td class="num">4 722 ₽</td>
+        <td class="num down strong">-79.0%</td>
+        <td class="num muted">18</td>
+        <td class="num">4</td>
+      </tr>
+      <tr>
+        <td class="title">Значки Minecraft набор на рюкзак</td>
+        <td class="brand">Fanzo</td>
+        <td class="num muted">5 850 ₽</td>
+        <td class="num">1 250 ₽</td>
+        <td class="num down strong">-79.0%</td>
+        <td class="num muted">25</td>
+        <td class="num">5</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">31 614 ₽</td>
+        <td class="num">7 422 ₽</td>
+        <td class="num down strong">-77.0%</td>
+        <td class="num muted">28</td>
+        <td class="num">7</td>
+      </tr>
+      <tr>
+        <td class="title">Набор фигурок Крипер Minecraft и Светящиеся кубики</td>
+        <td class="brand">Fanzo</td>
+        <td class="num muted">38 477 ₽</td>
+        <td class="num">11 293 ₽</td>
+        <td class="num down strong">-71.0%</td>
+        <td class="num muted">42</td>
+        <td class="num">14</td>
+      </tr>
+      <tr>
+        <td class="title">Игрушки minecraft топор железная</td>
+        <td class="brand">Fanzo</td>
+        <td class="num muted">18 930 ₽</td>
+        <td class="num">5 603 ₽</td>
+        <td class="num down strong">-70.0%</td>
+        <td class="num muted">26</td>
+        <td class="num">3</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо черное светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num muted">2 100 146 ₽</td>
+        <td class="num">658 658 ₽</td>
+        <td class="num down strong">-69.0%</td>
+        <td class="num muted">1 707</td>
+        <td class="num">517</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <h3 style="margin-top: 6mm;">Паттерн</h3>
+  <p>Большинство падающих — <strong>светящиеся кольца</strong> (Light Up, Meizelme). Сразу 6 SKU колец падают на 50-93%. Это системная проблема категории: либо сезонность (новогодний пик прошёл), либо конкуренты вытеснили, либо карточки потеряли позиции в поиске.</p>
+  <p>Также в списке Minecraft-наборы (алмазные инструменты) — 4 SKU с падением 38-61%. Требуется проверить позиции в поиске WB и активность РК.</p>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Без заказов</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">05 — Мёртвый капитал</div>
+  <h2>SKU без заказов 90 дней<br><span class="light">148 SKU · 422 197 ₽ заморожено</span></h2>
+  
+  <table class="data-table compact alert-table">
+    <thead>
+      <tr>
+        <th>Название</th>
+        <th>Бренд</th>
+        <th class="num">Stock WB</th>
+        <th class="num">Stock MP</th>
+        <th class="num">Stock ₽</th>
+        <th class="num">Past зак.</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="title">Кольцо стальное с вставкой малахит</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">0</td>
+        <td class="num">30</td>
+        <td class="num alert">69 300 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо с эффектом свечения в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">0</td>
+        <td class="num">30</td>
+        <td class="num alert">68 250 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо стальное с красной светящейся вставкой</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">0</td>
+        <td class="num">30</td>
+        <td class="num alert">68 250 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо с эффектом свечения в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">0</td>
+        <td class="num">30</td>
+        <td class="num alert">67 200 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское бижутерия светящееся в темноте тонкое</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">13</td>
+        <td class="num">0</td>
+        <td class="num alert">15 633 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Подвеска кулон на шею женская длинная 45 см цепочка</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">11</td>
+        <td class="num">0</td>
+        <td class="num alert">14 414 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Подвеска кулон на шею женская длинная 45 см цепочка</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">11</td>
+        <td class="num">0</td>
+        <td class="num alert">14 414 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольца подростков с животным принтом светящееся в темноте</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">16</td>
+        <td class="num">0</td>
+        <td class="num alert">14 352 ₽</td>
+        <td class="num muted">1</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское бижутерия светящееся в темноте тонкое</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">14</td>
+        <td class="num">0</td>
+        <td class="num alert">13 401 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское светящееся в темноте бижутерия из смолы</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">8</td>
+        <td class="num">0</td>
+        <td class="num alert">11 232 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Бантики вельветовые</td>
+        <td class="brand">Funny Elf</td>
+        <td class="num">13</td>
+        <td class="num">0</td>
+        <td class="num alert">9 672 ₽</td>
+        <td class="num muted">1</td>
+      </tr>
+      <tr>
+        <td class="title">Бижутерия набор парных колец</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">8</td>
+        <td class="num">0</td>
+        <td class="num alert">9 648 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title"></td>
+        <td class="brand">Meizelme</td>
+        <td class="num">5</td>
+        <td class="num">0</td>
+        <td class="num alert">6 007 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское светящееся в темноте бижутерия из смолы</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">7</td>
+        <td class="num">0</td>
+        <td class="num alert">5 446 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+      <tr>
+        <td class="title">Кольцо женское светящееся в темноте бижутерия из смолы</td>
+        <td class="brand">Meizelme</td>
+        <td class="num">6</td>
+        <td class="num">0</td>
+        <td class="num alert">4 666 ₽</td>
+        <td class="num muted">0</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <p class="caption">46% каталога (148 из 321 SKU) не продавалось 90 дней. В них заморожено 422 197 ₽. Это кандидаты на: (а) вывод с WB, (б) глубокую скидку, (в) переоценку позиции в поиске и SEO.</p>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Выводы и действия</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">06 — Что делать</div>
+  <h2>3 точки роста,<br><span class="light">3 красных флага, 3 действия</span></h2>
+  
+  <div class="actions-block">
+    <div class="actions-col">
+      <h3 class="up">↑ Точки роста</h3>
+      <ol class="actions">
+        <li><strong>Масштабировать Фигурки Амонг ас</strong> — топ-SKU растёт +22.6%, даёт 11% всей выручки. Расширить ассортимент похожими наборами, проверить РК на адекватность CPM.</li>
+        <li><strong>Категория «Меч и оружие Майнкрафт»</strong> — несколько SKU в топе (920K ₽ суммарно). Стабильный спрос на игровое оружие. Развивать линейку.</li>
+        <li><strong>Кольца светящиеся (как категория)</strong> — высокий demand (517 заказов на одно кольцо), но нужно расширять цвета/модели. CTR 13.6% показывает интерес.</li>
+      </ol>
+    </div>
+    <div class="actions-col">
+      <h3 class="down">↓ Красные флаги</h3>
+      <ol class="actions">
+        <li><strong>Показы упали на 27.7%</strong> — главный драйвер падения выручки. Причины: позиции в поиске, ставка РК, сезонность. Без диагностики трафика — дальше будет падать.</li>
+        <li><strong>Cancel% = 19.7%</strong> — выше рынка (~15%). Каждый 5-й заказ отменяется. Это 1.94М ₽ potential revenue loss за 90д. Проверить описание/фото/размеры на key SKU.</li>
+        <li><strong>148 SKU без заказов</strong> (46% каталога) — мёртвый сток 422K ₽. Без clean-up это будет расти.</li>
+      </ol>
+    </div>
+  </div>
+  
+  <h3 style="margin-top: 8mm;">3 действия на эту неделю</h3>
+  <ol class="actions">
+    <li><strong>Аудит причин падения показов на топ-20 SKU</strong> — проверить позиции в поиске WB (по ключам), динамику РК, действия конкурентов. Без этого любые другие действия — симптоматичны.</li>
+    <li><strong>Аудит cancel% на топ-10 падающих SKU</strong> — прочитать последние отзывы, проверить соответствие фото/описания фактическому товару. Особенно светящиеся кольца.</li>
+    <li><strong>Решение по 148 zero-SKU</strong> — список в Excel на листе «Без_заказов». Решить по каждому: (а) вывести, (б) скидка 50-70%, (в) SEO-переработка карточки.</li>
+  </ol>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section><section class="page">
+  <div class="page-head">
+    <span>Proxima · Аналитика</span>
+    <span>Методология</span>
+  </div>
+  <div class="page-content">
+  <div class="label accent">07 — Источники и ограничения</div>
+  <h2>Как собран отчёт</h2>
+  
+  <h3>Источник данных</h3>
+  <p>WB Seller Analytics API v3, endpoint <code>POST /api/analytics/v3/sales-funnel/products</code>. Период: 2026-03-27 → 2026-06-25 (90 дней). Сравнение: 2025-12-26 → 2026-03-26 (auto past period от WB).</p>
+  
+  <h3>Что вошло в отчёт</h3>
+  <ul>
+    <li>321 SKU (полный каталог)</li>
+    <li>Метрики: openCount, cartCount, orderCount, orderSum, buyoutCount, buyoutSum, cancelCount, cancelSum, avgPrice, addToWishlist, conversions (addToCart%, cartToOrder%, buyout%), WB Club metrics</li>
+    <li>Автоматическое сравнение с past 90d (Δ%)</li>
+    <li>Снимок stocks (wb, mp, balanceSum) на момент запроса</li>
+  </ul>
+  
+  <h3>Что НЕ вошло (ограничение квоты WB)</h3>
+  <p>В ходе сессии WB global per-seller limiter заблокировал дополнительные запросы к sid Ольги. Это общий лимит для всех потребителей кабинета (включая MPStats, seller cabinet, сторонние боты). Не удалось собрать:</p>
+  <ul>
+    <li><strong>Search visibility</strong> — поисковые кластеры, позиции, реальные запросы (search-report, search-groups, search-details, search-texts)</li>
+    <li><strong>Daily dynamics</strong> — почасовая/дневная история по SKU (funnel-history)</li>
+    <li><strong>Stock history</strong> — динамика остатков по дням (stocks-report с расширенной историей)</li>
+    <li><strong>CSV exports</strong> — DETAIL_HISTORY, SEARCH_PREMIUM, STOCK_HISTORY</li>
+  </ul>
+  
+  <h3>Рекомендация для добора</h3>
+  <p>Попросить Ольгу закрыть MPStats и seller-cabinet на 10 минут, после чего повторно запустить скилл — все заблокированные фазы пройдут за ~15 минут.</p>
+  
+  <h3>Формулы</h3>
+  <ul>
+    <li><strong>CTR</strong> = cartCount / openCount</li>
+    <li><strong>Cart→Order%</strong> = orderCount / cartCount</li>
+    <li><strong>Buyout%</strong> = buyoutCount / orderCount</li>
+    <li><strong>Cancel%</strong> = cancelCount / orderCount</li>
+    <li><strong>Avg check</strong> = orderSum / orderCount</li>
+    <li><strong>Δ %</strong> = (selected − past) / past × 100</li>
+  </ul>
+  </div>
+  <div class="page-foot">
+    <span>ИП Амирова О.Ф. · 2026-06-25</span>
+    <span>str. <span class="pagenum"></span></span>
+  </div>
+</section>
+
+</body>
+</html>

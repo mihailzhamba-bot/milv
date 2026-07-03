@@ -1,0 +1,12 @@
+{
+    "title": "forbidden",
+    "detail": "base token is not allowed",
+    "code": "base token is not allowed for this path",
+    "requestId": "c8d1c93c1b4c8a8442fc4645020ed889",
+    "origin": "s2sauth-common-api",
+    "status": 403,
+    "statusText": "Forbidden",
+    "timestamp": "2026-07-02T05:45:42Z"
+}
+
+HTTP_CODE=403

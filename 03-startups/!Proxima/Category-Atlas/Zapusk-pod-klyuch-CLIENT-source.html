@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Proxima · Запуск под ключ — Клиенту</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: #0B1220;
+    background: #FFFFFF;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 11pt;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 22mm 24mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page.dark { background: #0B1220; color: #FFFFFF; }
+
+  :root {
+    --ink: #0B1220;
+    --ink-soft: #334155;
+    --ink-mute: #64748B;
+    --line: #E2E8F0;
+    --gold: #D4A574;
+    --gold-deep: #B8884F;
+    --gold-soft: #FAF3E8;
+    --bg-soft: #F8FAFC;
+    --bg-dark: #0B1220;
+    --bg-mid: #1E293B;
+    --success: #10B981;
+    --danger: #EF4444;
+    --shadow-sm: 0 1pt 3pt rgba(15,23,42,0.04), 0 1pt 2pt rgba(15,23,42,0.06);
+    --shadow-md: 0 4pt 12pt rgba(15,23,42,0.06), 0 2pt 4pt rgba(15,23,42,0.04);
+  }
+
+  .brand-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 4mm;
+    border-bottom: 0.5pt solid var(--line);
+    margin-bottom: 10mm;
+    font-size: 8pt;
+    color: var(--ink-mute);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .brand-bar .logo {
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: 0.2em;
+    font-size: 10pt;
+  }
+  .brand-bar .logo .dot { color: var(--gold); }
+  .page.dark .brand-bar {
+    border-bottom-color: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.5);
+  }
+  .page.dark .brand-bar .logo { color: #FFFFFF; }
+
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 28mm 26mm;
+  }
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-top .logo {
+    font-size: 12pt;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    color: #FFFFFF;
+  }
+  .cover-top .logo .dot { color: var(--gold); }
+  .cover-top .badge {
+    font-size: 8pt;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border: 0.5pt solid rgba(212,165,116,0.4);
+    padding: 1.5mm 4mm;
+    border-radius: 20mm;
+  }
+  .cover h1 {
+    font-size: 72pt;
+    line-height: 0.95;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: #FFFFFF;
+  }
+  .cover h1 .accent {
+    display: block;
+    color: var(--gold);
+    margin-top: 2mm;
+  }
+  .cover .sub {
+    font-size: 14pt;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.78);
+    margin-top: 14mm;
+    max-width: 155mm;
+  }
+  .cover .pill-row {
+    display: flex;
+    gap: 3mm;
+    margin-top: 12mm;
+    flex-wrap: wrap;
+  }
+  .cover .pill {
+    background: rgba(255,255,255,0.06);
+    border: 0.5pt solid rgba(255,255,255,0.14);
+    border-radius: 20mm;
+    padding: 2.5mm 5mm;
+    font-size: 9.5pt;
+    color: rgba(255,255,255,0.82);
+  }
+  .cover-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8mm;
+    margin-top: auto;
+    padding-top: 12mm;
+    border-top: 0.5pt solid rgba(255,255,255,0.1);
+  }
+  .cover-bottom .item .label {
+    font-size: 8pt;
+    color: rgba(255,255,255,0.42);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 3mm;
+    font-weight: 500;
+  }
+  .cover-bottom .item .val {
+    font-size: 15pt;
+    color: var(--gold);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .cover-bottom .item .val .small {
+    display: block;
+    font-size: 9.5pt;
+    color: rgba(255,255,255,0.6);
+    font-weight: 400;
+    margin-top: 1.5mm;
+  }
+
+  h2 {
+    font-size: 36pt;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 6mm;
+    line-height: 1.05;
+  }
+  h2 .accent { color: var(--gold); }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 9pt;
+    color: var(--gold-deep);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 5mm;
+    font-weight: 600;
+    background: var(--gold-soft);
+    padding: 1.5mm 4mm;
+    border-radius: 1mm;
+  }
+  .page.dark .eyebrow {
+    color: var(--gold);
+    background: rgba(212,165,116,0.1);
+  }
+
+  .lede {
+    font-size: 13pt;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    max-width: 165mm;
+    margin-bottom: 9mm;
+    font-weight: 400;
+  }
+  p { margin-bottom: 4mm; color: var(--ink-soft); }
+  ul, ol { margin: 0 0 5mm 5mm; }
+  li { margin-bottom: 2.5mm; color: var(--ink-soft); line-height: 1.5; }
+  strong { color: var(--ink); font-weight: 600; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 4mm; }
+
+  .card {
+    background: #FFFFFF;
+    border: 0.5pt solid var(--line);
+    border-radius: 3mm;
+    padding: 7mm;
+    box-shadow: var(--shadow-sm);
+  }
+  .card.soft { background: var(--bg-soft); border-color: transparent; box-shadow: none; }
+  .card.dark { background: var(--bg-mid); color: #FFFFFF; border: none; }
+  .card.dark h3, .card.dark h4, .card.dark p, .card.dark li { color: #FFFFFF; }
+  .card.featured {
+    border: 1pt solid var(--gold);
+    box-shadow: var(--shadow-md);
+    position: relative;
+  }
+  .card.featured::before {
+    content: "Рекомендуем";
+    position: absolute;
+    top: -3mm;
+    right: 5mm;
+    background: var(--gold);
+    color: #FFFFFF;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 1.5mm 3mm;
+    border-radius: 1mm;
+  }
+
+  .stat-mega {
+    font-size: 110pt;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+  .stat-mega .plus { color: var(--gold-deep); }
+  .stat { font-size: 30pt; font-weight: 800; color: var(--gold-deep); line-height: 1; letter-spacing: -0.03em; }
+  .stat-label {
+    font-size: 9pt;
+    color: var(--ink-mute);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 3mm;
+    line-height: 1.4;
+  }
+
+  .impact {
+    background: linear-gradient(135deg, #0B1220 0%, #1E293B 100%);
+    color: #FFFFFF;
+    border-radius: 3mm;
+    padding: 6mm 7mm;
+    margin-top: 5mm;
+  }
+  .impact .label {
+    font-size: 8pt;
+    color: var(--gold);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 2.5mm;
+    font-weight: 700;
+  }
+  .impact p {
+    color: rgba(255,255,255,0.92);
+    font-size: 11pt;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .outcome {
+    display: grid;
+    grid-template-columns: 14mm 1fr;
+    gap: 5mm;
+    padding: 5mm 0;
+    border-bottom: 0.5pt solid var(--line);
+    align-items: flex-start;
+  }
+  .outcome:last-child { border-bottom: none; }
+  .outcome .num {
+    font-size: 32pt;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .outcome h4 { font-size: 13pt; margin-bottom: 1.5mm; }
+  .outcome p { font-size: 10.5pt; margin: 0; line-height: 1.45; }
+
+  .pricing {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1fr;
+    gap: 4mm;
+    margin-top: 6mm;
+    align-items: stretch;
+  }
+  .price-card {
+    background: #FFFFFF;
+    border: 0.5pt solid var(--line);
+    border-radius: 3mm;
+    padding: 7mm 5mm;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-sm);
+  }
+  .price-card.featured {
+    border: 1pt solid var(--gold);
+    background: linear-gradient(180deg, var(--gold-soft) 0%, #FFFFFF 30%);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3mm);
+  }
+  .price-card .tier-name {
+    font-size: 9pt;
+    color: var(--gold-deep);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 3mm;
+  }
+  .price-card .price {
+    font-size: 30pt;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1;
+    letter-spacing: -0.025em;
+    margin-bottom: 2mm;
+  }
+  .price-card .price .currency { font-size: 18pt; color: var(--ink-mute); font-weight: 600; }
+  .price-card .for {
+    font-size: 9.5pt;
+    color: var(--ink-mute);
+    margin-bottom: 5mm;
+    line-height: 1.4;
+    min-height: 22mm;
+  }
+  .price-card ul {
+    font-size: 9pt;
+    margin-left: 4mm;
+    margin-bottom: 5mm;
+    flex-grow: 1;
+  }
+  .price-card li {
+    margin-bottom: 2mm;
+    line-height: 1.4;
+    color: var(--ink-soft);
+  }
+  .price-card .term {
+    padding-top: 4mm;
+    border-top: 0.5pt solid var(--line);
+    font-size: 8.5pt;
+    color: var(--ink-mute);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+
+  .cta-contact {
+    background: rgba(255,255,255,0.05);
+    border: 0.5pt solid rgba(255,255,255,0.12);
+    border-radius: 3mm;
+    padding: 6mm;
+  }
+  .cta-contact .label {
+    font-size: 8pt;
+    color: var(--gold);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 2.5mm;
+    font-weight: 700;
+  }
+  .cta-contact .val {
+    font-size: 16pt;
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-bottom: 2mm;
+  }
+  .cta-contact .note {
+    font-size: 9pt;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.45;
+  }
+
+  .no-sale {
+    background: rgba(212,165,116,0.08);
+    border: 0.5pt solid var(--gold);
+    border-radius: 3mm;
+    padding: 5mm 6mm;
+    margin-top: 6mm;
+    font-size: 10.5pt;
+    color: rgba(255,255,255,0.92);
+    line-height: 1.55;
+  }
+  .no-sale strong {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 2mm;
+    font-size: 9pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .footer {
+    position: absolute;
+    bottom: 10mm;
+    left: 24mm;
+    right: 24mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.5pt;
+    color: var(--ink-mute);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding-top: 3mm;
+    border-top: 0.5pt solid var(--line);
+  }
+  .page.dark .footer {
+    border-top-color: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.4);
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== 1. COVER ============== -->
+<section class="page dark cover">
+  <div class="cover-top">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span class="badge">Краткое КП · 2026</span>
+  </div>
+
+  <div style="margin-top: 30mm;">
+    <h1>Запуск<span class="accent">под ключ.</span></h1>
+    <p class="sub">Запуск вашего бренда на маркетплейсе под ключ: карта рынка, полная себестоимость, обучение команды и сопровождение запуска. 350 точек приложения усилий. 6 месяцев.</p>
+
+    <div class="pill-row">
+      <span class="pill">Ткани · Поролон · Мебель</span>
+      <span class="pill">WB · Ozon · Яндекс.Маркет</span>
+    </div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="item">
+      <div class="label">от</div>
+      <div class="val">1 500 000 ₽<span class="small">Полный пакет «Бизнес»</span></div>
+    </div>
+    <div class="item">
+      <div class="label">срок</div>
+      <div class="val">6 месяцев<span class="small">От анализа до запуска</span></div>
+    </div>
+    <div class="item">
+      <div class="label">старт</div>
+      <div class="val">Знакомство 90 мин<span class="small">Бесплатно, без продажи</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 2. ПРОБЛЕМА + ГЛАВНОЕ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>02 · что стоит на кону</span>
+  </div>
+
+  <div class="eyebrow">Зачем это предложение</div>
+  <h2>Одна неудачная позиция —<br><span class="accent">миллионы рублей убытка.</span></h2>
+  <p class="lede">Вы запускаете бизнес на маркетплейсе. На кону 3–10 млн ₽ — партия материала, реклама, склад, команда. Большинство фабрик заходят «на глаз» и теряют деньги. Мы делаем так, чтобы вы заходили с цифрами и планом.</p>
+
+  <div class="grid-3" style="margin-bottom: 7mm;">
+    <div class="card soft">
+      <div class="stat">73%</div>
+      <div class="stat-label">Фабрик теряют деньги в первый год выхода на маркетплейс</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">18 млн ₽</div>
+      <div class="stat-label">Средние потери на одном перестоке без приоритизации</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">25–40%</div>
+      <div class="stat-label">Возвраты в мягкой мебели — статья, которую часто забывают</div>
+    </div>
+  </div>
+
+  <div class="impact">
+    <div class="label">Наша работа</div>
+    <p>Чтобы вы не вложили десятки миллионов в категорию, которая не продаётся. А если не подходит — сказать <strong style="color: var(--gold);">до запуска линии</strong>, не после.</p>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Запуск под ключ</span>
+    <span>02</span>
+  </div>
+</section>
+
+<!-- ============== 3. 350 ТОЧЕК + ДВОЙНАЯ ЦЕННОСТЬ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>03 · масштаб работы</span>
+  </div>
+
+  <div class="eyebrow">Почему это стоит 1 500 000 ₽</div>
+
+  <div style="text-align: center; margin-bottom: 7mm;">
+    <div class="stat-mega">350<span class="plus">+</span></div>
+    <div style="font-size: 12pt; color: var(--ink-soft); margin-top: 3mm; line-height: 1.4; max-width: 165mm; margin-left: auto; margin-right: auto;">точек приложения усилий — от аудита кабинетов до масштабирования продаж. Каждая строка = конкретное действие с результатом.</div>
+  </div>
+
+  <div class="grid-4" style="gap: 3mm; margin-bottom: 7mm;">
+    <div class="card soft">
+      <div class="stat">6 фаз</div>
+      <div class="stat-label">Аудит → Стратегия → Фундамент → Запуск → Оптимизация → Масштаб</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">169</div>
+      <div class="stat-label">Рычагов прямого влияния на валовую прибыль</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">4</div>
+      <div class="stat-label">Площадки: WB · Ozon · Я.Маркет · Внешка</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">11 чел.</div>
+      <div class="stat-label">Специалистов на проекте · 810 часов</div>
+    </div>
+  </div>
+
+  <h2 style="font-size: 26pt; margin-bottom: 4mm;">Две ценности<br><span class="accent">по цене одной.</span></h2>
+
+  <div class="grid-2" style="margin-top: 4mm;">
+    <div class="card" style="background: linear-gradient(135deg, var(--gold-soft) 0%, #FFFFFF 100%); border-color: var(--gold);">
+      <h3 style="color: var(--gold-deep); margin-bottom: 3mm;">1. Мы запускаем</h3>
+      <p style="font-size: 10.5pt; color: var(--ink-soft); margin-bottom: 4mm;">Прорабатываем все 350 точек за вас — от аудита до масштабирования. Первая позиция на маркетплейсе через 6–8 недель после старта.</p>
+    </div>
+    <div class="card dark">
+      <h3 style="color: var(--gold); margin-bottom: 3mm;">2. Мы обучаем команду</h3>
+      <p style="font-size: 10.5pt; color: rgba(255,255,255,0.85); margin-bottom: 4mm;">15 видеоуроков + 12 регламентов + 5 воркшопов. Через 6 месяцев ваша команда работает сама — без вечной зависимости от агентства.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Запуск под ключ</span>
+    <span>03</span>
+  </div>
+</section>
+
+<!-- ============== 4. ЧТО ВЫ ПОЛУЧАЕТЕ — 7 ВЫГОД ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>04 · что вы получаете</span>
+  </div>
+
+  <div class="eyebrow">7 результатов на руку</div>
+  <h2>Не «отчёт ради отчёта» —<br><span class="accent">а то, что вы делаете дальше.</span></h2>
+
+  <div>
+    <div class="outcome">
+      <div class="num">01</div>
+      <div>
+        <h4>Вы точно знаете, где деньги</h4>
+        <p>9 подкатегорий с цифрами: где +40% за год, где 5 игроков делят 90% спроса.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">02</div>
+      <div>
+        <h4>Вы видите прибыль каждой позиции до отгрузки</h4>
+        <p>14 статей расхода, 3 сценария. Если цифры не сходятся — говорим до закупки.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">03</div>
+      <div>
+        <h4>Вы заходите в ниши без крупных игроков</h4>
+        <p>180 карточек конкурентов с разбором до каждого шва. Список «пустых мест».</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">04</div>
+      <div>
+        <h4>У вас есть чёткий план запуска</h4>
+        <p>Матрица 5–10 позиций: флагман × драйвер × допродажа. Бюджет на рекламу по месяцам.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">05</div>
+      <div>
+        <h4>Вы стартуете за неделю, а не за полгода</h4>
+        <p>Карта поставщиков, складская стратегия, план найма. Открываете документ — и запускаетесь.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">06</div>
+      <div>
+        <h4>Через 6 месяцев ваша команда работает сама</h4>
+        <p>15 видеоуроков + 12 регламентов + 5 воркшопов. Без вечной зависимости.</p>
+      </div>
+    </div>
+    <div class="outcome">
+      <div class="num">07</div>
+      <div>
+        <h4>Мы рядом на старте — без доплат</h4>
+        <p>3 месяца сопровождения. Еженедельные звонки с основателем. Чат в Telegram.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Запуск под ключ</span>
+    <span>04</span>
+  </div>
+</section>
+
+<!-- ============== 5. ТАРИФЫ + CTA ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>05 · тарифы и следующий шаг</span>
+  </div>
+
+  <div class="eyebrow">3 пакета под ваш масштаб</div>
+  <h2>Прозрачные пакеты.<br><span class="accent">Без скрытых наценок.</span></h2>
+
+  <div class="pricing">
+    <div class="price-card">
+      <div class="tier-name">Старт</div>
+      <div class="price">950 000 ₽</div>
+      <div class="for">Ограниченный бюджет, готовы сами вести проект после старта.</div>
+      <ul>
+        <li>5 аналитических блоков</li>
+        <li>Базовое обучение: 5 уроков</li>
+        <li>1 месяц сопровождения</li>
+      </ul>
+      <div class="term">Срок: 4 месяца</div>
+    </div>
+
+    <div class="price-card featured">
+      <div class="tier-name">Бизнес · рекомендуем</div>
+      <div class="price">1 500 000 ₽</div>
+      <div class="for">Растущий бренд с бюджетом 3–10 млн ₽. Самый частый выбор.</div>
+      <ul>
+        <li>Все 7 блоков: аналитика + обучение + сопровождение</li>
+        <li>Полное обучение: 15 уроков + 12 регламентов</li>
+        <li>3 месяца сопровождения</li>
+      </ul>
+      <div class="term">Срок: 6 месяцев</div>
+    </div>
+
+    <div class="price-card">
+      <div class="tier-name">Фабрика</div>
+      <div class="price">2 500 000 ₽</div>
+      <div class="for">Команда 20+ человек, нужна системная трансформация.</div>
+      <ul>
+        <li>Всё из «Бизнес»</li>
+        <li>Кастомное обучение под команду</li>
+        <li>6 месяцев сопровождения</li>
+      </ul>
+      <div class="term">Срок: 8 месяцев</div>
+    </div>
+  </div>
+
+  <div class="impact" style="margin-top: 8mm;">
+    <div class="label">Главная гарантия</div>
+    <p>Если на этапе исследования выяснится, что ниша нерентабельна — <strong style="color: var(--gold);">вернём 50% стоимости</strong> и сохраним вам 5–10 млн ₽ убытков.</p>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Запуск под ключ</span>
+    <span>05</span>
+  </div>
+</section>
+
+<!-- ============== 6. CTA ============== -->
+<section class="page dark">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>06 · следующий шаг</span>
+  </div>
+
+  <div class="eyebrow">Знакомство</div>
+  <h2 style="font-size: 42pt;">90 минут,<br><span class="accent">чтобы понять — наше ли это.</span></h2>
+  <p class="lede" style="color: rgba(255,255,255,0.78); font-size: 13pt;">Бесплатно, без продажи. Разбираем вашу фабрику, мощности, цели выхода на маркетплейс, бюджет и сроки. По итогам — честный ответ: подойдёт ли «Запуск под ключ» вашей задаче.</p>
+
+  <div style="margin-top: 8mm;">
+    <div class="cta-contact">
+      <div class="label">Telegram</div>
+      <div class="val">@longgama</div>
+      <div class="note">Майк, CEO Proxima. Ответ в течение 4 часов в бизнес-часы.</div>
+    </div>
+  </div>
+
+  <div class="no-sale">
+    <strong>Без продажи</strong>
+    На встрече разберём вашу ситуацию и скажем — поможем мы или нет. Если нет — подскажем, к кому обратиться. Зарабатываем на результате, а не на количестве клиентов.
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Запуск под ключ</span>
+    <span>06</span>
+  </div>
+</section>
+
+</body>
+</html>

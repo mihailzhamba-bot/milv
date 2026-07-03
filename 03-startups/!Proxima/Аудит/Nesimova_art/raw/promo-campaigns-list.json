@@ -1,0 +1,12 @@
+{
+    "title": "path not found",
+    "detail": "Please consult the https://dev.wildberries.ru/openapi/api-information",
+    "code": "9995b4770d66c f3e1c2a5",
+    "requestId": "a57d46f7ca4091e7bc9a33df8a0a8b84",
+    "origin": "s2s-api-auth-adv",
+    "status": 404,
+    "statusText": "Not Found",
+    "timestamp": "2026-07-02T05:29:08Z"
+}
+
+HTTP_CODE=404

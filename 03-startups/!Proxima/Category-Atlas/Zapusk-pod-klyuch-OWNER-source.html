@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Proxima · Запуск под ключ — Бриф для Ольги</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: #0B1220;
+    background: #FFFFFF;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 18mm 22mm 20mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page.dark { background: #0B1220; color: #FFFFFF; }
+  .page.soft { background: #F8FAFC; }
+
+  :root {
+    --ink: #0B1220;
+    --ink-soft: #334155;
+    --ink-mute: #64748B;
+    --line: #E2E8F0;
+    --gold: #D4A574;
+    --gold-deep: #B8884F;
+    --gold-soft: #FAF3E8;
+    --bg-soft: #F8FAFC;
+    --bg-dark: #0B1220;
+    --bg-mid: #1E293B;
+    --success: #10B981;
+    --danger: #EF4444;
+    --warn: #F59E0B;
+    --shadow-sm: 0 1pt 3pt rgba(15,23,42,0.04), 0 1pt 2pt rgba(15,23,42,0.06);
+    --shadow-md: 0 4pt 12pt rgba(15,23,42,0.06), 0 2pt 4pt rgba(15,23,42,0.04);
+  }
+
+  .brand-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 4mm;
+    border-bottom: 0.5pt solid var(--line);
+    margin-bottom: 7mm;
+    font-size: 8pt;
+    color: var(--ink-mute);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .brand-bar .logo {
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: 0.2em;
+    font-size: 9pt;
+  }
+  .brand-bar .logo .dot { color: var(--gold); }
+  .page.dark .brand-bar {
+    border-bottom-color: rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.4);
+  }
+  .page.dark .brand-bar .logo { color: #FFFFFF; }
+
+  /* ============ COVER ============ */
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24mm 22mm;
+  }
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-top .logo {
+    font-size: 11pt;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    color: #FFFFFF;
+  }
+  .cover-top .logo .dot { color: var(--gold); }
+  .cover-top .badge {
+    font-size: 8pt;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border: 0.5pt solid rgba(212,165,116,0.4);
+    padding: 1.5mm 4mm;
+    border-radius: 20mm;
+  }
+  .cover-mid { margin-top: 28mm; }
+  .cover h1 {
+    font-size: 56pt;
+    line-height: 0.95;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: #FFFFFF;
+  }
+  .cover h1 .accent {
+    display: block;
+    color: var(--gold);
+    margin-top: 2mm;
+  }
+  .cover .sub {
+    font-size: 13pt;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.72);
+    margin-top: 10mm;
+    max-width: 155mm;
+  }
+  .cover .for-block {
+    background: rgba(212,165,116,0.08);
+    border: 0.5pt solid rgba(212,165,116,0.4);
+    border-radius: 3mm;
+    padding: 5mm 6mm;
+    margin-top: 12mm;
+    font-size: 11pt;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.55;
+  }
+  .cover .for-block strong {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 2mm;
+    font-size: 9pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .cover-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8mm;
+    margin-top: auto;
+    padding-top: 10mm;
+    border-top: 0.5pt solid rgba(255,255,255,0.1);
+  }
+  .cover-bottom .item .label {
+    font-size: 7.5pt;
+    color: rgba(255,255,255,0.42);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 2.5mm;
+    font-weight: 500;
+  }
+  .cover-bottom .item .val {
+    font-size: 13pt;
+    color: var(--gold);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .cover-bottom .item .val .small {
+    display: block;
+    font-size: 9pt;
+    color: rgba(255,255,255,0.6);
+    font-weight: 400;
+    margin-top: 1.5mm;
+  }
+
+  /* ============ TYPOGRAPHY ============ */
+  h2 {
+    font-size: 26pt;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 5mm;
+    line-height: 1.08;
+  }
+  h2 .accent { color: var(--gold); }
+  h3 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 3mm;
+  }
+  h4 {
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 2mm;
+    line-height: 1.3;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 8.5pt;
+    color: var(--gold-deep);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 4mm;
+    font-weight: 600;
+    background: var(--gold-soft);
+    padding: 1.5mm 4mm;
+    border-radius: 1mm;
+  }
+  .page.dark .eyebrow {
+    color: var(--gold);
+    background: rgba(212,165,116,0.1);
+  }
+  .lede {
+    font-size: 11.5pt;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    max-width: 165mm;
+    margin-bottom: 7mm;
+  }
+  p { margin-bottom: 4mm; color: var(--ink-soft); }
+  ul, ol { margin: 0 0 5mm 5mm; }
+  li { margin-bottom: 2.5mm; color: var(--ink-soft); line-height: 1.5; }
+  strong { color: var(--ink); font-weight: 600; }
+
+  /* ============ GRIDS ============ */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 3.5mm; }
+
+  /* ============ CARDS ============ */
+  .card {
+    background: #FFFFFF;
+    border: 0.5pt solid var(--line);
+    border-radius: 3mm;
+    padding: 5mm 6mm;
+    box-shadow: var(--shadow-sm);
+  }
+  .card.soft { background: var(--bg-soft); border-color: transparent; box-shadow: none; }
+  .card.dark { background: var(--bg-mid); color: #FFFFFF; border: none; }
+  .card.dark h3, .card.dark h4, .card.dark p, .card.dark li { color: #FFFFFF; }
+  .card.gold {
+    background: linear-gradient(135deg, var(--gold-soft) 0%, #FFFFFF 100%);
+    border-color: var(--gold);
+  }
+  .card.warn {
+    background: #FEF3C7;
+    border-color: var(--warn);
+  }
+  .card.danger {
+    background: #FEE2E2;
+    border-color: var(--danger);
+  }
+  .card.success {
+    background: #D1FAE5;
+    border-color: var(--success);
+  }
+
+  /* ============ STATS ============ */
+  .stat-big {
+    font-size: 38pt;
+    font-weight: 800;
+    color: var(--gold-deep);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+  }
+  .stat { font-size: 26pt; font-weight: 800; color: var(--gold-deep); line-height: 1; letter-spacing: -0.03em; }
+  .stat-label {
+    font-size: 8.5pt;
+    color: var(--ink-mute);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 3mm;
+    line-height: 1.4;
+  }
+
+  /* ============ KEY-VALUE ============ */
+  .kv {
+    display: grid;
+    grid-template-columns: 60mm 1fr;
+    gap: 3mm;
+    padding: 3mm 0;
+    border-bottom: 0.5pt solid var(--line);
+  }
+  .kv:last-child { border-bottom: none; }
+  .kv .k { font-size: 9pt; color: var(--gold-deep); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .kv .v { font-size: 10.5pt; color: var(--ink); line-height: 1.5; }
+  .kv .v strong { color: var(--ink); }
+
+  /* ============ UNIT-ECON TABLE ============ */
+  .unitable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4mm;
+    font-size: 9.5pt;
+  }
+  .unitable th, .unitable td {
+    text-align: left;
+    padding: 2.5mm 4mm;
+    border-bottom: 0.5pt solid var(--line);
+    vertical-align: middle;
+  }
+  .unitable th {
+    background: var(--bg-soft);
+    font-weight: 700;
+    color: var(--ink);
+    font-size: 9pt;
+  }
+  .unitable td.label { color: var(--ink); font-weight: 600; }
+  .unitable .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .unitable tr.total td { background: var(--gold-soft); font-weight: 700; color: var(--gold-deep); }
+  .unitable tr.final td { background: var(--gold); color: #FFFFFF; font-weight: 800; font-size: 11pt; }
+  .unitable tr.final td .small { font-size: 9pt; opacity: 0.85; }
+
+  /* ============ IMPACT ============ */
+  .impact {
+    background: linear-gradient(135deg, #0B1220 0%, #1E293B 100%);
+    color: #FFFFFF;
+    border-radius: 3mm;
+    padding: 6mm 7mm;
+    margin-top: 5mm;
+  }
+  .impact .label {
+    font-size: 8pt;
+    color: var(--gold);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 2.5mm;
+    font-weight: 700;
+  }
+  .impact p {
+    color: rgba(255,255,255,0.92);
+    font-size: 11pt;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* ============ RISK ============ */
+  .risk-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm;
+    margin-top: 5mm;
+  }
+  .risk {
+    background: #FFFFFF;
+    border-left: 2pt solid var(--gold);
+    border-radius: 0 2mm 2mm 0;
+    padding: 3.5mm 4mm;
+    box-shadow: var(--shadow-sm);
+  }
+  .risk.high { border-left-color: var(--danger); }
+  .risk.med { border-left-color: var(--warn); }
+  .risk.low { border-left-color: var(--success); }
+  .risk .title {
+    font-size: 10pt;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1.5mm;
+  }
+  .risk .level {
+    display: inline-block;
+    font-size: 7pt;
+    font-weight: 700;
+    padding: 0.5mm 2mm;
+    border-radius: 1mm;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-left: 2mm;
+    vertical-align: middle;
+  }
+  .risk .level.high { background: var(--danger); color: #FFFFFF; }
+  .risk .level.med { background: var(--warn); color: #FFFFFF; }
+  .risk .level.low { background: var(--success); color: #FFFFFF; }
+  .risk .desc {
+    font-size: 9pt;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+
+  /* ============ QUESTION LIST ============ */
+  .qlist {
+    counter-reset: q;
+    margin-top: 5mm;
+  }
+  .q {
+    display: grid;
+    grid-template-columns: 10mm 1fr;
+    gap: 3mm;
+    padding: 4mm 0;
+    border-bottom: 0.5pt solid var(--line);
+    align-items: flex-start;
+  }
+  .q:last-child { border-bottom: none; }
+  .q::before {
+    counter-increment: q;
+    content: counter(q);
+    color: var(--gold);
+    font-weight: 800;
+    font-size: 18pt;
+    line-height: 1;
+  }
+  .q .text { font-size: 10.5pt; color: var(--ink); line-height: 1.5; padding-top: 1mm; }
+  .q .text strong { display: block; color: var(--ink); margin-bottom: 1mm; }
+
+  /* ============ DUAL ============ */
+  .dual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+    margin-top: 5mm;
+  }
+  .dual-col {
+    border-radius: 3mm;
+    padding: 5mm;
+  }
+  .dual-col.launch {
+    background: linear-gradient(135deg, var(--gold-soft) 0%, #FFFFFF 100%);
+    border: 0.5pt solid var(--gold);
+  }
+  .dual-col.edu {
+    background: linear-gradient(135deg, #0B1220 0%, #1E293B 100%);
+    color: #FFFFFF;
+  }
+  .dual-col .tag {
+    font-size: 8pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 2mm;
+    font-weight: 700;
+  }
+  .dual-col.launch .tag { color: var(--gold-deep); }
+  .dual-col.edu .tag { color: var(--gold); }
+  .dual-col h3 {
+    font-size: 14pt;
+    margin-bottom: 3mm;
+  }
+  .dual-col.edu h3 { color: #FFFFFF; }
+  .dual-col p {
+    font-size: 10pt;
+    margin-bottom: 3mm;
+    line-height: 1.5;
+  }
+  .dual-col.launch p { color: var(--ink-soft); }
+  .dual-col.edu p { color: rgba(255,255,255,0.82); }
+  .dual-col ul { font-size: 9.5pt; margin-left: 4mm; }
+  .dual-col li { margin-bottom: 2mm; line-height: 1.4; }
+  .dual-col.launch li { color: var(--ink-soft); }
+  .dual-col.edu li { color: rgba(255,255,255,0.82); }
+
+  /* ============ FOOTER ============ */
+  .footer {
+    position: absolute;
+    bottom: 10mm;
+    left: 22mm;
+    right: 22mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.5pt;
+    color: var(--ink-mute);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding-top: 3mm;
+    border-top: 0.5pt solid var(--line);
+  }
+  .page.dark .footer {
+    border-top-color: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* Avoid awkward breaks */
+  h2, h3, h4, .kv, .risk, .q, .dual-col { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ============== 1. COVER ============== -->
+<section class="page dark cover">
+  <div class="cover-top">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span class="badge">Бриф · Только дляinternal</span>
+  </div>
+
+  <div class="cover-mid">
+    <h1>Запуск<span class="accent">под ключ.</span></h1>
+    <p class="sub">Бриф для Ольги Исаковой: что за продукт, какие смыслы тянем, юнит-экономика, риски, открытые вопросы. Для совещания по продуктовой стратегии.</p>
+
+    <div class="for-block">
+      <strong>Зачем этот документ</strong>
+      Синхронизация перед пилотом. Решаем: запускаем линейку продуктов «Запуск под ключ» как новый tier поверх Category Atlas, или дорабатываем текущий флагман.
+    </div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="item">
+      <div class="label">продукт</div>
+      <div class="val">Запуск под ключ<span class="small">Atlas + Academy + LaunchOps</span></div>
+    </div>
+    <div class="item">
+      <div class="label">автор</div>
+      <div class="val">Майк · СЕО transition<span class="small">2026-07-02 · v1.0</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 2. КОНЦЕПЦИЯ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>02 · что за продукт</span>
+  </div>
+
+  <div class="eyebrow">Концепция</div>
+  <h2>Не «отчёт за 650 тысяч» —<br><span class="accent">а запуск под ключ за 1,5 млн.</span></h2>
+  <p class="lede">Сейчас у нас флагман Category Atlas — 650 000 ₽, 9 недель, стратегия входа. Клиенты начали приходить с запросом «под ключ»: не только анализ, но и запуск + обучение команды. Это новый tier поверх Atlas.</p>
+
+  <h3>Что в продукте</h3>
+  <div class="grid-3" style="margin-bottom: 5mm;">
+    <div class="card soft">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Аналитика (Atlas)</h4>
+      <p style="font-size: 9.5pt; margin: 0;">Карта рынка, юнит-экономика, конкуренты, стратегия входа, операционная модель. Уже есть.</p>
+    </div>
+    <div class="card soft">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Обучение команды (Academy)</h4>
+      <p style="font-size: 9.5pt; margin: 0;">15 видеоуроков, 12 регламентов, 5 воркшопов. Новое — нужно создавать с нуля.</p>
+    </div>
+    <div class="card soft">
+      <h4 style="color: var(--gold-deep); margin-bottom: 2mm;">Сопровождение запуска (LaunchOps)</h4>
+      <p style="font-size: 9.5pt; margin: 0;">3 месяца операционки после отчёта. Еженедельные zoom, чат, выезды.</p>
+    </div>
+  </div>
+
+  <div class="impact">
+    <div class="label">Зачем сейчас</div>
+    <p>Запрос от клиента по тканям/поролону/мебели уже на столе. Если не стандартизируем продукт — каждый следующий клиент будет «кастож» под нас, без повторяемости. Сейчас момент — либо формализуем как tier-2, либо остаёмся на Atlas за 650k.</p>
+  </div>
+
+  <h3 style="margin-top: 6mm;">Чем отличается от Category Atlas</h3>
+  <div class="kv">
+    <div class="k">Atlas (650k ₽)</div>
+    <div class="v">Стратегия входа. На выходе — PDF + Excel + рекомендации. Клиент идёт запускать сам или с др. агентством.</div>
+    <div class="k">Запуск под ключ (1,5M ₽)</div>
+    <div class="v">Атлас + Обучение + 3 мес сопровождения запуска. На выходе — работающий магазин + обученная команда клиента.</div>
+    <div class="k">Рост чека</div>
+    <div class="v"><strong>×2,3</strong> к текущему флагману. При той же методологии.</div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>02</span>
+  </div>
+</section>
+
+<!-- ============== 3. ЦЕЛЕВОЙ КЛИЕНТ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>03 · целевой клиент и гипотеза</span>
+  </div>
+
+  <div class="eyebrow">ICP · Идеальный клиент</div>
+  <h2>Растущий бренд<br><span class="accent">с бюджетом 3–10 млн ₽.</span></h2>
+  <p class="lede">Это не стартап с 500k и не фабрика с 50 млн. Это средний сегмент — у них уже есть оборот на WB, хотят масштабироваться системно. Готовы платить 1,5 млн за полный пакет.</p>
+
+  <div class="grid-2">
+    <div>
+      <h3>Портрет клиента</h3>
+      <ul style="font-size: 10pt;">
+        <li><strong>Оборот:</strong> 3–10 млн ₽/мес на WB/Ozon (или аналогичный бюджет на запуск новой категории)</li>
+        <li><strong>Команда:</strong> 5–20 чел. — есть кому учиться</li>
+        <li><strong>Состояние:</strong> не «нулевое», уже есть опыт или работают с др. агентством</li>
+        <li><strong>Цель:</strong> масштабировать через системную работу, не через «авось»</li>
+        <li><strong>Срок:</strong> готовы вкладывать 6 месяцев в проект</li>
+        <li><strong>Решение:</strong> собственник/CEO напрямую, без тендерных процедур</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Где их искать</h3>
+      <ul style="font-size: 10pt;">
+        <li>Текущие 13 клиентов Proxima — апсейл из Category Audit</li>
+        <li>Реактивация ушедших клиентов за последние 12 мес</li>
+        <li>Рефералы от действующих клиентов (особенно ИП Амирова)</li>
+        <li>Конференции MPStats / Пиксель / Шольчев (Q3-Q4)</li>
+        <li>LinkedIn/Telegram — фабрики, которые ищут «вывод на маркетплейс»</li>
+        <li>Текущий лид по тканям/поролону/мебели — первый пилот</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 6mm;">Гипотезы для валидации</h3>
+  <div class="grid-3">
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 1.5mm;">Гипотеза 1</h4>
+      <p style="font-size: 9.5pt; margin: 0;">Текущий лид по ткани/поролону закроется на tier «Бизнес» за 1,5 млн. <strong>Триггер:</strong> discovery call покажет готовность платить 1,5M.</p>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 1.5mm;">Гипотеза 2</h4>
+      <p style="font-size: 9.5pt; margin: 0;">Из 13 текущих клиентов минимум 2 готовы апсейл до Запуск под ключ. <strong>Триггер:</strong> 3 discovery-звонка в течение июля.</p>
+    </div>
+    <div class="card">
+      <h4 style="color: var(--gold-deep); margin-bottom: 1.5mm;">Гипотеза 3</h4>
+      <p style="font-size: 9.5pt; margin: 0;">Academy — главный дифференциатор. <strong>Триггер:</strong> клиенты выбирают tier «Бизнес» ради обучения, а не ради LaunchOps.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>03</span>
+  </div>
+</section>
+
+<!-- ============== 4. СМЫСЛЫ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>04 · смыслы что тянем</span>
+  </div>
+
+  <div class="eyebrow">Что выделяет нас</div>
+  <h2>Два смысловых блока<br><span class="accent">на которых стоит продукт.</span></h2>
+  <p class="lede">Это не маркетинговая обёртка. Это два реальных смысловых якоря, которые отличают нас от 14 других агентств на рынке. Они же — основа для публичной коммуникации.</p>
+
+  <h3>Смысл 1 · 350 точек приложения усилий</h3>
+  <div class="grid-4" style="margin-bottom: 4mm;">
+    <div class="card soft">
+      <div class="stat">350+</div>
+      <div class="stat-label">Точек приложения усилий</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">6 фаз</div>
+      <div class="stat-label">Аудит → Стратегия → Фундамент → Запуск → Оптимизация → Масштаб</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">169</div>
+      <div class="stat-label">Рычагов прямого влияния на валовую прибыль</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">4</div>
+      <div class="stat-label">Площадки: WB · Ozon · Я.Маркет · Внешка</div>
+    </div>
+  </div>
+
+  <p style="font-size: 10pt;">Это уже готовый артефакт — <code style="background: var(--bg-soft); padding: 0.5mm 1.5mm; border-radius: 1mm; font-size: 9.5pt;">docs/350_точек_маркетплейсы_v2.xlsx</code>. Используем как двойного назначения: (1) план работ команды, (2) программа обучения.</p>
+
+  <h3 style="margin-top: 6mm;">Смысл 2 · Двойная ценность — запускаем И обучаем</h3>
+  <div class="dual">
+    <div class="dual-col launch">
+      <div class="tag">Запуск</div>
+      <h3>Мы делаем за клиента</h3>
+      <p>810 специалисто-часов команды: аналитика, финмодель, стратегия, операционка, реклама, контент. От «карты рынка» до «первая позиция на WB за 6 недель».</p>
+      <ul>
+        <li>350 точек прорабатываем по 6 фазам</li>
+        <li>11 специалистов на проекте</li>
+        <li>3 месяца операционного сопровождения</li>
+      </ul>
+    </div>
+    <div class="dual-col edu">
+      <div class="tag">Обучение</div>
+      <h3>Мы передаём команде</h3>
+      <p>Полная Academy: 15 видеоуроков, 12 регламентов, 5 воркшопов. Через 6 месяцев клиент может уйти и продолжить сам.</p>
+      <ul>
+        <li>15 уроков по 350 точкам чек-листа</li>
+        <li>База знаний в Notion + сертификат</li>
+        <li>Парадокс: снижает отток, не повышает</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="impact" style="margin-top: 6mm;">
+    <div class="label">Главное отличие от Шольчев / MPAgency</div>
+    <p>Большинство агентств делают только «запуск» и оставляют зависимость. Мы добавляем «обучение» — и парадоксально выигрываем: клиенты остаются потому что <strong style="color: var(--gold);">хотят</strong>, а не потому что не могут сами.</p>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>04</span>
+  </div>
+</section>
+
+<!-- ============== 5. ЮНИТ-ЭКОНОМИКА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>05 · экономика продукта</span>
+  </div>
+
+  <div class="eyebrow">Юнит-экономика · tier «Бизнес» 1,5 млн ₽</div>
+  <h2>Маржа 22%.<br><span class="accent">11 чел × 810 часов.</span></h2>
+  <p class="lede">Экономика построена так: видимая рыночная стоимость 2,93 млн ₽, скидка 50% как пилот, цена для клиента 1,5 млн. Маржа проекта — 322 тыс ₽ (22%). Это точка безубыточности при утилизации команды от 60%.</p>
+
+  <table class="unitable">
+    <thead>
+      <tr>
+        <th style="width: 50%;">Статья</th>
+        <th style="width: 14%;" class="num">Часы</th>
+        <th style="width: 18%;" class="num">Ставка</th>
+        <th style="width: 18%;" class="num">Сумма</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="label">Аналитика — 2 middle + 2 junior</td>
+        <td class="num">300 ч</td>
+        <td class="num">2 400 ₽/ч</td>
+        <td class="num">720 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Финмоделирование — senior</td>
+        <td class="num">60 ч</td>
+        <td class="num">4 500 ₽/ч</td>
+        <td class="num">270 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Стратегия — Майк (партнёр)</td>
+        <td class="num">60 ч</td>
+        <td class="num">8 000 ₽/ч</td>
+        <td class="num">480 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Обучение — методолог + видеопрод. + дизайнер</td>
+        <td class="num">140 ч</td>
+        <td class="num">3 200 ₽/ч</td>
+        <td class="num">437 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Сопровождение — таргет + контент + аккаунт + PM</td>
+        <td class="num">250 ч</td>
+        <td class="num">2 700 ₽/ч</td>
+        <td class="num">690 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Инструменты (MPStats, Firecrawl, Power BI, Bidr)</td>
+        <td class="num">—</td>
+        <td class="num">лицензии</td>
+        <td class="num">75 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Координация проекта (10%)</td>
+        <td class="num">—</td>
+        <td class="num">10%</td>
+        <td class="num">260 000 ₽</td>
+      </tr>
+      <tr class="total">
+        <td>Рыночная стоимость проекта</td>
+        <td class="num">810 ч</td>
+        <td class="num">11 чел.</td>
+        <td class="num">2 932 000 ₽</td>
+      </tr>
+      <tr>
+        <td class="label">Скидка за пилот (50%)</td>
+        <td class="num"></td>
+        <td class="num"></td>
+        <td class="num" style="color: var(--danger);">−1 432 000 ₽</td>
+      </tr>
+      <tr class="final">
+        <td>Цена для клиента</td>
+        <td class="num"></td>
+        <td class="num"></td>
+        <td class="num">1 500 000 ₽<div class="small">себестоимость 1 178 000 ₽ · маржа 322 000 ₽ (22%)</div></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="grid-3" style="margin-top: 6mm;">
+    <div class="card soft">
+      <div class="stat">322 тыс ₽</div>
+      <div class="stat-label">Маржа с проекта · 22% от чека</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">~3 мес</div>
+      <div class="stat-label">Срок окупаемости Proxima в текущей утилизации команды</div>
+    </div>
+    <div class="card soft">
+      <div class="stat">5+ пилотов/год</div>
+      <div class="stat-label">Цель для выхода на +1,6 млн ₽ P&amp;L в год</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>05</span>
+  </div>
+</section>
+
+<!-- ============== 6. РИСКИ И КОМАНДА ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>06 · риски и зависимости</span>
+  </div>
+
+  <div class="eyebrow">Что может пойти не так</div>
+  <h2>4 риска, которые надо<br><span class="accent">закрыть до старта пилота.</span></h2>
+
+  <div class="risk-grid">
+    <div class="risk high">
+      <div class="title">Academy не готова <span class="level high">High</span></div>
+      <div class="desc">15 видеоуроков, 12 регламентов и 5 воркшопов нужно создать с нуля. Это 140 ч методолога + видеопродюсера. Без Academy — продукт превращается обратно в Atlas, нет дифференциатора.</div>
+    </div>
+    <div class="risk high">
+      <div class="title">Утилизация команды <span class="level high">High</span></div>
+      <div class="desc">11 специалистов на 6 месяцев × 810 ч. Если параллельных клиентов нет — каждые 322 тыс ₽ маржи уходят в ФОТ текущей команды. Нужен 2-й параллельный проект.</div>
+    </div>
+    <div class="risk med">
+      <div class="title">Mike как bus factor <span class="level med">Med</span></div>
+      <div class="desc">60 ч партнёра на проекте. Если Mike берёт 2 таких параллельно = 120 ч, плюс CEO Proxima — физический предел. Нужен 2-й senior strategist.</div>
+    </div>
+    <div class="risk med">
+      <div class="title">Каннибализация Atlas <span class="level med">Med</span></div>
+      <div class="desc">При продаже «Запуск под ключ» клиенты могут уходить из воронки Atlas (650k). Гипотеза: Atlas — отвалочный для тех, кто не тянет 1,5 млн. Проверить на 3 первых звонках.</div>
+    </div>
+    <div class="risk low">
+      <div class="title">Скидка 50% как «пилот» <span class="level low">Low</span></div>
+      <div class="desc">После 3-го клиента скидку снимаем — цена 2,9 млн по рынку. Это согласовано в Sprint 2 ROADMAP. До Q4 2026 держим 1,5 млн.</div>
+    </div>
+    <div class="risk low">
+      <div class="title">Success-fee 2% <span class="level low">Low</span></div>
+      <div class="desc">2% от прибыли при ROI&gt;2×, опционально. На пилоте — не работает, начнёт давать доп маржу через 6-12 мес после первого запущенного проекта.</div>
+    </div>
+  </div>
+
+  <div class="impact" style="margin-top: 6mm;">
+    <div class="label">Главная зависимость</div>
+    <p><strong style="color: var(--gold);">Команда на 6 месяцев.</strong> Без commitments от Майка, 2 middle аналитиков и продакшн-команды — продукт не стартует. Нужно решение по найму до пилота.</p>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>06</span>
+  </div>
+</section>
+
+<!-- ============== 7. ОТКРЫТЫЕ ВОПРОСЫ ============== -->
+<section class="page">
+  <div class="brand-bar">
+    <span class="logo">PROXIMA<span class="dot">.</span></span>
+    <span>07 · что обсудить</span>
+  </div>
+
+  <div class="eyebrow">Для совещания</div>
+  <h2>7 открытых вопросов<br><span class="accent">для решения.</span></h2>
+  <p class="lede">Это то, что надо закрыть на встрече. По каждому — у меня есть рекомендация, но нужны твои решения как собственника.</p>
+
+  <div class="qlist">
+    <div class="q">
+      <div class="text"><strong>Запускаем «Запуск под ключ» как tier-2?</strong>Или дорабатываем Atlas и делаем отдельный Academy как самостоятельный продукт за 300-500k?</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>Сколько берём в пилот?</strong>1, 2 или 3 проекта одновременно? От этого зависит сколько людей нанимать и как распределять текущих.</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>Кто ведёт стратегию помимо Майка?</strong>Готовим Кристину как Head of Client Delivery на 2-го старшего стратега? Или нанимаем снаружи?</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>Academy — под брендом Proxima или white-label?</strong>White-label = +150-200k к чеку, но больше production-затрат. Для пилота — под нашим брендом, для Enterprise — white-label?</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>Кейсы под NDA для CLIENT-версии.</strong>Какие 3 кейса показываем? ИП Амирова (10,25M₽ за 90д) — ок? ValeryHome аудит? Или ждём пока клиент по ткани/поролону закроется?</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>Скидка 50% — до какого момента?</strong>Держим до конца Q3 2026? Снимаем на 4-м клиенте? Или оставляем как «пилотный tariff» на постоянке?</div>
+    </div>
+    <div class="q">
+      <div class="text"><strong>QBR 1 сентября — показываем?</strong>«Запуск под ключ» как часть продуктовой стратегии на QBR для Ольги от Майка. Или это отдельная встреча?</div>
+    </div>
+  </div>
+
+  <div class="impact" style="margin-top: 7mm;">
+    <div class="label">Решение, которое надо принять на встрече</div>
+    <p><strong style="color: var(--gold);">Go / No-Go на запуск продукта.</strong> Если Go — в течение недели (до 9 июля) фиксирую все три PDF (CLIENT/FULL/OWNER), готовлю скрипт discovery-call, ставлю в план пилот с текущим лидом.</p>
+  </div>
+
+  <div class="footer">
+    <span>Proxima · Бриф для Ольги</span>
+    <span>07</span>
+  </div>
+</section>
+
+</body>
+</html>

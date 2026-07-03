@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Proxima · Финансовый директор на маркетплейсах</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+
+:root {
+  --bg: #ECE5D6;
+  --ink: #1A1A1A;
+  --ink-soft: #3D3530;
+  --ink-mute: #6B5E50;
+  --line: #D9D0BE;
+  --line-strong: #B5A88E;
+  --accent: #B8893A;
+  --accent-deep: #8A6420;
+  --bg-dark: #1F1B14;
+  --paper: rgba(238, 234, 226, 0.95);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 10pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  font-feature-settings: "ss01", "kern";
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: 18mm 22mm;
+  page-break-after: always;
+  position: relative;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.page:last-child { page-break-after: auto; }
+
+.page.dark {
+  background: var(--bg-dark);
+  color: var(--paper);
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+.serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+.eyebrow {
+  font-family: 'Manrope', sans-serif;
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-mute);
+}
+
+.accent-text { color: var(--accent); }
+
+.section-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13pt;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--accent);
+  margin-bottom: 3mm;
+}
+
+h2.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 30pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 6mm;
+}
+
+h2.section-title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ===== PAGE HEADER / FOOTER ===== */
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 4mm;
+  border-bottom: 0.5pt solid var(--line-strong);
+  margin-bottom: 9mm;
+}
+
+.page-header .brand {
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  font-size: 8pt;
+  color: var(--ink);
+}
+
+.page-header .brand .dot { color: var(--accent); }
+
+.page-header .section {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 11pt;
+  color: var(--ink-soft);
+}
+
+.page-header .pagenum {
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  color: var(--ink-mute);
+  font-weight: 500;
+}
+
+.page-footer {
+  position: absolute;
+  bottom: 10mm;
+  left: 22mm;
+  right: 22mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 7.5pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  padding-top: 3mm;
+  border-top: 0.5pt solid var(--line);
+}
+
+/* ===== COVER ===== */
+
+.cover {
+  padding: 22mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cover-brand {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.32em;
+  font-size: 9pt;
+  color: var(--accent);
+}
+
+.cover-brand .dot { color: var(--paper); }
+
+.cover-meta {
+  text-align: right;
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(238, 234, 226, 0.55);
+  line-height: 1.7;
+}
+
+.cover-eyebrow {
+  font-size: 8pt;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: rgba(184, 137, 58, 0.85);
+  margin-bottom: 10mm;
+}
+
+.cover-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 76pt;
+  line-height: 0.94;
+  letter-spacing: -0.018em;
+  color: var(--paper);
+}
+
+.cover-title em {
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.cover-subtitle {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 300;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: rgba(238, 234, 226, 0.72);
+  max-width: 130mm;
+  margin-top: 10mm;
+}
+
+.cover-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 0.5pt solid rgba(184, 137, 58, 0.45);
+  padding-top: 6mm;
+}
+
+.cover-client .label,
+.cover-price .label {
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(238, 234, 226, 0.5);
+}
+
+.cover-client strong {
+  display: block;
+  font-weight: 500;
+  font-size: 12pt;
+  letter-spacing: 0.12em;
+  color: var(--paper);
+  margin-top: 2mm;
+}
+
+.cover-price {
+  text-align: right;
+}
+
+.cover-price .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40pt;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 2mm;
+}
+
+/* ===== INTRO BLOCKS ===== */
+
+.intro-block {
+  margin-bottom: 7mm;
+}
+
+.intro-block .label {
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 3mm;
+  display: block;
+}
+
+.intro-block h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 16pt;
+  line-height: 1.2;
+  margin-bottom: 3mm;
+  color: var(--ink);
+}
+
+.intro-block p {
+  font-size: 10.5pt;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.intro-block p + p {
+  margin-top: 2.5mm;
+}
+
+/* ===== PULL QUOTE ===== */
+
+.pull {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 16pt;
+  line-height: 1.3;
+  color: var(--ink);
+  padding: 4mm 0;
+  margin: 4mm 0;
+  border-top: 0.5pt solid var(--accent);
+  border-bottom: 0.5pt solid var(--accent);
+}
+
+.pull em {
+  color: var(--accent);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* ===== LISTS ===== */
+
+ul.works {
+  list-style: none;
+  padding: 0;
+}
+
+ul.works li {
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid var(--line);
+  font-size: 9.5pt;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  display: flex;
+  gap: 5mm;
+}
+
+ul.works li:last-child { border-bottom: none; }
+
+ul.works li .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 16pt;
+  color: var(--accent);
+  min-width: 9mm;
+  line-height: 1;
+  padding-top: 0.5mm;
+}
+
+ul.works li strong {
+  font-weight: 600;
+  color: var(--ink);
+  display: block;
+  margin-bottom: 0.5mm;
+  font-size: 10pt;
+}
+
+/* ===== DIAGNOSTIC HERO ===== */
+
+.diag-hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 12mm;
+  align-items: end;
+  padding-bottom: 5mm;
+  border-bottom: 0.5pt solid var(--accent);
+  margin-bottom: 5mm;
+}
+
+.diag-hero .big {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 78pt;
+  font-weight: 500;
+  line-height: 0.88;
+  color: var(--accent);
+  letter-spacing: -0.028em;
+}
+
+.diag-hero .meta {
+  font-size: 9pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  line-height: 1.9;
+  padding-bottom: 4mm;
+}
+
+.diag-hero .meta .strong-line {
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+/* ===== TABLES ===== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+}
+
+table th, table td {
+  padding: 2.5mm 2mm;
+  text-align: left;
+  border-bottom: 0.5pt solid var(--line);
+  vertical-align: top;
+}
+
+table th {
+  font-weight: 600;
+  font-size: 7.5pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  border-bottom: 0.5pt solid var(--ink);
+  padding-bottom: 2.5mm;
+}
+
+table td.price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16pt;
+  font-weight: 500;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+table td.dot {
+  text-align: center;
+  font-size: 12pt;
+  color: var(--accent);
+  font-weight: 700;
+  width: 14%;
+}
+
+/* ===== PRICE BAND ===== */
+
+.price-band {
+  background: var(--bg-dark);
+  color: var(--paper);
+  padding: 6mm 10mm;
+  margin: 3mm 0 4mm;
+}
+
+.price-band .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 2.5mm 0;
+  border-bottom: 0.5pt solid rgba(238, 234, 226, 0.12);
+}
+
+.price-band .row:last-child { border-bottom: none; }
+
+.price-band .label {
+  font-size: 8.5pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.price-band .sublabel {
+  font-size: 8.5pt;
+  color: rgba(238, 234, 226, 0.55);
+  margin-top: 1mm;
+  font-weight: 300;
+}
+
+.price-band .val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26pt;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.price-band .val.smaller { font-size: 22pt; }
+.price-band .val .unit { font-size: 11pt; color: rgba(238,234,226,0.55); font-weight: 300; }
+
+/* ===== TOTAL ===== */
+
+.total {
+  margin-top: 4mm;
+  padding: 3.5mm 0;
+  border-top: 0.5pt solid var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.total .label {
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.total .sublabel {
+  font-size: 7.5pt;
+  color: var(--ink-mute);
+  margin-top: 1mm;
+  font-weight: 300;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.total .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24pt;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1;
+}
+
+/* ===== CTA PAGE ===== */
+
+.cta-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.cta-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 54pt;
+  line-height: 1.0;
+  letter-spacing: -0.012em;
+  margin: 12mm 0 10mm;
+  color: var(--ink);
+}
+
+.cta-title em {
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 400;
+}
+
+ul.cta-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul.cta-list li {
+  padding: 4mm 0;
+  border-bottom: 0.5pt solid var(--line);
+  font-size: 10.5pt;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  display: flex;
+  gap: 5mm;
+}
+
+ul.cta-list li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+ul.cta-list li .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--accent);
+  font-size: 16pt;
+  min-width: 9mm;
+  line-height: 1;
+}
+
+.cta-contact {
+  margin-top: 10mm;
+  padding: 8mm 0;
+  border-top: 0.5pt solid var(--ink);
+  border-bottom: 0.5pt solid var(--ink);
+}
+
+.cta-contact .label {
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-bottom: 3mm;
+  font-weight: 600;
+}
+
+.cta-contact .handle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44pt;
+  font-weight: 500;
+  color: var(--ink);
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.005em;
+}
+
+.cta-contact .handle .at {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.cta-ps {
+  margin-top: 6mm;
+  font-size: 9.5pt;
+  color: var(--ink-mute);
+  font-style: italic;
+  line-height: 1.55;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12pt;
+}
+
+/* ===== GRID ===== */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6mm;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6mm;
+}
+
+/* ===== UTILITIES ===== */
+
+.divider-thin {
+  height: 0.5pt;
+  background: var(--line);
+  margin: 4mm 0;
+}
+
+.divider-accent {
+  height: 0.5pt;
+  background: var(--accent);
+  margin: 4mm 0;
+}
+
+.deliverables-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm 6mm;
+  font-size: 9.5pt;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.deliverables-list .item {
+  padding-left: 4mm;
+  position: relative;
+}
+
+.deliverables-list .item::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* ===== 2026 TRENDS ===== */
+
+/* Big numeral — секционные номера в углу как дизайн-элемент */
+.big-numeral {
+  position: absolute;
+  top: 14mm;
+  right: 22mm;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 110pt;
+  color: rgba(184, 137, 58, 0.13);
+  line-height: 1;
+  pointer-events: none;
+  z-index: 0;
+  letter-spacing: -0.04em;
+}
+
+/* Hero number — для крупных цифр (цены) */
+.hero-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 108pt;
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+/* Ornament — декоративные метки */
+.ornament {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--accent);
+  font-size: 14pt;
+  letter-spacing: 0.5em;
+  text-align: center;
+  margin: 4mm 0;
+}
+
+.ornament-mark {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 11pt;
+  vertical-align: middle;
+}
+
+/* Bento grid for page 5 */
+.bento {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 3mm;
+  margin-top: 4mm;
+}
+
+.bento .module {
+  padding: 4mm 5mm;
+  border: 0.5pt solid var(--line-strong);
+  position: relative;
+  background: transparent;
+}
+
+.bento .module.dark {
+  background: var(--bg-dark);
+  color: var(--paper);
+  border-color: var(--bg-dark);
+}
+
+.bento .module.accent {
+  background: rgba(184, 137, 58, 0.08);
+  border-color: var(--accent);
+}
+
+.bento .module .label {
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  font-weight: 600;
+  margin-bottom: 2mm;
+}
+
+.bento .module.dark .label {
+  color: rgba(238, 234, 226, 0.55);
+}
+
+.bento .module.accent .label {
+  color: var(--accent);
+}
+
+.bento .module .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 26pt;
+  line-height: 1;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+  margin: 1.5mm 0;
+}
+
+.bento .module.dark .num { color: var(--accent); }
+.bento .module.accent .num { color: var(--accent); font-size: 28pt; }
+
+.bento .module .meta {
+  font-size: 8.5pt;
+  color: var(--ink-mute);
+  line-height: 1.45;
+}
+
+.bento .module.dark .meta { color: rgba(238, 234, 226, 0.65); }
+.bento .module.accent .meta { color: var(--ink-soft); }
+
+.bento .module .star {
+  position: absolute;
+  top: 4mm;
+  right: 5mm;
+  color: var(--accent);
+  font-size: 9pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.bento .wide {
+  grid-column: 1 / -1;
+}
+
+/* Section number corner (small label, not the big numeral) */
+.section-num {
+  position: relative;
+  z-index: 2;
+}
+
+/* Layered headline for cover */
+.cover-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 72pt;
+  line-height: 0.98;
+  letter-spacing: -0.018em;
+  color: var(--paper);
+}
+
+.cover-title em {
+  font-style: italic;
+  color: var(--accent);
+  white-space: nowrap;
+  display: inline-block;
+  margin-left: -2mm;
+  font-size: 56pt;
+}
+
+/* SVG noise/grain overlay for cover */
+.grain-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Year watermark on cover */
+.year-mark {
+  position: absolute;
+  right: 22mm;
+  top: 50mm;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 180pt;
+  color: rgba(184, 137, 58, 0.07);
+  line-height: 1;
+  pointer-events: none;
+  letter-spacing: -0.04em;
+  z-index: 0;
+}
+
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- PAGE 1 · COVER                                                -->
+<!-- ============================================================ -->
+<div class="page dark cover">
+  <div class="grain-overlay"></div>
+  <div class="year-mark">2026</div>
+
+  <div class="cover-top">
+    <div class="cover-brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="cover-meta">
+      Коммерческое предложение<br>
+      Июль 2026
+    </div>
+  </div>
+
+  <div>
+    <div class="cover-eyebrow">— Для фабрики мягкой мебели</div>
+    <h1 class="cover-title">Финансовый<br>директор<br><em>на маркетплейсах.</em></h1>
+    <p class="cover-subtitle">Сопровождение производителей мягкой мебели и поролоновых изделий на Wildberries и Ozon — с фокусом на прибыль каждого артикула.</p>
+    <div style="margin-top: 8mm; color: rgba(184, 137, 58, 0.7); font-size: 12pt; letter-spacing: 0.4em;">✦ &nbsp; ✦ &nbsp; ✦</div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="cover-client">
+      <div class="label">Клиент</div>
+      <strong>Владимир Попов · Ульяновск</strong>
+    </div>
+    <div class="cover-price">
+      <div class="label">Старт · 4 недели</div>
+      <div class="num" style="font-size: 56pt;">250 000 ₽</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 2 · О ПРЕДЛОЖЕНИИ                                        -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="big-numeral">01</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">О предложении</div>
+    <div class="pagenum">02 / 07</div>
+  </div>
+
+  <div class="section-num">01.</div>
+  <h2 class="section-title">Что это за предложение<br>и <em>почему именно такое</em></h2>
+
+  <div class="intro-block">
+    <span class="label">— Что мы услышали от вас</span>
+    <p>После обсуждения со всеми руководителями подразделений задача оформилась как глобальная: нужно глубокое исследование по&nbsp;всем изделиям из&nbsp;ткани и&nbsp;поролона и&nbsp;мягкой мебели в&nbsp;целом — с&nbsp;обучением команды и&nbsp;сопровождением запуска. Не&nbsp;точечные запросы по&nbsp;отдельным материалам, а&nbsp;комплексный партнёр для выхода на&nbsp;маркетплейсы.</p>
+  </div>
+
+  <div class="intro-block">
+    <span class="label">— Наш формат работы</span>
+    <p>Модульная ответственность: вы видите, за что платите, на каждом этапе. Партнёрство, а не «волшебная таблетка» — результат зависит от обеих сторон, и мы открыто об этом говорим.</p>
+  </div>
+
+  <div class="intro-block">
+    <span class="label">— Наш формат</span>
+    <p>Мы закрываем три задачи в одной работе: <strong style="color: var(--ink);">исследование, обучение вашей команды, сопровождение запуска</strong>.</p>
+    <p>Первые 4 недели — диагностический месяц: единое исследование по&nbsp;всем изделиям из&nbsp;ткани, поролона и&nbsp;мягкой мебели (а&nbsp;не&nbsp;отдельно по&nbsp;каждому материалу). Карта рынка, полная экономика, разведка конкурентов, матрица запуска — конкретный план: какие товары запускать, с&nbsp;какой экономикой, в&nbsp;какую сезонность. Вы выходите на&nbsp;маркетплейс не&nbsp;вслепую, а&nbsp;с&nbsp;готовой дорожной картой.</p>
+    <p>Дальше — ежемесячное сопровождение с&nbsp;фокусом на&nbsp;прибыль каждого артикула плюс&nbsp;обучение команды (отдельные модули под контент, рекламу, аналитику).</p>
+  </div>
+
+  <div class="pull" style="font-size: 19pt; padding: 5mm 0;">«Контроль процесса — <em>наш</em>. Ответственность за результат — общая: решения на вас, исполнение и методология на нас.»</div>
+
+  <div class="ornament" style="text-align: left; font-size: 11pt; letter-spacing: 0.4em; margin: 2mm 0;">✦</div>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>02</div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 3 · ЧТО МЫ ДЕЛАЕМ КАЖДЫЙ МЕСЯЦ                            -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="big-numeral">02</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">Ежемесячная работа</div>
+    <div class="pagenum">03 / 07</div>
+  </div>
+
+  <div class="section-num">02.</div>
+  <h2 class="section-title">Что мы делаем<br><em>каждый месяц</em></h2>
+
+  <ul class="works">
+    <li>
+      <span class="num">01</span>
+      <div>
+        <strong>Прибыль по каждому артикулу, раз в неделю</strong>
+        Не «выручка выросла на 12%», а конкретно: артикул X — чистая прибыль +12%; артикул Y — минус 8%, теряем на возвратах и логистике.
+      </div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <div>
+        <strong>Рекомендации по цене, ставкам рекламы и остаткам</strong>
+        Что поднять, что опустить, что перевести на другой склад, что списать. Каждый понедельник у вас на руках — план недели.
+      </div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <div>
+        <strong>Отчётный документ недели</strong>
+        Что сделали, что принесло результат, что нет. Не просто «план на неделю» — фиксация хода мыслей и гипотез, на которые вы сможете опираться сами, когда захотите работать без нас.
+      </div>
+    </li>
+    <li>
+      <span class="num">04</span>
+      <div>
+        <strong>Разбор позиций, не вошедших в прибыль</strong>
+        Что улучшить (цена, карточка, рекламная ставка), от чего отказаться, что масштабировать, что сократить.
+      </div>
+    </li>
+    <li>
+      <span class="num">05</span>
+      <div>
+        <strong>Звонок с Майком 60 минут, раз в неделю</strong>
+        Разбор прошедшей недели, решения на следующую. Майк — СЕО Proxima, ведёт стратегический блок лично. Включено в пакеты «Полный цикл» и «Рекомендуемый».
+      </div>
+    </li>
+    <li>
+      <span class="num">06</span>
+      <div>
+        <strong>Чат в Telegram с командой Proxima</strong>
+        Ответ в течение 2–3 часов в рабочее время. Без ритуалов «официальной переписки».
+      </div>
+    </li>
+    <li>
+      <span class="num">07</span>
+      <div>
+        <strong>Один выезд на производство в квартал</strong>
+        Ульяновск. Осмотр мощностей, разговор с командой, синхронизация с собственником. Частоту можно увеличить по договорённости — без доплат в рамках квартального плана.
+      </div>
+    </li>
+    <li>
+      <span class="num">08</span>
+      <div>
+        <strong>Отчёт по итогам месяца</strong>
+        PDF на 5–7 страниц: что произошло, что сделали, что рекомендуем на следующий месяц.
+      </div>
+    </li>
+  </ul>
+
+  <div class="pull" style="font-size: 19pt; margin-top: 6mm; margin-bottom: 4mm; padding: 5mm 0;">Главный фокус — <em>прибыль каждого артикула</em>, а не оборот. Оборот можно нарастить рекламой и при этом сжечь деньги. Прибыль — единственное, что считает собственник.</div>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>03</div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 4 · КАК МЫ ДЕЛАЕМ КАТЕГОРИЙНЫЙ АНАЛИЗ                     -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="big-numeral">03</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">Категорийный анализ для запуска</div>
+    <div class="pagenum">04 / 07</div>
+  </div>
+
+  <div class="section-num">03.</div>
+  <h2 class="section-title" style="margin-bottom: 3mm; font-size: 26pt;">Как мы делаем <em>категорийный анализ</em><br>для запуска</h2>
+
+  <div class="diag-hero" style="padding-bottom: 3mm; margin-bottom: 4mm; grid-template-columns: 1fr 1fr; gap: 8mm;">
+    <div class="big" style="font-size: 64pt;">250 000 ₽<span style="display: inline-block; margin-left: 3mm; color: rgba(184, 137, 58, 0.5); font-size: 14pt; vertical-align: super; font-style: italic;">✦</span></div>
+    <div class="meta" style="padding-bottom: 1mm;">
+      <span class="strong-line">5 этапов · 4 недели · 1 выезд</span><br>
+      Один раз в&nbsp;начале работы<br>
+      Ткань, поролон и&nbsp;мягкая мебель — в&nbsp;одном исследовании
+    </div>
+  </div>
+
+  <ul class="cat-steps" style="list-style: none; padding: 0; margin: 0;">
+    <li style="padding: 2.2mm 0; border-bottom: 0.5pt solid var(--line); display: grid; grid-template-columns: 22mm 1fr; gap: 4mm; align-items: baseline;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); font-size: 12pt; line-height: 1.1;">
+        <div style="font-size: 9pt; font-style: normal; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 1mm;">Дни 1–3</div>
+        Этап 01
+      </div>
+      <div>
+        <strong style="font-size: 10pt; color: var(--ink); display: block; margin-bottom: 0.5mm;">Выезд и&nbsp;аудит</strong>
+        <span style="font-size: 8.5pt; color: var(--ink-soft); line-height: 1.45;">Выезд на&nbsp;производство в&nbsp;Ульяновск (1–2&nbsp;дня): осмотр мощностей, интервью с&nbsp;собственником и&nbsp;руководителями, аудит текущих кабинетов WB и&nbsp;Ozon, инвентаризация SKU и&nbsp;остатков.</span>
+      </div>
+    </li>
+    <li style="padding: 2.2mm 0; border-bottom: 0.5pt solid var(--line); display: grid; grid-template-columns: 22mm 1fr; gap: 4mm; align-items: baseline;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); font-size: 12pt; line-height: 1.1;">
+        <div style="font-size: 9pt; font-style: normal; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 1mm;">Неделя 1</div>
+        Этап 02
+      </div>
+      <div>
+        <strong style="font-size: 10pt; color: var(--ink); display: block; margin-bottom: 0.5mm;">Карта рынка по&nbsp;9&nbsp;подкатегориям</strong>
+        <span style="font-size: 8.5pt; color: var(--ink-soft); line-height: 1.45;">Объём, темп роста и&nbsp;сезонность каждой подкатегории (диваны, кресла, кровати, матрасы, подушки, пуфы, бескаркасная, наматрасники, органайзеры). Доля WB и&nbsp;Ozon: на&nbsp;Ozon мебель — 8-я категория по&nbsp;выручке, на&nbsp;WB — 13-я. Где спрос выше, где дешевле вход.</span>
+      </div>
+    </li>
+    <li style="padding: 2.2mm 0; border-bottom: 0.5pt solid var(--line); display: grid; grid-template-columns: 22mm 1fr; gap: 4mm; align-items: baseline;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); font-size: 12pt; line-height: 1.1;">
+        <div style="font-size: 9pt; font-style: normal; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 1mm;">Неделя 2</div>
+        Этап 03
+      </div>
+      <div>
+        <strong style="font-size: 10pt; color: var(--ink); display: block; margin-bottom: 0.5mm;">Конкурентная разведка</strong>
+        <span style="font-size: 8.5pt; color: var(--ink-soft); line-height: 1.45;">Топ-20&nbsp;брендов и&nbsp;продавцов в&nbsp;каждой подкатегории, собственные марки маркетплейсов, концентрация рынка. Разбор 30–50&nbsp;карточек конкурентов: фото, материалы, отзывы, рейтинги. Где сильные игроки, где пустые ниши, где вход дешевле всего. Готовая карта, как надо и&nbsp;как не&nbsp;надо делать в&nbsp;категории — за&nbsp;счёт чужого опыта и&nbsp;сливов, а&nbsp;не&nbsp;ваших.</span>
+      </div>
+    </li>
+    <li style="padding: 2.2mm 0; border-bottom: 0.5pt solid var(--line); display: grid; grid-template-columns: 22mm 1fr; gap: 4mm; align-items: baseline;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); font-size: 12pt; line-height: 1.1;">
+        <div style="font-size: 9pt; font-style: normal; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 1mm;">Неделя 3</div>
+        Этап 04
+      </div>
+      <div>
+        <strong style="font-size: 10pt; color: var(--ink); display: block; margin-bottom: 0.5mm;">Цена, сегмент и&nbsp;ниша входа</strong>
+        <span style="font-size: 8.5pt; color: var(--ink-soft); line-height: 1.45;">Ценовая сегментация по&nbsp;каждой подкатегории: где конкуренция ниже, а&nbsp;спрос устойчив. Динамика среднего чека. ABC/XYZ-анализ топовых SKU. Точка входа для&nbsp;вашей ткани, поролона и&nbsp;мягкой мебели — с&nbsp;какой ценой и&nbsp;в&nbsp;какой сегмент заходить.</span>
+      </div>
+    </li>
+    <li style="padding: 2.2mm 0; display: grid; grid-template-columns: 22mm 1fr; gap: 4mm; align-items: baseline;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--accent); font-size: 12pt; line-height: 1.1;">
+        <div style="font-size: 9pt; font-style: normal; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 1mm;">Неделя 4</div>
+        Этап 05
+      </div>
+      <div>
+        <strong style="font-size: 10pt; color: var(--ink); display: block; margin-bottom: 0.5mm;">Экономика и&nbsp;матрица запуска</strong>
+        <span style="font-size: 8.5pt; color: var(--ink-soft); line-height: 1.45;">Полная экономика 5–10&nbsp;ваших позиций: 14&nbsp;статей расхода ×&nbsp;3&nbsp;сценария. Матрица: какие SKU запускать первыми, с&nbsp;каким бюджетом на&nbsp;рекламу, в&nbsp;каком порядке. План команды: роли, зоны ответственности, KPI.</span>
+      </div>
+    </li>
+  </ul>
+
+  <div style="margin-top: 3mm; padding-top: 2.5mm; border-top: 0.5pt solid var(--accent);">
+    <div class="eyebrow accent-text" style="color: var(--accent); margin-bottom: 1.5mm;">— Что у вас на руках после диагностики</div>
+    <div class="deliverables-list" style="font-size: 8.5pt;">
+      <div class="item">PDF «Карта рынка», 25–30&nbsp;стр.</div>
+      <div class="item">Excel: экономика 5–10&nbsp;позиций ×&nbsp;3&nbsp;сценария</div>
+      <div class="item">Excel: 30–50&nbsp;конкурентов</div>
+      <div class="item">Презентация для&nbsp;собственника, 10–12&nbsp;слайдов</div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>04</div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 5 · ПОДПИСКА И ДОП. БЛОКИ                                -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="big-numeral">04</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">Подписка и доп. блоки</div>
+    <div class="pagenum">05 / 07</div>
+  </div>
+
+  <div class="section-num">04.</div>
+  <h2 class="section-title">Что дальше —<br><em>после диагностики</em></h2>
+
+  <div class="bento" style="grid-template-columns: 1fr 1.25fr;">
+    <div class="module dark">
+      <div class="label">— Подписка</div>
+      <div class="num">190 000 ₽<span style="font-size: 13pt; color: rgba(238,234,226,0.55); font-weight: 300;"> / мес</span></div>
+      <div class="meta">Ежемесячное сопровождение с фокусом на прибыль каждого артикула. Минимум 3&nbsp;мес, рекомендуемый цикл 6&nbsp;мес. Что входит — см. стр.&nbsp;03.</div>
+    </div>
+    <div class="module accent">
+      <div class="label" style="display: flex; justify-content: space-between; align-items: baseline;">
+        <span>— Полный цикл</span>
+        <span style="font-size: 7pt; letter-spacing: 0.18em; color: var(--accent); font-weight: 700;">★ РЕКОМЕНДУЕМ</span>
+      </div>
+      <div class="num">≈ 1 500 000 ₽</div>
+      <div class="meta">Категорийный анализ + 5&nbsp;мес подписки + 4&nbsp;модуля обучения + панель метрик. 6&nbsp;месяцев.</div>
+    </div>
+    <div class="module">
+      <div class="label">— Базовый минимум</div>
+      <div class="num" style="color: var(--ink);">820 000 ₽</div>
+      <div class="meta">Категорийный анализ + 3&nbsp;мес подписки. 4&nbsp;месяца погружения и&nbsp;запуска.</div>
+    </div>
+    <div class="module">
+      <div class="label">— Рекомендуемый цикл</div>
+      <div class="num" style="color: var(--ink);">1 200 000 ₽</div>
+      <div class="meta">Категорийный анализ + 5&nbsp;мес подписки. Среднее ~200&nbsp;000&nbsp;₽/мес.</div>
+    </div>
+  </div>
+
+  <div class="eyebrow accent-text" style="color: var(--accent); margin: 6mm 0 3mm;">— Дополнительные блоки (не обязательны, по запросу)</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 52%;">Блок</th>
+        <th style="width: 18%;">Цена</th>
+        <th>Когда нужен</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Подготовка и обновление карточек</strong><br><span class="muted" style="color: var(--ink-mute); font-size: 9pt;">10 артикулов: фото, инфографика, тексты под WB и Ozon</span></td>
+        <td class="price">75 000 ₽</td>
+        <td style="color: var(--ink-mute); font-size: 9pt;">Когда запускаете новую партию или обновляете старые карточки</td>
+      </tr>
+      <tr>
+        <td><strong>Обучение вашего сотрудника</strong><br><span class="muted" style="color: var(--ink-mute); font-size: 9pt;">Один модуль: контент, реклама или аналитика</span></td>
+        <td class="price">50 000 ₽</td>
+        <td style="color: var(--ink-mute); font-size: 9pt;">Когда хотите передать функцию внутрь команды</td>
+      </tr>
+      <tr>
+        <td><strong>Панель метрик под ваш бизнес</strong><br><span class="muted" style="color: var(--ink-mute); font-size: 9pt;">Прибыль и убытки в реальном времени</span></td>
+        <td class="price">80 000 ₽</td>
+        <td style="color: var(--ink-mute); font-size: 9pt;">Когда хотите сами в любой момент видеть картину</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>05</div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 6 · КАК РАБОТАЕМ И ЗОНА ОТВЕТСТВЕННОСТИ                  -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="big-numeral">05</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">Как работаем и зона ответственности</div>
+    <div class="pagenum">06 / 07</div>
+  </div>
+
+  <div class="section-num">05.</div>
+  <h2 class="section-title">Что мы, что вы,<br><em>что вместе</em></h2>
+
+  <div class="grid-3" style="margin-bottom: 4mm;">
+    <div>
+      <div class="eyebrow accent-text" style="color: var(--accent); margin-bottom: 2.5mm;">— Команда</div>
+      <div style="font-size: 9pt; color: var(--ink-soft); line-height: 1.55;">
+        <strong style="color: var(--ink);">Аккаунт-менеджер</strong> — точка контакта, отвечает на ваши вопросы.<br><br>
+        <strong style="color: var(--ink);">Аналитик</strong> — экономика, метрики, разбор артикулов.<br><br>
+        <strong style="color: var(--ink);">Майк</strong> — стратегический блок, лично.
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow accent-text" style="color: var(--accent); margin-bottom: 2.5mm;">— Выезды</div>
+      <div style="font-size: 9pt; color: var(--ink-soft); line-height: 1.55;">
+        Ульяновск, 1–2 дня каждый.<br><br>
+        Один выезд в диагностический месяц и один в квартал в подписке — включены в стоимость. Частоту можно увеличить по договорённости.
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow accent-text" style="color: var(--accent); margin-bottom: 2.5mm;">— Отчётность</div>
+      <div style="font-size: 9pt; color: var(--ink-soft); line-height: 1.55;">
+        Еженедельный звонок 60 минут.<br><br>
+        Excel с метриками по артикулам.<br><br>
+        Чат в Telegram, ответ в рабочее время.<br><br>
+        PDF-отчёт по итогам месяца.
+      </div>
+    </div>
+  </div>
+
+  <div class="pull" style="font-size: 13pt; margin: 1mm 0 3mm; padding: 2.5mm 0;">
+    Что мы <em>обещаем</em>: работу с&nbsp;маржинальностью, рост чистой прибыли, честные прогнозы оборачиваемости. Не&nbsp;обещаем «гарантированный результат в&nbsp;днях» — это ложь, и&nbsp;мы&nbsp;её не&nbsp;говорим.
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 58%;">Вопрос</th>
+        <th style="text-align: center;">Мы</th>
+        <th style="text-align: center;">Совместно</th>
+        <th style="text-align: center;">Вы</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Качество аналитики, методологии, рекомендаций</td><td class="dot">●</td><td class="dot"></td><td class="dot"></td></tr>
+      <tr><td>Сроки готовых материалов и выездов на производство</td><td class="dot">●</td><td class="dot"></td><td class="dot"></td></tr>
+      <tr><td>Решение «входить / не входить» в нишу</td><td class="dot"></td><td class="dot">●</td><td class="dot"></td></tr>
+      <tr><td>Цена, ставка рекламы, остатки на складе</td><td class="dot"></td><td class="dot">●</td><td class="dot"></td></tr>
+      <tr><td>Бюджет на рекламу и закупку товара</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+      <tr><td>Найм команды, зарплаты, обучение внутри</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+      <tr><td>Юрструктура, налоги, договоры с контрагентами</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+      <tr><td>Качество товара и сроки производства</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+    </tbody>
+  </table>
+
+  <p style="margin-top: 4mm; font-size: 8.5pt; color: var(--ink-mute); line-height: 1.5;">
+    <strong style="color: var(--ink);">Прекращение работы.</strong> После любого оплаченного месяца — без штрафов, с передачей всех материалов и доступов. Минимум 3&nbsp;мес подписки — обязательство в&nbsp;одну сторону: мы&nbsp;не&nbsp;уходим раньше, вы&nbsp;можете уйти после третьего месяца.
+  </p>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>06</div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE 7 · СЛЕДУЮЩИЙ ШАГ                                        -->
+<!-- ============================================================ -->
+<div class="page cta-page">
+  <div class="big-numeral">06</div>
+  <div class="page-header">
+    <div class="brand">PROXIMA<span class="dot"> ·</span></div>
+    <div class="section">Следующий шаг</div>
+    <div class="pagenum">07 / 07</div>
+  </div>
+
+  <div class="section-num">06.</div>
+
+  <h2 class="cta-title" style="font-size: 52pt; margin: 6mm 0 6mm; line-height: 1.0;">Разговор<br>или встреча —<br><em>без обязательств.</em></h2>
+
+  <ul class="cta-list">
+    <li>
+      <span class="num">01</span>
+      <div><strong>Что разберём.</strong> Ваше производство, цели выхода на маркетплейс, бюджет, горизонт планирования, команда.</div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <div><strong>Что получите по итогу.</strong> Честный ответ — подходит ли вам формат «Финансовый директор на маркетплейсах», или ваша задача решается иначе.</div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <div><strong>Что не получите.</strong> Презентации на 80 слайдов и агрессивных продаж. Если формат не ваш — скажем прямо и подскажем, к кому обратиться.</div>
+    </li>
+  </ul>
+
+  <div class="cta-contact" style="margin-top: 7mm; padding: 6mm 0;">
+    <div class="label">Telegram &nbsp;·&nbsp; Майк, СЕО Proxima &nbsp;·&nbsp; <span style="color: var(--accent);">✦</span></div>
+    <div class="handle" style="font-size: 48pt;"><span class="at">@</span>longgama</div>
+  </div>
+
+  <div class="cta-ps" style="font-size: 12pt; margin-top: 4mm;">Мы не работаем со всеми клиентами. Если видим, что формат вам не подойдёт, — скажем прямо на первом разговоре. Это дешевле всем.</div>
+
+  <div class="page-footer">
+    <div>Proxima · Финансовый директор на маркетплейсах</div>
+    <div>07</div>
+  </div>
+</div>
+
+</body>
+</html>
