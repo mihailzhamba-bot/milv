@@ -1,8 +1,10 @@
 # Priority Decision — 03-startups Portfolio
 
+> ⚠️ **SUPERSEDED 2026-06-29** — Mike принял роль Директора Proxima. Приоритизация solo-портфеля более не применяется. Все 7 папок перемещены в [`../03-startups/99-archive-solo-2026-06/`](../03-startups/99-archive-solo-2026-06/). Решение о реорганизации: [`decisions.md`](decisions.md) → entry 2026-07-03.
+
 > **Создано:** 2026-06-15
 > **Метод:** 4-criteria scoring + tiebreaker
-> **Вердикт:** #1 приоритет = `agency-mp-6d`
+> **Вердикт:** #1 приоритет = `agency-mp-6d` (только в рамках solo-сценария)
 
 ---
 

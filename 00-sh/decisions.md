@@ -85,6 +85,24 @@
 
 **См. также:** [`../03-startups/RESOURCES.md`](../03-startups/RESOURCES.md)
 
+### DECISION: 03-startups reorganization — role-based structure — 2026-07-03
+
+**Принято:** Схлопнуть solo-портфель в `99-archive-solo-2026-06/`. Top-level: `!Proxima` (Director) + `!1st-original` (Commercial Director) + `_meta/` + `99-archive-solo-2026-06/`.
+
+**Обоснование:**
+- 2026-06-29 Mike принял роль Директора Proxima → solo-стратегия от 2026-06-15 более не актуальна
+- 2 активных роли (Director Proxima + Commercial Director 1st-original) требуют чёткого разделения в структуре папок
+- `agency-mp-6d` и `agency-hr-ecomm` содержат IP, который может быть переиспользован как Proxima service templates — сохранены в архиве, не удалены
+- Дубликат Proxima-папки с опечатками в кириллице ("агентсво", "маркеплейсов") схлопнут в один чистый `!Proxima`
+
+**Capacity shift:** Solo ceiling (3-5 клиентов, ~160h/мес) → Proxima capacity (11-25 клиентов, команда 6-12). Фокус сместился с personal brand на operational management.
+
+**Что сохранено как историческая справка:**
+- `_meta/` — BRAND-STRATEGY, SERVICES-MENU, 1M-RUB-PATH, RESOURCES, README-solo-2026-06
+- `00-sh/ROADMAP-solo.md` и `00-sh/PRIORITY-decision.md` — помечены SUPERSEDED-баннером, не удалены
+
+**См. также:** [`../03-startups/README.md`](../03-startups/README.md), [`../03-startups/99-archive-solo-2026-06/README.md`](../03-startups/99-archive-solo-2026-06/README.md)
+
 ---
 
-*Последнее обновление: 2026-06-15*
+*Последнее обновление: 2026-07-03*
