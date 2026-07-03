@@ -37,8 +37,8 @@
 - [`OFFER.md`](OFFER.md) — позиционирование, ICP, USP, боли
 - [`PRICING.md`](PRICING.md) — тарифы и юнит-экономика
 - [`VALIDATION.md`](VALIDATION.md) — скрипт 5 интервью → GO/NO-GO
-- [`MODULES.md`](MODULES.md) — 7-модульная карта
-- [`AUDIT.md`](AUDIT.md) — gap-чеклист
+- [`MODULES.md`](03-startups/agency-ai-marketing/MODULES.md) — 7-модульная карта
+- [`AUDIT.md`](03-startups/agency-ai-marketing/AUDIT.md) — gap-чеклист
 
 ## Why AI marketing для селлеров работает
 

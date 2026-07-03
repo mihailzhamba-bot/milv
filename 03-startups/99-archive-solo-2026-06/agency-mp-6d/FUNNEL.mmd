@@ -1,0 +1,31 @@
+%%{init: {'theme':'default', 'themeVariables': { 'primaryColor': '#FBBF24', 'edgeLabelBackground':'#fff', 'tertiaryColor': '#10B981'}}}%%
+flowchart TD
+    Title["🎯 Deep Audit — Воронка продаж к 1М₽/мес"]
+
+    A["1️⃣ COLD OUTREACH\n100 лидов/нед (TG)"]
+    B["2️⃣ QUICK AUDIT FREE\n20 запросов/нед · 24h"]
+    C["3️⃣ 15-MIN CALL\n6 звонков/нед"]
+    D["4️⃣ DEEP / STRATEGIC\n3 клиента/нед × 80K"]
+    E["5️⃣ RETAINER\n1-2 клиента × 150K/мес"]
+    R["💰 Revenue: 240K/нед → 1M/мес"]
+
+    Title --> A
+    A -->|"20% response"| B
+    B -->|"30% useful"| C
+    C -->|"50% convert"| D
+    D -->|"50% upsell"| E
+    E --> R
+
+    classDef free fill:#FEDDA6,stroke:#0F172A,stroke-width:2px,color:#000
+    classDef tripwire fill:#FBBF24,stroke:#0F172A,stroke-width:2px,color:#000
+    classDef call fill:#A7F3D0,stroke:#0F172A,stroke-width:2px,color:#000
+    classDef deep fill:#10B981,stroke:#0F172A,stroke-width:3px,color:#fff
+    classDef retainer fill:#0F172A,stroke:#0F172A,stroke-width:2px,color:#FBBF24
+    classDef revenue fill:#FBBF24,stroke:#0F172A,stroke-width:3px,color:#000
+
+    class A free
+    class B tripwire
+    class C call
+    class D deep
+    class E retainer
+    class R revenue

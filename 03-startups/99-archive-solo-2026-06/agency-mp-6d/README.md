@@ -45,8 +45,8 @@ All SKUs in one menu: [`../SERVICES-MENU.md`](../SERVICES-MENU.md)
 
 ## Key Files
 
-- [`MODULES.md`](MODULES.md) — 7-модульная декомпозиция (готовность 4/7)
-- [`AUDIT.md`](AUDIT.md) — gap-чеклист
+- [`MODULES.md`](03-startups/agency-mp-6d/MODULES.md) — 7-модульная декомпозиция (готовность 4/7)
+- [`AUDIT.md`](03-startups/agency-mp-6d/AUDIT.md) — gap-чеклист
 - [`6d-audit/6d-audit-template.md`](6d-audit/6d-audit-template.md) — template для отчёта клиенту
 - [`docs/UNIT-ECONOMICS.md`](docs/UNIT-ECONOMICS.md) — pricing + unit-экономика
 - [`docs/PLAYBOOKS.md`](docs/PLAYBOOKS.md) — сценарии «клиент недоволен»

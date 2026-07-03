@@ -46,8 +46,8 @@
 - [`OFFER.md`](OFFER.md) — позиционирование, ICP, USP (для отдельного бизнеса)
 - [`PRICING.md`](PRICING.md) — тарифы и юнит-экономика (для отдельного бизнеса)
 - [`DECISION-FRAMEWORK.md`](DECISION-FRAMEWORK.md) — sub-service vs split критерии + процесс
-- [`MODULES.md`](MODULES.md) — 7-модульная карта
-- [`AUDIT.md`](AUDIT.md) — gap-чеклист
+- [`MODULES.md`](03-startups/agency-mp-analytics/MODULES.md) — 7-модульная карта
+- [`AUDIT.md`](03-startups/agency-mp-analytics/AUDIT.md) — gap-чеклист
 
 ## Под отличие от agency-mp-6d
 

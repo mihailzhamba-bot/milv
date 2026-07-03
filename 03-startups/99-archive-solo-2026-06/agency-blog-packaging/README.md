@@ -36,8 +36,8 @@
 - [`OFFER.md`](OFFER.md) — позиционирование, ICP, USP
 - [`PRICING.md`](PRICING.md) — тарифы и юнит-экономика
 - [`VALIDATION.md`](VALIDATION.md) — скрипт 5 звонков → GO/NO-GO
-- [`MODULES.md`](MODULES.md) — 7-модульная карта
-- [`AUDIT.md`](AUDIT.md) — gap-чеклист
+- [`MODULES.md`](03-startups/agency-blog-packaging/MODULES.md) — 7-модульная карта
+- [`AUDIT.md`](03-startups/agency-blog-packaging/AUDIT.md) — gap-чеклист
 
 ## Why блог для селлера работает
 
