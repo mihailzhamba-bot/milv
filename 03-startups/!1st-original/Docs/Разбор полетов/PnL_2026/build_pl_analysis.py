@@ -17,8 +17,8 @@ from datetime import datetime
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-SRC = "/Users/mikezhamba/Desktop/MILV/03-startups/!client-1st/Docs/Анализ (для РОП) 2026.xlsx"
-OUT_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!client-1st/Docs/Разбор полетов/PnL_2026")
+SRC = "/Users/mikezhamba/Desktop/MILV/03-startups/!1st-original/Docs/Анализ (для РОП) 2026.xlsx"
+OUT_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!1st-original/Docs/Разбор полетов/PnL_2026")
 CACHE = OUT_DIR / ".cache_pl.pkl"
 MEMO_JSON = OUT_DIR / "memo_data.json"
 DASHBOARD_XLSX = OUT_DIR / "PNL_DASHBOARD_May2026.xlsx"

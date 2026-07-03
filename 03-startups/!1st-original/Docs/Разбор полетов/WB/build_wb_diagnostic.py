@@ -25,8 +25,8 @@ import json
 import re
 import sys
 
-DATA_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!client-1st/Docs/Разбор полетов/WB")
-MARKET_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!client-1st/Docs/mpstats-perfumery-180d")
+DATA_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!1st-original/Docs/Разбор полетов/WB")
+MARKET_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!1st-original/Docs/mpstats-perfumery-180d")
 OUT_XLSX = DATA_DIR / "WB_DIAGNOSTIC_3cabinets_02.07.2026.xlsx"
 CACHE_PKL = DATA_DIR / ".cache_wb_diag.pkl"
 MEMO_JSON = DATA_DIR / "memo_data.json"

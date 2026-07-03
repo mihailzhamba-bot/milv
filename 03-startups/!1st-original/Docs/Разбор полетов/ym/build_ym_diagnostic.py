@@ -18,7 +18,7 @@ from pathlib import Path
 import pickle
 import sys
 
-DATA_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!client-1st/Docs/Разбор полетов/ym")
+DATA_DIR = Path("/Users/mikezhamba/Desktop/MILV/03-startups/!1st-original/Docs/Разбор полетов/ym")
 OUT_XLSX = DATA_DIR / "YM_DIAGNOSTIC_3cabinets_01.07.2026.xlsx"
 CACHE_PKL = DATA_DIR / ".cache_ym_diag.pkl"
 
