@@ -1,0 +1,1005 @@
+rank,brand,in_1st_portfolio,sku_count_1st,bcg,action,priority,revenue_180d,growth_pct,items_total,avg_price,verdict,rationale
+3,Dior,True,18,DOG,DIVERT,HIGH,463702191,-40.66,23869,11011.67,IP_RISK_SANCTIONED,Вывести остатки (18 SKU) — необратимое падение
+4,lacoste,True,165,DOG,DIVERT,HIGH,434774241,-24.65,23214,2438.32,IP_RISK_SANCTIONED,Вывести остатки (165 SKU) — необратимое падение
+5,GIVENCHY,True,161,DOG,DIVERT,HIGH,400113913,-29.93,14374,3890.62,IP_RISK_SANCTIONED,Вывести остатки (161 SKU) — необратимое падение
+6,VERSACE,True,201,DOG,DIVERT,HIGH,326893367,-54.76,23628,3415.71,IP_RISK_SANCTIONED,Вывести остатки (201 SKU) — необратимое падение
+8,Chanel,True,2,DOG,DIVERT,HIGH,272887267,-30.05,29734,6484.56,IP_RISK_SANCTIONED,Вывести остатки (2 SKU) — необратимое падение
+9,BYREDO,True,4,DOG,DIVERT,HIGH,259083553,-57.42,17496,8001.84,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+12,lanvin,True,211,DOG,DIVERT,HIGH,236407982,-65.95,15282,3240.76,DECLINING,Вывести остатки (211 SKU) — необратимое падение
+13,Yves Saint Laurent,True,8,DOG,DIVERT,HIGH,234170386,-71.67,11998,5719.20,HARD_BLOCK,Вывести остатки (8 SKU) — необратимое падение
+17,Montale,True,765,DOG,DIVERT,HIGH,218982592,-41.13,19669,8769.02,DECLINING,Вывести остатки (765 SKU) — необратимое падение
+21,Gucci,True,103,DOG,DIVERT,HIGH,201469342,-78.98,12277,11292.50,DECLINING,Вывести остатки (103 SKU) — необратимое падение
+22,ANTONIO BANDERAS,True,120,DOG,DIVERT,HIGH,200327869,-61.46,7714,2896.38,DECLINING,Вывести остатки (120 SKU) — необратимое падение
+23,Mancera,True,318,STAR,EXPAND,HIGH,198955504,21.54,12145,7035.96,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 318 SKU"
+25,Brocard,True,6,DOG,DIVERT,HIGH,190290985,-37.26,16009,901.53,DECLINING,Вывести остатки (6 SKU) — необратимое падение
+28,Tiziana Terenzi,True,4,DOG,DIVERT,HIGH,179098435,-31.56,5446,12607.61,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+30,Amouage,True,4,DOG,DIVERT,HIGH,168258034,-33.30,11140,17209.61,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+33,Creed,True,4,DOG,DIVERT,HIGH,166981864,-85.33,8089,3428.18,HARD_BLOCK,Вывести остатки (4 SKU) — необратимое падение
+34,Infendy,False,0,STAR,ADD,HIGH,152369474,32.32,324,3222.63,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+35,CAROLINA HERRERA,True,173,DOG,DIVERT,HIGH,152173957,-56.41,11632,4804.58,IP_RISK_SANCTIONED,Вывести остатки (173 SKU) — необратимое падение
+36,DOLCE & GABBANA,True,221,STAR,EXPAND,HIGH,146640931,68.80,16613,5026.28,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 221 SKU"
+41,VILHELM PARFUMERIE NEW YORK,False,0,STAR,ADD,HIGH,132653540,123.86,288,14926.03,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+42,CALVIN KLEIN,True,369,DOG,DIVERT,HIGH,130147811,-65.53,5574,4174.13,HARD_BLOCK,Вывести остатки (369 SKU) — необратимое падение
+43,Hugo Boss,True,354,DOG,DIVERT,HIGH,128834158,-21.67,11676,3516.33,STABLE,Вывести остатки (354 SKU) — необратимое падение
+46,Giorgio Armani,True,101,DOG,DIVERT,HIGH,120598860,-40.32,12245,3724.73,IP_RISK_SANCTIONED,Вывести остатки (101 SKU) — необратимое падение
+47,LALIQUE,True,226,STAR,EXPAND,HIGH,118498708,102.73,4870,4722.64,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 226 SKU"
+49,MOSCHINO,True,197,DOG,DIVERT,HIGH,115349050,-49.63,11722,3388.57,DECLINING,Вывести остатки (197 SKU) — необратимое падение
+52,ISSEY MIYAKE,True,72,DOG,DIVERT,HIGH,107696422,-47.56,2186,5221.19,DECLINING,Вывести остатки (72 SKU) — необратимое падение
+54,NARCISO RODRIGUEZ,True,98,DOG,DIVERT,HIGH,106113442,-58.57,3392,4294.98,IP_RISK_SANCTIONED,Вывести остатки (98 SKU) — необратимое падение
+55,GUERLAIN,True,67,DOG,DIVERT,HIGH,101474639,-39.24,8240,5993.85,IP_RISK_SANCTIONED,Вывести остатки (67 SKU) — необратимое падение
+58,MASAKI MATSUSHIMA,True,6,DOG,DIVERT,HIGH,96269475,-50.01,1409,3469.55,DECLINING,Вывести остатки (6 SKU) — необратимое падение
+62,Kenzo,True,188,DOG,DIVERT,HIGH,93742911,-48.43,6544,4761.01,DECLINING,Вывести остатки (188 SKU) — необратимое падение
+66,Oriflame,False,0,STAR,ADD,HIGH,88588661,38.58,9635,1918.02,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+69,PACO RABANNE,True,134,DOG,DIVERT,HIGH,87663332,-28.18,17027,3613.86,IP_RISK_SANCTIONED,Вывести остатки (134 SKU) — необратимое падение
+70,MAISON MAISSA,False,0,STAR,ADD,HIGH,87555354,49.47,368,18161.40,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+71,armand basi,True,100,DOG,DIVERT,HIGH,87529934,-54.66,5076,3004.21,DECLINING,Вывести остатки (100 SKU) — необратимое падение
+72,MontBlanc,True,4,DOG,DIVERT,HIGH,86656288,-80.92,3911,3943.94,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+77,Formula Sexy,True,7,DOG,DIVERT,HIGH,78438010,-33.81,6828,1653.01,DECLINING,Вывести остатки (7 SKU) — необратимое падение
+78,Karl Lagerfeld,True,100,DOG,DIVERT,HIGH,76271177,-25.62,2289,3843.06,STABLE,Вывести остатки (100 SKU) — необратимое падение
+93,Escentric Molecules,True,93,DOG,DIVERT,HIGH,61672574,-63.42,10473,4134.93,DECLINING,Вывести остатки (93 SKU) — необратимое падение
+94,Hermes,True,144,DOG,DIVERT,HIGH,59432067,-41.90,5680,6020.93,IP_RISK_SANCTIONED,Вывести остатки (144 SKU) — необратимое падение
+95,Armani,True,101,DOG,DIVERT,HIGH,59221408,-63.13,4449,4152.31,HARD_BLOCK,Вывести остатки (101 SKU) — необратимое падение
+104,Orto Parisi,True,2,DOG,DIVERT,HIGH,54265209,-29.21,773,5121.24,STABLE,Вывести остатки (2 SKU) — необратимое падение
+106,JUSBOX,False,0,STAR,ADD,HIGH,53976878,65.10,6168,18952.43,SOFT_BLOCK,"Закупить — растущий бренд, отсутствует в ассортименте"
+108,PREMIUM Parfum Aurendal,False,0,STAR,ADD,HIGH,53283693,38.75,658,2018.37,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+117,27 87 Perfumes,True,15,DOG,DIVERT,HIGH,49145129,-37.36,1828,19581.27,DECLINING,Вывести остатки (15 SKU) — необратимое падение
+128,Zarkoperfume,True,93,DOG,DIVERT,HIGH,44989884,-56.28,5988,3649.08,DECLINING,Вывести остатки (93 SKU) — необратимое падение
+140,Rever Parfum,False,0,STAR,ADD,HIGH,39758628,42.02,5593,731.37,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+141,chloe,True,31,DOG,DIVERT,HIGH,39402482,-60.88,3692,3565.13,DECLINING,Вывести остатки (31 SKU) — необратимое падение
+148,GENTY,False,0,STAR,ADD,HIGH,37645813,60.08,1500,1029.20,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+150,Cacharel,True,152,STAR,EXPAND,HIGH,36760906,25.29,1867,5536.34,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 152 SKU"
+155,Tous,True,29,DOG,DIVERT,HIGH,35539490,-46.20,988,5067.12,DECLINING,Вывести остатки (29 SKU) — необратимое падение
+157,azzaro,True,5,DOG,DIVERT,HIGH,34543598,-63.01,1679,3968.85,DECLINING,Вывести остатки (5 SKU) — необратимое падение
+160,Ex nihilo,True,1,DOG,DIVERT,HIGH,33983611,-41.86,9938,4081.37,DECLINING,Вывести остатки (1 SKU) — необратимое падение
+166,Memo Paris,False,0,STAR,ADD,HIGH,31019651,109.43,632,18071.52,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+169,Dolce And Gabbana,True,221,DOG,DIVERT,HIGH,30703550,-48.26,325,3468.62,DECLINING,Вывести остатки (221 SKU) — необратимое падение
+174,Al Haramain Perfumes,False,0,STAR,ADD,HIGH,30183344,65.79,300,3414.15,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+176,LACOSTE PARFUMS,True,165,DOG,DIVERT,HIGH,30054992,-38.71,858,3988.76,IP_RISK_SANCTIONED,Вывести остатки (165 SKU) — необратимое падение
+181,Elie Saab,True,56,STAR,EXPAND,HIGH,29402806,41.72,788,6954.03,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 56 SKU"
+188,Sarez,False,0,STAR,ADD,HIGH,27739898,26.77,786,1813.09,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+190,FLORAIKU,False,0,STAR,ADD,HIGH,27131486,38.76,843,19077.49,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+191,ProNiche,False,0,STAR,ADD,HIGH,26881794,24.94,350,2178.76,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+194,ORMONDE JAYNE,True,12,STAR,EXPAND,HIGH,25855784,59.98,1947,9294.83,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 12 SKU"
+195,Husab parfum,False,0,STAR,ADD,HIGH,25699904,196.69,146,1630.79,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+204,CoStume National,True,38,DOG,DIVERT,HIGH,24251720,-26.28,484,7509.65,STABLE,Вывести остатки (38 SKU) — необратимое падение
+208,Loewe,True,43,DOG,DIVERT,HIGH,23527692,-43.02,684,6884.75,DECLINING,Вывести остатки (43 SKU) — необратимое падение
+210,Franck Olivier,True,72,DOG,DIVERT,HIGH,23138557,-40.07,1858,2662.52,DECLINING,Вывести остатки (72 SKU) — необратимое падение
+226,SamplesBench,False,0,STAR,ADD,HIGH,20098442,46.69,2200,1369.91,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+228,Escada,True,93,STAR,EXPAND,HIGH,19928984,24.13,2056,3770.26,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 93 SKU"
+231,Haute Fragrance Company,True,3,DOG,DIVERT,HIGH,19402123,-55.46,3266,4520.83,DECLINING,Вывести остатки (3 SKU) — необратимое падение
+234,SERGE LUTENS,True,21,STAR,EXPAND,HIGH,19098392,71.68,399,14255.96,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 21 SKU"
+235,LeParfume,False,0,STAR,ADD,HIGH,18896009,73.10,512,12751.24,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+237,V Canto,True,1,DOG,DIVERT,HIGH,18771884,-21.00,361,12697.21,STABLE,Вывести остатки (1 SKU) — необратимое падение
+239,Different Ego,False,0,STAR,ADD,HIGH,18464407,64.95,30,7742.27,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+245,ROJA,False,0,STAR,ADD,HIGH,17261063,430.36,323,19028.30,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+247,Keiko Mecheri,True,124,DOG,DIVERT,HIGH,17090305,-80.92,243,6243.32,DECLINING,Вывести остатки (124 SKU) — необратимое падение
+248,Comptoir SUD Pacifique,True,171,DOG,DIVERT,HIGH,17051149,-30.22,907,5303.94,DECLINING,Вывести остатки (171 SKU) — необратимое падение
+249,Удобный Формат,False,0,STAR,ADD,HIGH,16997015,35.57,1732,722.92,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+252,МИЗ,False,0,STAR,ADD,HIGH,16456900,186.51,3196,489.05,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+259,Nishman,False,0,STAR,ADD,HIGH,16051237,37.15,1170,15404.06,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+263,SIU,False,0,STAR,ADD,HIGH,15825744,33.49,84,17021.83,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+264,GIVENCHY Parfums,True,161,DOG,DIVERT,HIGH,15645282,-54.81,452,4505.92,IP_RISK_SANCTIONED,Вывести остатки (161 SKU) — необратимое падение
+266,CARTIER,True,32,STAR,EXPAND,HIGH,15478366,46.60,450,10032.74,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 32 SKU"
+269,ALIBI,False,0,STAR,ADD,HIGH,15211567,52.21,2068,3433.83,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+272,Burberry Parfum,False,0,STAR,ADD,HIGH,14793132,433.75,156,3773.97,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+273,Paris Line Parfums,True,4,DOG,DIVERT,HIGH,14781535,-35.96,1200,853.48,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+276,Essential Parfums,True,25,DOG,DIVERT,HIGH,14285517,-69.08,2817,2811.46,DECLINING,Вывести остатки (25 SKU) — необратимое падение
+277,Mizensir,False,0,STAR,ADD,HIGH,14082236,588.41,238,13046.09,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+278,Penhaligon's,True,1,DOG,DIVERT,HIGH,14012321,-27.07,1039,8495.53,STABLE,Вывести остатки (1 SKU) — необратимое падение
+279,Marina De Bourbon,True,35,DOG,DIVERT,HIGH,13755507,-32.01,1076,3482.56,DECLINING,Вывести остатки (35 SKU) — необратимое падение
+280,MEXX,True,41,DOG,DIVERT,HIGH,13547077,-36.08,1777,2209.33,DECLINING,Вывести остатки (41 SKU) — необратимое падение
+282,Lalique Encre Noire,False,0,STAR,ADD,HIGH,13445859,120.07,99,3795.24,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+287,Boucheron,True,88,DOG,DIVERT,HIGH,13035040,-36.28,565,5400.79,IP_RISK_SANCTIONED,Вывести остатки (88 SKU) — необратимое падение
+288,FLAVIO NERI,False,0,STAR,ADD,HIGH,12992769,81.47,380,2159.82,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+291,The House of Oud,False,0,STAR,ADD,HIGH,12960617,51.47,346,12535.53,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+292,ANTONIO MARETTI,False,0,STAR,ADD,HIGH,12881229,43.41,1026,5442.36,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+293,Compliment Lab,False,0,STAR,ADD,HIGH,12802450,45.52,1062,486.95,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+297,Parfums,False,0,STAR,ADD,HIGH,12713945,31.60,396,6934.36,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+300,INITIO PARFUMS PRIVES,True,1,DOG,DIVERT,HIGH,12601790,-44.46,1778,5386.42,DECLINING,Вывести остатки (1 SKU) — необратимое падение
+301,LANCOME PARFUM,False,0,STAR,ADD,HIGH,12457774,39.90,368,9486.11,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+302,Moresque,True,19,STAR,EXPAND,HIGH,12420185,474.01,219,12924.22,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 19 SKU"
+305,STEFANO RICCI,False,0,STAR,ADD,HIGH,12234168,1928.59,94,38764.84,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+309,roberto cavalli,True,67,STAR,EXPAND,HIGH,11936344,67.20,267,5678.24,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 67 SKU"
+310,JOHN VARVATOS,True,68,DOG,DIVERT,HIGH,11856443,-29.16,343,4710.05,STABLE,Вывести остатки (68 SKU) — необратимое падение
+311,Barrois,False,0,STAR,ADD,HIGH,11809878,27.83,76,2856.44,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+312,chopard,True,94,STAR,EXPAND,HIGH,11734241,22.31,582,5706.66,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 94 SKU"
+317,Миллион пробников,False,0,STAR,ADD,HIGH,11397329,88.15,336,678.57,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+320,Fresh Line,False,0,STAR,ADD,HIGH,10934335,43.06,136,1432.50,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+327,Hermès,True,144,STAR,EXPAND,HIGH,10771323,513.23,99,20523.54,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 144 SKU"
+331,Jacques Zolty,True,28,STAR,EXPAND,HIGH,10612146,104.66,145,11620.70,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 28 SKU"
+334,adidas,True,29,DOG,DIVERT,HIGH,10303401,-63.24,1167,1395.53,DECLINING,Вывести остатки (29 SKU) — необратимое падение
+336,HERMETICA,True,79,DOG,DIVERT,HIGH,10230106,-34.61,269,4307.01,DECLINING,Вывести остатки (79 SKU) — необратимое падение
+338,ПИК,False,0,STAR,ADD,HIGH,9992043,118.51,575,1238.01,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+339,PARLE MOI DE PARFUM,False,0,STAR,ADD,HIGH,9978865,22.56,473,8422.05,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+340,MANDARINA DUCK,True,33,STAR,EXPAND,HIGH,9973263,26.59,908,3373.78,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 33 SKU"
+344,Bois 1920,True,12,STAR,EXPAND,HIGH,9930248,25.11,358,9887.43,STABLE_RISING,"Расширить ассортимент — бренд растёт, у 1st-original 12 SKU"
+346,RASASI,True,5,DOG,DIVERT,HIGH,9901240,-58.85,1671,2814.29,DECLINING,Вывести остатки (5 SKU) — необратимое падение
+352,Xerjoff Casamorati,False,0,STAR,ADD,HIGH,9707756,1061.16,58,26633.74,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+353,PREparfumer,False,0,STAR,ADD,HIGH,9672497,35.48,330,2325.81,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+355,BRITNEY SPEARS,True,41,STAR,EXPAND,HIGH,9564461,35.94,493,3847.42,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 41 SKU"
+365,NORAN PERFUMES,False,0,STAR,ADD,HIGH,8820117,143.27,958,4848.88,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+368,Diesel,True,92,DOG,DIVERT,HIGH,8684856,-60.96,556,3457.69,HARD_BLOCK,Вывести остатки (92 SKU) — необратимое падение
+369,Passionality,False,0,STAR,ADD,HIGH,8675598,20.21,2190,999.98,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+370,Brocard Parfums,False,0,STAR,ADD,HIGH,8658602,66.77,235,875.03,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+371,Maison Cataliya,False,0,STAR,ADD,HIGH,8558718,67.78,48,13863.06,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+372,Bvlgari Parfumes,False,0,STAR,ADD,HIGH,8558335,25.39,247,12735.45,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+374,Liga Lux,False,0,STAR,ADD,HIGH,8282595,85.88,785,1034.17,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+375,Jean Paul Gaultier,True,8,STAR,EXPAND,HIGH,8267703,314.62,146,13298.17,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 8 SKU"
+380,BENTLEY,True,64,DOG,DIVERT,HIGH,7992106,-40.57,154,4635.65,DECLINING,Вывести остатки (64 SKU) — необратимое падение
+381,Brocard Parfume,False,0,STAR,ADD,HIGH,7985021,52.54,144,610.06,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+386,miller et bertaux,False,0,STAR,ADD,HIGH,7426025,52.62,123,9108.39,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+387,Kenneth Cole,True,55,DOG,DIVERT,HIGH,7416879,-64.71,269,6000.23,DECLINING,Вывести остатки (55 SKU) — необратимое падение
+391,Guy Laroche,True,17,STAR,EXPAND,HIGH,7158431,55.63,294,5404.21,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 17 SKU"
+393,Versace Parfum,True,201,DOG,DIVERT,HIGH,7085986,-41.63,95,2382.32,HARD_BLOCK,Вывести остатки (201 SKU) — необратимое падение
+394,Michael Kors,True,32,STAR,EXPAND,HIGH,7062630,51.58,202,6658.50,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 32 SKU"
+396,LAB Parfum,False,0,STAR,ADD,HIGH,6960554,39.81,328,986.11,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+400,Oscar De La Renta,True,77,STAR,EXPAND,HIGH,6817737,90.96,193,5516.70,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 77 SKU"
+401,GRITTI,True,22,STAR,EXPAND,HIGH,6798453,36.04,686,7320.09,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 22 SKU"
+405,Vince Camuto,True,31,DOG,DIVERT,HIGH,6687348,-20.71,216,6306.11,STABLE,Вывести остатки (31 SKU) — необратимое падение
+406,Giorgio Armani Prive,False,0,STAR,ADD,HIGH,6677557,28.42,191,12801.20,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+407,Номерная парфюмерная вода,False,0,STAR,ADD,HIGH,6622276,2379.90,73,1814.93,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+408,DIOR parfumer,False,0,STAR,ADD,HIGH,6597185,76.82,148,16313.62,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+410,Milestone,False,0,STAR,ADD,HIGH,6574586,90.22,1019,1266.11,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+411,Maison Francis Kurkdjian Parfum,False,0,STAR,ADD,HIGH,6505739,63.73,229,9325.88,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+412,LOVEVA,False,0,STAR,ADD,HIGH,6468587,70.47,3700,870.17,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+422,LM PARFUMS,False,0,STAR,ADD,HIGH,6074168,27.90,100,12251.24,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+423,Penhaligon`s,False,0,STAR,ADD,HIGH,6044643,65.58,156,14624.89,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+424,Penhaligons,False,0,STAR,ADD,HIGH,6026155,68.09,265,10155.38,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+429,Lancôme,True,19,STAR,EXPAND,HIGH,5869271,656.89,65,17895.42,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 19 SKU"
+430,Carven,True,4,DOG,DIVERT,HIGH,5725073,-46.15,96,7749.96,DECLINING,Вывести остатки (4 SKU) — необратимое падение
+432,PeRRos,False,0,STAR,ADD,HIGH,5670530,32.55,99,13214.91,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+433,Atelier des Ors,False,0,STAR,ADD,HIGH,5596101,595.52,171,14943.39,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+437,GEPARLYS,False,0,STAR,ADD,HIGH,5430585,20.05,562,3350.94,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+438,Les Liquides Imaginaires,False,0,STAR,ADD,HIGH,5427793,88.98,298,10481.85,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+440,Shakira,True,5,DOG,DIVERT,HIGH,5383250,-36.35,172,2507.80,DECLINING,Вывести остатки (5 SKU) — необратимое падение
+443,MUGLER,True,67,STAR,EXPAND,HIGH,5278987,141.60,227,9890.48,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 67 SKU"
+444,RUDROSS,False,0,STAR,ADD,HIGH,5230601,26.44,214,9287.96,STABLE_RISING,"Закупить — растущий бренд, отсутствует в ассортименте"
+446,Sarah Jessica Parker,True,31,DOG,DIVERT,HIGH,5207015,-27.58,248,3217.07,STABLE,Вывести остатки (31 SKU) — необратимое падение
+448,State of Mind,True,10,STAR,EXPAND,HIGH,5155100,282.89,261,7787.76,GROWING_ALT,"Расширить ассортимент — бренд растёт, у 1st-original 10 SKU"
+451,Selection Boutique,False,0,STAR,ADD,HIGH,5023690,68.52,3404,1105.12,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+452,MAAG,False,0,STAR,ADD,HIGH,5013692,36.72,83,1318.35,GROWING_ALT,"Закупить — растущий бренд, отсутствует в ассортименте"
+1,AVON,False,0,DOG,AVOID,LOW,597029836,-34.96,69816,1166.94,DECLINING,Не закупать — падающий бренд
+2,LATTAFA,False,0,DOG,AVOID,LOW,468665440,-32.23,35440,2427.50,DECLINING,Не закупать — падающий бренд
+7,SHAIK,False,0,CASH_COW,SKIP,LOW,323118891,-18.80,39394,1265.97,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+10,CHRISTINE LAVOISIER PARFUMS,False,0,DOG,AVOID,LOW,248191424,-72.23,3266,1692.01,DECLINING,Не закупать — падающий бренд
+11,Faberlic,False,0,DOG,AVOID,LOW,248028238,-72.68,2257,798.40,DECLINING,Не закупать — падающий бренд
+15,Nova Parfum,False,0,DOG,AVOID,LOW,228252497,-78.09,602,1985.74,DECLINING,Не закупать — падающий бренд
+16,Neo Parfum,False,0,CASH_COW,SKIP,LOW,225086935,-16.32,8380,448.26,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+18,Banderas,False,0,CASH_COW,SKIP,LOW,218859577,1.95,1943,2949.84,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+20,Delta PARFUM,False,0,DOG,AVOID,LOW,215161024,-34.58,26480,1139.31,DECLINING,Не закупать — падающий бренд
+24,Ve Vant,False,0,CASH_COW,SKIP,LOW,194055246,-15.87,1187,3223.14,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+26,NoName,False,0,CASH_COW,SKIP,LOW,189012236,-12.00,3061,7934.32,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+29,VEGAN.Love.Studio,False,0,DOG,AVOID,LOW,173411438,-25.21,2725,847.84,STABLE,Не закупать — падающий бренд
+32,Armoule,False,0,DOG,AVOID,LOW,167249540,-30.17,894,9759.17,DECLINING,Не закупать — падающий бренд
+37,LOUIS VUITTON,False,0,DOG,AVOID,LOW,141540985,-81.49,3797,7319.42,DECLINING,Не закупать — падающий бренд
+38,новая заря,False,0,DOG,AVOID,LOW,140398701,-29.13,12894,1268.73,STABLE,Не закупать — падающий бренд
+40,Fragrance World,False,0,DOG,AVOID,LOW,133789914,-38.00,24152,1393.64,DECLINING,Не закупать — падающий бренд
+48,Titkov,False,0,DOG,AVOID,LOW,115410720,-72.80,686,2292.25,DECLINING,Не закупать — падающий бренд
+50,CITY PARFUM,False,0,DOG,AVOID,LOW,110528106,-76.31,1666,1534.80,DECLINING,Не закупать — падающий бренд
+51,Библиотека ароматов,False,0,CASH_COW,SKIP,LOW,109741040,0.63,1435,2511.47,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+53,Lattafa perfumes,False,0,CASH_COW,SKIP,LOW,107265448,-17.00,14848,2317.08,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+56,ARMAF,False,0,DOG,AVOID,LOW,97899828,-61.26,4308,2976.90,DECLINING,Не закупать — падающий бренд
+57,Parfum,False,0,CASH_COW,SKIP,LOW,97051732,17.60,3108,5000.42,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+59,You&World,False,0,DOG,AVOID,LOW,95624176,-72.23,1032,2094.99,DECLINING,Не закупать — падающий бренд
+60,NUX NIKA,False,0,CASH_COW,SKIP,LOW,95160969,-15.26,301,435.51,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+61,RENI,False,0,DOG,AVOID,LOW,94818891,-32.97,18736,1455.17,DECLINING,Не закупать — падающий бренд
+63,Духи,False,0,DOG,AVOID,LOW,91979530,-38.20,586345,2345.72,SOFT_BLOCK,Не закупать — падающий бренд
+64,TOM FORD,False,0,DOG,AVOID,LOW,91544384,-92.16,32712,2478.05,HARD_BLOCK,Не закупать — падающий бренд
+65,Alan Bray,False,0,DOG,AVOID,LOW,90406838,-46.68,1342,2745.94,DECLINING,Не закупать — падающий бренд
+67,AFNAN,False,0,DOG,AVOID,LOW,88225084,-26.18,5356,3433.99,STABLE,Не закупать — падающий бренд
+68,PARFUMS CONSTANTINE,False,0,DOG,AVOID,LOW,87905342,-35.05,3084,1857.92,DECLINING,Не закупать — падающий бренд
+73,LUI OU TOI,False,0,DOG,AVOID,LOW,84303179,-69.25,382,2924.95,DECLINING,Не закупать — падающий бренд
+74,DOLCE&GABBANA,False,0,DOG,AVOID,LOW,83427866,-100.00,2379,3227.90,HARD_BLOCK,Не закупать — падающий бренд
+76,CLIVE CHRISTIAN,False,0,DOG,AVOID,LOW,80902271,-76.29,2269,7205.04,DECLINING,Не закупать — падающий бренд
+79,Dove,False,0,DOG,AVOID,LOW,75241291,-43.33,460,5933.33,DECLINING,Не закупать — падающий бренд
+80,Permegi,False,0,DOG,AVOID,LOW,74058072,-54.43,332,499.17,DECLINING,Не закупать — падающий бренд
+81,Ветивер,False,0,DOG,AVOID,LOW,71986894,-39.35,1770,1841.91,DECLINING,Не закупать — падающий бренд
+82,Perfume One,False,0,DOG,AVOID,LOW,71073929,-100.00,2565,3378.85,HARD_BLOCK,Не закупать — падающий бренд
+83,Vinci,False,0,DOG,AVOID,LOW,70848385,-48.50,1661,847.97,DECLINING,Не закупать — падающий бренд
+85,EYFEL,False,0,DOG,AVOID,LOW,69651154,-26.71,4480,1014.60,STABLE,Не закупать — падающий бренд
+86,MORPH,False,0,DOG,AVOID,LOW,68968013,-21.55,273,11071.11,STABLE,Не закупать — падающий бренд
+87,Al Haramain,False,0,CASH_COW,SKIP,LOW,66491978,-7.54,2015,3548.97,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+88,FUGAZZI,False,0,CASH_COW,SKIP,LOW,65799094,-9.00,202,8490.84,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+89,Perfume Samples Edge,False,0,DOG,AVOID,LOW,65421925,-75.74,4652,2071.59,DECLINING,Не закупать — падающий бренд
+90,7DAYS,False,0,CASH_COW,SKIP,LOW,64128516,-11.85,114,2638.94,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+91,Besties,False,0,CASH_COW,SKIP,LOW,63725863,-6.98,540,372.86,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+92,Rabanne,False,0,DOG,AVOID,LOW,62270671,-99.47,1749,3142.58,HARD_BLOCK,Не закупать — падающий бренд
+96,Tesori d'Oriente,False,0,DOG,AVOID,LOW,58587099,-63.63,1066,748.24,DECLINING,Не закупать — падающий бренд
+97,French Avenue,False,0,DOG,AVOID,LOW,57529886,-25.49,3484,3127.44,STABLE,Не закупать — падающий бренд
+98,ATELIER REBUL,False,0,DOG,AVOID,LOW,57321999,-36.98,402,8395.45,DECLINING,Не закупать — падающий бренд
+100,Alhambra,False,0,DOG,AVOID,LOW,55823146,-24.30,17681,1207.88,STABLE,Не закупать — падающий бренд
+101,Ard al Zaafaran,False,0,DOG,AVOID,LOW,55751102,-24.40,7432,1533.38,STABLE,Не закупать — падающий бренд
+102,Shermadini House,False,0,DOG,AVOID,LOW,55376228,-47.48,1106,1020.57,DECLINING,Не закупать — падающий бренд
+103,GENYUM,False,0,CASH_COW,SKIP,LOW,54884492,-13.45,736,11466.35,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+105,STERLING PARFUMS,False,0,CASH_COW,SKIP,LOW,54019198,-18.72,464,10283.91,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+107,Нет бренда,False,0,DOG,AVOID,LOW,53721308,-23.39,14021,3968.67,STABLE,Не закупать — падающий бренд
+109,GOLD PARFUM,False,0,DOG,AVOID,LOW,52488119,-72.09,266,903.86,DECLINING,Не закупать — падающий бренд
+110,Clive & Keira,False,0,DOG,AVOID,LOW,52406251,-43.78,652,1552.78,DECLINING,Не закупать — падающий бренд
+111,Vellas.Oil,False,0,DOG,AVOID,LOW,52235356,-38.57,704,991.00,DECLINING,Не закупать — падающий бренд
+112,Molinard,False,0,DOG,AVOID,LOW,51705154,-34.68,372,6744.66,DECLINING,Не закупать — падающий бренд
+113,dose perfume,False,0,DOG,AVOID,LOW,50211504,-30.56,523,2461.35,DECLINING,Не закупать — падающий бренд
+114,Sobranie Parfum,False,0,DOG,AVOID,LOW,50095797,-24.52,828,2230.72,STABLE,Не закупать — падающий бренд
+115,Dark Lab,False,0,DOG,AVOID,LOW,50056433,-76.99,436,767.72,DECLINING,Не закупать — падающий бренд
+116,Red Label,False,0,DOG,AVOID,LOW,49850961,-30.46,1254,576.60,DECLINING,Не закупать — падающий бренд
+118,Hi Do Aroma,False,0,DOG,AVOID,LOW,48423526,-64.13,658,2793.63,DECLINING,Не закупать — падающий бренд
+120,Clive&Keira,False,0,CASH_COW,SKIP,LOW,47962202,7.18,5860,1673.28,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+121,YODEYMA,False,0,CASH_COW,SKIP,LOW,47765648,5.83,2100,2194.65,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+122,Silvana Official,False,0,DOG,AVOID,LOW,46868718,-34.84,1904,1047.85,DECLINING,Не закупать — падающий бренд
+123,Lumiere de parfume,False,0,DOG,AVOID,LOW,46829678,-60.22,320,2792.84,DECLINING,Не закупать — падающий бренд
+124,Ami Adrian,False,0,DOG,AVOID,LOW,46687712,-61.29,135,2050.53,DECLINING,Не закупать — падающий бренд
+125,DILIS,False,0,DOG,AVOID,LOW,46047602,-51.84,2052,1457.74,DECLINING,Не закупать — падающий бренд
+126,FURLA,False,0,DOG,AVOID,LOW,45695354,-33.88,813,4407.92,DECLINING,Не закупать — падающий бренд
+127,Today parfum,False,0,DOG,AVOID,LOW,45482060,-25.14,6925,1437.21,STABLE,Не закупать — падающий бренд
+129,BREEZE LAND,False,0,DOG,AVOID,LOW,44969790,-44.37,282,1572.32,DECLINING,Не закупать — падающий бренд
+130,La doux brume,False,0,DOG,AVOID,LOW,44914750,-75.77,334,2627.77,DECLINING,Не закупать — падающий бренд
+132,Parfumaison,False,0,DOG,AVOID,LOW,43159736,-53.10,920,1173.31,DECLINING,Не закупать — падающий бренд
+134,MARC-ANTOINE BARROIS,False,0,CASH_COW,SKIP,LOW,41429384,8.59,1635,2470.98,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+135,Positive parfum,False,0,CASH_COW,SKIP,LOW,41361306,18.67,11252,675.53,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+137,Parfums de Marly,False,0,DOG,AVOID,LOW,40875521,-55.89,4311,4514.72,DECLINING,Не закупать — падающий бренд
+138,maison francis kurkdjian,False,0,DOG,AVOID,LOW,40232242,-70.35,2644,3057.92,DECLINING,Не закупать — падающий бренд
+139,KAIF,False,0,CASH_COW,SKIP,LOW,40156304,-2.81,862,520.28,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+142,PROVA,False,0,DOG,AVOID,LOW,38770106,-92.44,430,1984.94,DECLINING,Не закупать — падающий бренд
+143,SILVANA,False,0,CASH_COW,SKIP,LOW,38586467,9.77,4486,1085.30,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+145,ESSENS,False,0,CASH_COW,SKIP,LOW,37892881,-18.62,3775,2178.63,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+147,Fancy Selective Perfume,False,0,CASH_COW,SKIP,LOW,37723166,-15.68,500,904.99,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+149,A&S Oil,False,0,DOG,AVOID,LOW,37100115,-54.31,456,1294.22,DECLINING,Не закупать — падающий бренд
+151,S&M PERFUME,False,0,DOG,AVOID,LOW,36529294,-66.73,320,1028.36,DECLINING,Не закупать — падающий бренд
+153,ETANOTA,False,0,DOG,AVOID,LOW,35959885,-49.67,496,604.50,DECLINING,Не закупать — падающий бренд
+156,Дельта Парфюм,False,0,DOG,AVOID,LOW,34990217,-33.33,4442,520.39,DECLINING,Не закупать — падающий бренд
+159,Narciso,False,0,DOG,AVOID,LOW,34150458,-96.24,537,3154.66,HARD_BLOCK,Не закупать — падающий бренд
+161,DinoLuce,False,0,DOG,AVOID,LOW,33395585,-47.28,774,763.24,DECLINING,Не закупать — падающий бренд
+162,Toilet Water Craft,False,0,DOG,AVOID,LOW,33250911,-100.00,1399,3002.49,HARD_BLOCK,Не закупать — падающий бренд
+163,ML-PARFUME,False,0,DOG,AVOID,LOW,33096917,-62.16,398,1012.61,DECLINING,Не закупать — падающий бренд
+164,Splashbox,False,0,DOG,AVOID,LOW,31652595,-41.33,15554,1009.59,DECLINING,Не закупать — падающий бренд
+165,Aromayou,False,0,DOG,AVOID,LOW,31652389,-36.57,528,2246.58,DECLINING,Не закупать — падающий бренд
+167,FERROMON,False,0,DOG,AVOID,LOW,30840480,-82.15,68,2825.12,DECLINING,Не закупать — падающий бренд
+168,ajmal,False,0,CASH_COW,SKIP,LOW,30757738,-4.54,3454,3983.95,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+170,United Colors of Benetton,False,0,CASH_COW,SKIP,LOW,30568794,-9.73,641,2187.98,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+172,ZM PARFUM,False,0,DOG,AVOID,LOW,30301087,-52.55,380,1202.20,DECLINING,Не закупать — падающий бренд
+173,Perfume Water Ultra,False,0,DOG,AVOID,LOW,30226187,-100.00,1197,3305.50,HARD_BLOCK,Не закупать — падающий бренд
+175,ALAIN Aregon,False,0,CASH_COW,SKIP,LOW,30089341,3.19,9588,588.16,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+177,GOURMAN,False,0,DOG,AVOID,LOW,29871851,-77.89,194,1369.77,DECLINING,Не закупать — падающий бренд
+178,МУЖСКОЙ КАПРИЗ,False,0,DOG,AVOID,LOW,29782793,-48.79,81,2854.75,DECLINING,Не закупать — падающий бренд
+179,New Notes,False,0,DOG,AVOID,LOW,29778066,-39.23,62,14741.25,DECLINING,Не закупать — падающий бренд
+180,Silvana-parfume,False,0,DOG,AVOID,LOW,29547762,-55.02,804,967.73,DECLINING,Не закупать — падающий бренд
+182,DKNY,False,0,DOG,AVOID,LOW,29282528,-95.31,731,2952.39,DECLINING,Не закупать — падающий бренд
+183,AKSA ESANS,False,0,DOG,AVOID,LOW,28958860,-76.14,4333,420.84,DECLINING,Не закупать — падающий бренд
+184,DELIBALTIDIS,False,0,DOG,AVOID,LOW,28953122,-33.31,64,676.36,DECLINING,Не закупать — падающий бренд
+186,Hobby Perfume,False,0,CASH_COW,SKIP,LOW,28665405,9.91,744,998.83,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+187,FASHION Porfume,False,0,DOG,AVOID,LOW,27937438,-59.53,570,2780.79,DECLINING,Не закупать — падающий бренд
+189,Husab perfeme,False,0,DOG,AVOID,LOW,27712724,-100.00,150,3020.30,HARD_BLOCK,Не закупать — падающий бренд
+192,Xxi century,False,0,DOG,AVOID,LOW,26235878,-42.99,3454,647.29,DECLINING,Не закупать — падающий бренд
+193,EUROLUXE,False,0,DOG,AVOID,LOW,26214222,-73.31,2508,846.65,DECLINING,Не закупать — падающий бренд
+196,DKY,False,0,DOG,AVOID,LOW,25540591,-30.81,592,903.04,DECLINING,Не закупать — падающий бренд
+197,духи мужские,False,0,DOG,AVOID,LOW,25090485,-54.24,74675,1730.85,SOFT_BLOCK,Не закупать — падающий бренд
+198,Фея парфюмерии,False,0,DOG,AVOID,LOW,24931362,-99.98,358,3061.70,DECLINING,Не закупать — падающий бренд
+199,adopt',False,0,DOG,AVOID,LOW,24676284,-38.43,760,1059.50,DECLINING,Не закупать — падающий бренд
+201,Earomat Original,False,0,CASH_COW,SKIP,LOW,24414036,10.73,1515,6077.38,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+203,ADOPT,False,0,CASH_COW,SKIP,LOW,24365750,7.36,640,1165.47,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+205,Sevaverek,False,0,CASH_COW,SKIP,LOW,24014032,4.11,1606,1919.39,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+206,MAORI COLLECTION,False,0,CASH_COW,SKIP,LOW,23697633,-2.00,250,8294.04,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+207,Духи женские,False,0,DOG,AVOID,LOW,23610834,-43.61,153153,1966.45,SOFT_BLOCK,Не закупать — падающий бренд
+209,ENCHANTED SCENTS,False,0,CASH_COW,SKIP,LOW,23393971,16.28,2332,2265.95,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+212,emper,False,0,CASH_COW,SKIP,LOW,22374333,-15.75,3316,1702.57,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+213,LUXE ODOR,False,0,DOG,AVOID,LOW,22261713,-89.01,584,3076.97,DECLINING,Не закупать — падающий бренд
+214,Ab parfume,False,0,DOG,AVOID,LOW,21933334,-56.67,1063,6569.32,DECLINING,Не закупать — падающий бренд
+215,parfume de Paris,False,0,DOG,AVOID,LOW,21570961,-59.52,286,1545.21,DECLINING,Не закупать — падающий бренд
+217,SCENTTOUR,False,0,CASH_COW,SKIP,LOW,21409692,-15.13,1744,590.33,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+218,Paloria,False,0,DOG,AVOID,LOW,21258092,-28.77,86,3030.29,STABLE,Не закупать — падающий бренд
+219,MAISON ALHAMBRA,False,0,CASH_COW,SKIP,LOW,21241948,-14.58,6369,1754.34,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+220,PANDORA...,False,0,DOG,AVOID,LOW,21231174,-41.84,336,2250.91,DECLINING,Не закупать — падающий бренд
+221,Les Eaux Primordiales,False,0,DOG,AVOID,LOW,21127265,-29.73,400,13200.28,STABLE,Не закупать — падающий бренд
+222,La Rive,False,0,DOG,AVOID,LOW,20858392,-28.20,2252,1036.45,STABLE,Не закупать — падающий бренд
+223,AromaWave,False,0,DOG,AVOID,LOW,20694654,-94.30,280,3325.87,DECLINING,Не закупать — падающий бренд
+224,Le Reve,False,0,DOG,AVOID,LOW,20584715,-48.11,90,2382.30,DECLINING,Не закупать — падающий бренд
+227,Amouage.,False,0,DOG,AVOID,LOW,19974641,-100.00,718,7232.89,HARD_BLOCK,Не закупать — падающий бренд
+230,Арома Мэджик,False,0,CASH_COW,SKIP,LOW,19619977,-0.42,16614,2616.17,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+233,АБАР,False,0,DOG,AVOID,LOW,19160848,-31.93,1984,593.93,DECLINING,Не закупать — падающий бренд
+236,PerfumsampleCorp,False,0,DOG,AVOID,LOW,18773761,-100.00,891,1242.47,HARD_BLOCK,Не закупать — падающий бренд
+238,al Rehab,False,0,DOG,AVOID,LOW,18659050,-54.38,9269,431.30,DECLINING,Не закупать — падающий бренд
+241,Flower Room,False,0,DOG,AVOID,LOW,17965978,-20.68,1156,3058.82,STABLE,Не закупать — падающий бренд
+242,OSMI Parfum,False,0,CASH_COW,SKIP,LOW,17904645,-7.26,348,425.49,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+243,Nasomatto Narcotic,False,0,CASH_COW,SKIP,LOW,17561433,-19.13,86,4772.15,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+244,Use Mee,False,0,DOG,AVOID,LOW,17524401,-59.72,2318,413.66,DECLINING,Не закупать — падающий бренд
+246,ПонтиПарфюм,False,0,DOG,AVOID,LOW,17215185,-41.39,808,836.54,DECLINING,Не закупать — падающий бренд
+250,Aroma box,False,0,DOG,AVOID,LOW,16729789,-77.00,364,2678.24,DECLINING,Не закупать — падающий бренд
+253,Marsel Parfumeur,False,0,DOG,AVOID,LOW,16326555,-47.72,512,1278.25,DECLINING,Не закупать — падающий бренд
+255,Gamma D'oro,False,0,CASH_COW,SKIP,LOW,16267717,4.83,1786,3886.55,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+256,Arab Emirates Parfum,False,0,DOG,AVOID,LOW,16224058,-96.63,423,2026.38,DECLINING,Не закупать — падающий бренд
+257,La Ville,False,0,DOG,AVOID,LOW,16084786,-40.01,189,1499.50,DECLINING,Не закупать — падающий бренд
+258,Ascania,False,0,DOG,AVOID,LOW,16081812,-39.48,1944,512.21,DECLINING,Не закупать — падающий бренд
+260,Roboys,False,0,DOG,AVOID,LOW,15984024,-93.56,96,811.74,DECLINING,Не закупать — падающий бренд
+261,Remy Marquis,False,0,DOG,AVOID,LOW,15934023,-50.49,380,1860.85,DECLINING,Не закупать — падающий бренд
+262,GOLD PARFUME,False,0,DOG,AVOID,LOW,15869451,-45.44,175,776.45,DECLINING,Не закупать — падающий бренд
+265,Les Contes,False,0,CASH_COW,SKIP,LOW,15627721,-0.80,210,12197.28,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+267,Yves Rocher,False,0,CASH_COW,SKIP,LOW,15338827,12.26,664,3546.93,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+268,JEANNE ARTHES,False,0,DOG,AVOID,LOW,15253178,-76.80,824,1476.59,DECLINING,Не закупать — падающий бренд
+270,AB Parfum,False,0,DOG,AVOID,LOW,15196431,-42.39,784,5607.14,DECLINING,Не закупать — падающий бренд
+275,NОIRЕ,False,0,DOG,AVOID,LOW,14399918,-98.26,1056,5082.76,DECLINING,Не закупать — падающий бренд
+281,BAKHUR,False,0,DOG,AVOID,LOW,13503226,-47.70,156,3911.67,DECLINING,Не закупать — падающий бренд
+283,EQUIVALENT,False,0,DOG,AVOID,LOW,13414767,-62.04,585,1476.89,DECLINING,Не закупать — падающий бренд
+286,СИ'ВИФ,False,0,DOG,AVOID,LOW,13050084,-97.40,196,5945.86,DECLINING,Не закупать — падающий бренд
+289,Духи в подарок,False,0,CASH_COW,SKIP,LOW,12988125,0.51,113960,1550.59,SOFT_BLOCK,"Пропустить — стабильный, но насыщенный сегмент"
+290,HFC,False,0,CASH_COW,SKIP,LOW,12968851,-1.35,1104,9697.40,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+294,Al Rehab Perfumes,False,0,DOG,AVOID,LOW,12743930,-78.43,323,393.20,DECLINING,Не закупать — падающий бренд
+295,MR Perfumes,False,0,DOG,AVOID,LOW,12738402,-71.73,108,737.72,DECLINING,Не закупать — падающий бренд
+296,LPDO,False,0,CASH_COW,SKIP,LOW,12728156,-4.73,1532,2749.63,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+298,PARFICORE,False,0,DOG,AVOID,LOW,12710882,-20.05,236,870.79,STABLE,Не закупать — падающий бренд
+299,Guy Alari,False,0,DOG,AVOID,LOW,12639681,-49.91,2212,835.16,DECLINING,Не закупать — падающий бренд
+304,halloween,False,0,DOG,AVOID,LOW,12306903,-31.83,386,3416.73,DECLINING,Не закупать — падающий бренд
+306,Женские Духи,False,0,DOG,AVOID,LOW,12179665,-56.50,57300,3282.80,SOFT_BLOCK,Не закупать — падающий бренд
+307,SEXY LIFE,False,0,CASH_COW,SKIP,LOW,12134372,-3.41,1576,880.83,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+313,ISSI Cosmetics,False,0,DOG,AVOID,LOW,11700755,-42.25,114,1129.65,DECLINING,Не закупать — падающий бренд
+314,Altro Aroma,False,0,CASH_COW,SKIP,LOW,11689187,0.75,1608,501.03,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+315,ASTANDI,False,0,DOG,AVOID,LOW,11585007,-29.71,180,395.17,STABLE,Не закупать — падающий бренд
+318,Scalpers,False,0,DOG,AVOID,LOW,11328829,-39.67,122,4308.13,DECLINING,Не закупать — падающий бренд
+319,paris corner,False,0,DOG,AVOID,LOW,11001964,-55.57,964,1980.59,DECLINING,Не закупать — падающий бренд
+321,SHAMU,False,0,DOG,AVOID,LOW,10933329,-48.38,618,1042.14,DECLINING,Не закупать — падающий бренд
+322,ATTAR COLLECTION,False,0,CASH_COW,SKIP,LOW,10920508,19.96,1305,5159.79,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+323,Emily Bloom,False,0,DOG,AVOID,LOW,10905898,-29.58,43,815.20,STABLE,Не закупать — падающий бренд
+324,Maison Margiela Replica,False,0,CASH_COW,SKIP,LOW,10863210,16.21,398,6923.36,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+325,NOSGEDONISTA,False,0,DOG,AVOID,LOW,10849176,-43.30,50,2055.67,DECLINING,Не закупать — падающий бренд
+326,JUNGLEWATER,False,0,DOG,AVOID,LOW,10775227,-94.11,462,1033.55,DECLINING,Не закупать — падающий бренд
+328,LIU JO,False,0,DOG,AVOID,LOW,10727468,-33.46,56,4338.03,DECLINING,Не закупать — падающий бренд
+329,ZIELINSKI & ROZEN,False,0,DOG,AVOID,LOW,10704687,-47.13,614,1583.94,DECLINING,Не закупать — падающий бренд
+332,EVAFLOR,False,0,CASH_COW,SKIP,LOW,10575308,12.58,1072,1859.50,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+333,Artdomenico,False,0,CASH_COW,SKIP,LOW,10515432,-1.35,2488,652.38,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+335,ROJA PARFUMS,False,0,DOG,AVOID,LOW,10254497,-31.94,795,9028.18,DECLINING,Не закупать — падающий бренд
+343,Korres,False,0,CASH_COW,SKIP,LOW,9936770,-10.32,264,6933.02,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+345,garib,False,0,CASH_COW,SKIP,LOW,9922222,-10.62,8626,1055.33,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+347,BVLGARI PARFUMS,False,0,CASH_COW,SKIP,LOW,9899904,12.85,439,9776.03,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+348,Jenny Glow,False,0,CASH_COW,SKIP,LOW,9780756,8.78,702,2115.74,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+350,Marso,False,0,CASH_COW,SKIP,LOW,9718172,4.70,737,2460.49,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+351,BURDIN,False,0,CASH_COW,SKIP,LOW,9716478,11.31,144,13160.76,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+354,Kpk Parfum,False,0,CASH_COW,SKIP,LOW,9591256,-15.66,1006,645.48,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+356,BRAND PERFUME,False,0,CASH_COW,SKIP,LOW,9550604,6.56,620,593.45,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+357,USO,False,0,CASH_COW,SKIP,LOW,9418988,13.68,194,6221.05,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+358,CHRISTIAN DIOR parfume,False,0,CASH_COW,SKIP,LOW,9176971,-6.77,475,11656.35,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+359,FRAGONARD,False,0,DOG,AVOID,LOW,9072689,-46.82,289,12746.88,DECLINING,Не закупать — падающий бренд
+360,ANNA ROZENMEER,False,0,CASH_COW,SKIP,LOW,9040018,5.87,120,3437.15,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+361,Reebok,False,0,DOG,AVOID,LOW,9010696,-23.29,536,1552.31,STABLE,Не закупать — падающий бренд
+362,Boss,False,0,CASH_COW,SKIP,LOW,9002810,-8.40,189,4370.98,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+363,MoodBox,False,0,CASH_COW,SKIP,LOW,8886730,6.47,876,1640.49,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+364,Парфюмерный Шок,False,0,DOG,AVOID,LOW,8860010,-67.84,177,2116.94,DECLINING,Не закупать — падающий бренд
+366,FEE,False,0,CASH_COW,SKIP,LOW,8778955,-16.88,176,1108.62,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+367,C H A N E L,False,0,CASH_COW,SKIP,LOW,8688456,-2.12,454,8837.69,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+373,Byredo Bal d'Afrique,False,0,DOG,AVOID,LOW,8433185,-60.11,110,740.78,HARD_BLOCK,Не закупать — падающий бренд
+376,Arida Home,False,0,DOG,AVOID,LOW,8228583,-82.32,96,1644.60,DECLINING,Не закупать — падающий бренд
+377,Calvin-Klein!,False,0,DOG,AVOID,LOW,8227187,-100.00,82,2759.34,HARD_BLOCK,Не закупать — падающий бренд
+378,"Официальный представитель ""Arida Home""",False,0,DOG,AVOID,LOW,8201765,-99.51,76,969.80,DECLINING,Не закупать — падающий бренд
+379,Original,False,0,DOG,AVOID,LOW,8200821,-47.18,30398,2103.52,SOFT_BLOCK,Не закупать — падающий бренд
+382,Perfume Vibe,False,0,CASH_COW,SKIP,LOW,7726069,-17.90,270,712.24,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+383,LE PETIT JARDIN,False,0,DOG,AVOID,LOW,7633369,-25.62,78,3006.18,STABLE,Не закупать — падающий бренд
+384,Martin Lion.,False,0,CASH_COW,SKIP,LOW,7567063,-1.78,784,2352.95,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+385,ARCHITECT DEMIDOFF,False,0,CASH_COW,SKIP,LOW,7556936,-6.33,116,1768.30,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+389,Maison Margiela,False,0,CASH_COW,SKIP,LOW,7228533,-9.21,573,2761.61,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+390,KILIAN,False,0,DOG,AVOID,LOW,7173891,-49.85,2615,2567.85,DECLINING,Не закупать — падающий бренд
+392,Bogart Jacques,False,0,DOG,AVOID,LOW,7092761,-59.23,153,5503.32,DECLINING,Не закупать — падающий бренд
+395,Essens-707,False,0,DOG,AVOID,LOW,7010241,-84.39,942,2105.97,DECLINING,Не закупать — падающий бренд
+397,Magie Noire de parfume,False,0,DOG,AVOID,LOW,6950317,-100.00,43,1293.89,HARD_BLOCK,Не закупать — падающий бренд
+398,Alena_parfumer,False,0,DOG,AVOID,LOW,6915103,-27.25,73,841.94,STABLE,Не закупать — падающий бренд
+399,Mir Parfuma Official,False,0,CASH_COW,SKIP,LOW,6819977,-13.17,2850,865.51,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+402,KiVi parfum,False,0,DOG,AVOID,LOW,6775695,-39.66,486,2382.81,DECLINING,Не закупать — падающий бренд
+403,Честный парфюм,False,0,DOG,AVOID,LOW,6729902,-46.49,52,2099.94,DECLINING,Не закупать — падающий бренд
+404,ONCE PERFUME,False,0,DOG,AVOID,LOW,6697296,-52.05,87,3655.47,DECLINING,Не закупать — падающий бренд
+409,Dolce cuore,False,0,CASH_COW,SKIP,LOW,6590123,-1.48,42,1028.72,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+413,CLIVE CHRISTIAN Parfumes,False,0,CASH_COW,SKIP,LOW,6449521,-1.97,168,22957.95,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+415,HENDERSON,False,0,DOG,AVOID,LOW,6415668,-86.24,18,4586.33,DECLINING,Не закупать — падающий бренд
+416,Economical Packaging,False,0,CASH_COW,SKIP,LOW,6384310,-8.31,784,630.44,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+417,Clive Christian .,False,0,CASH_COW,SKIP,LOW,6383073,16.21,149,24198.26,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+418,LETIPARFUM,False,0,CASH_COW,SKIP,LOW,6364512,9.89,627,1078.58,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+419,со скидкой,False,0,DOG,AVOID,LOW,6246401,-71.33,951,1141.23,DECLINING,Не закупать — падающий бренд
+420,SMART COLLECTION,False,0,DOG,AVOID,LOW,6125607,-97.12,435,373.88,DECLINING,Не закупать — падающий бренд
+421,PEPE JEANS,False,0,CASH_COW,SKIP,LOW,6106416,-19.19,288,2522.10,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+425,Byc Moze,False,0,CASH_COW,SKIP,LOW,6025215,-1.45,187,754.96,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+426,YVES SAINT LAURENT PARFUM,False,0,CASH_COW,SKIP,LOW,6019131,13.40,346,8934.96,STABLE_RISING,"Пропустить — стабильный, но насыщенный сегмент"
+428,World of Smells,False,0,DOG,AVOID,LOW,5927114,-58.98,98,1543.15,DECLINING,Не закупать — падающий бренд
+431,JO MALONE,False,0,CASH_COW,SKIP,LOW,5673066,-17.70,1899,4789.85,SOFT_BLOCK,"Пропустить — стабильный, но насыщенный сегмент"
+434,ПРОБНИКИ ДУХОВ,False,0,CASH_COW,SKIP,LOW,5560179,-5.61,104916,867.51,SOFT_BLOCK,"Пропустить — стабильный, но насыщенный сегмент"
+435,SiLVANA ViP,False,0,CASH_COW,SKIP,LOW,5532537,-15.73,870,916.76,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+436,Оригинал духи,False,0,CASH_COW,SKIP,LOW,5482552,-14.04,37929,2021.07,SOFT_BLOCK,"Пропустить — стабильный, но насыщенный сегмент"
+439,Распив духов,False,0,DOG,AVOID,LOW,5409740,-93.46,8306,1621.01,DECLINING,Не закупать — падающий бренд
+442,CUBA,False,0,DOG,AVOID,LOW,5299380,-51.37,163,1564.60,DECLINING,Не закупать — падающий бренд
+445,Extrait de Parfum,False,0,DOG,AVOID,LOW,5230504,-58.52,164,970.06,DECLINING,Не закупать — падающий бренд
+447,КОКО Парфам,False,0,DOG,AVOID,LOW,5204644,-22.97,116,1472.02,STABLE,Не закупать — падающий бренд
+449,Christian Dior,False,0,CASH_COW,SKIP,LOW,5101841,-2.66,1028,1366.31,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+450,krd_parfum,False,0,CASH_COW,SKIP,LOW,5090602,-4.77,818,802.39,STABLE,"Пропустить — стабильный, но насыщенный сегмент"
+453,ELOEN,False,0,DECLINING_SMALL,SKIP,LOW,4997885,-98.55,27,3121.44,DECLINING,Пропустить — малый объём
+455,AROMACOMA,False,0,DECLINING_SMALL,SKIP,LOW,4912196,-95.20,61,9673.47,SOFT_BLOCK,Пропустить — малый объём
+457,LA PARFUM GALLERIA,False,0,STABLE_SMALL,SKIP,LOW,4818745,-12.34,1867,338.15,STABLE,Пропустить — малый объём
+458,Emporium,False,0,DECLINING_SMALL,SKIP,LOW,4818727,-25.36,381,707.47,STABLE,Пропустить — малый объём
+459,RASPIV,False,0,DECLINING_SMALL,SKIP,LOW,4813786,-26.61,362,1197.70,STABLE,Пропустить — малый объём
+460,LILU for you,False,0,DECLINING_SMALL,SKIP,LOW,4791093,-84.42,72,553.19,DECLINING,Пропустить — малый объём
+461,PRET-A-PARFUM,False,0,DECLINING_SMALL,SKIP,LOW,4588701,-72.60,59,750.39,DECLINING,Пропустить — малый объём
+463,BGD-Perfume,False,0,DECLINING_SMALL,SKIP,LOW,4503918,-88.40,63,1683.02,DECLINING,Пропустить — малый объём
+464,Духи оригинал,False,0,STABLE_SMALL,SKIP,LOW,4449314,8.44,52560,4057.51,SOFT_BLOCK,Пропустить — малый объём
+465,ALICENTA,False,0,STABLE_SMALL,SKIP,LOW,4432708,-5.77,304,761.05,STABLE,Пропустить — малый объём
+466,Lambre,False,0,STABLE_SMALL,SKIP,LOW,4367145,-6.20,1182,2501.20,STABLE,Пропустить — малый объём
+468,Parfumer_tb,False,0,DECLINING_SMALL,SKIP,LOW,4306985,-64.16,334,638.78,DECLINING,Пропустить — малый объём
+469,Superdose,False,0,DECLINING_SMALL,SKIP,LOW,4267135,-100.00,43,477.00,HARD_BLOCK,Пропустить — малый объём
+471,История Ароматов,False,0,DECLINING_SMALL,SKIP,LOW,4129284,-58.10,211,1416.50,DECLINING,Пропустить — малый объём
+472,АРОМАТЫ ИЗ ЕВРОПЫ,False,0,DECLINING_SMALL,SKIP,LOW,4096075,-47.11,122066,830.11,SOFT_BLOCK,Пропустить — малый объём
+474,VeBrise,False,0,DECLINING_SMALL,SKIP,LOW,3998642,-82.72,23,2445.28,DECLINING,Пропустить — малый объём
+475,Exile,False,0,DECLINING_SMALL,SKIP,LOW,3922509,-63.90,23,7393.79,SOFT_BLOCK,Пропустить — малый объём
+476,eLboutiqueParfum,False,0,STABLE_SMALL,SKIP,LOW,3848745,14.50,1886,1288.56,STABLE_RISING,Пропустить — малый объём
+478,Monblue,False,0,DECLINING_SMALL,SKIP,LOW,3767782,-74.80,68,3285.96,DECLINING,Пропустить — малый объём
+482,SOUL OF RUSSIA,False,0,DECLINING_SMALL,SKIP,LOW,3645940,-73.41,101,1875.87,DECLINING,Пропустить — малый объём
+483,4711,False,0,STABLE_SMALL,SKIP,LOW,3638324,11.68,862,2093.83,STABLE_RISING,Пропустить — малый объём
+484,Stellary,False,0,DECLINING_SMALL,SKIP,LOW,3635082,-34.66,108,2052.20,DECLINING,Пропустить — малый объём
+485,TOKISHI B,False,0,STABLE_SMALL,SKIP,LOW,3628772,-6.85,6,1548.60,STABLE,Пропустить — малый объём
+486,LUXURY OIL,False,0,DECLINING_SMALL,SKIP,LOW,3579895,-66.38,72,601.39,DECLINING,Пропустить — малый объём
+487,Fomita,False,0,DECLINING_SMALL,SKIP,LOW,3537055,-78.13,97,449.88,DECLINING,Пропустить — малый объём
+488,GET PARFUM,False,0,DECLINING_SMALL,SKIP,LOW,3500154,-28.58,5180,617.19,STABLE,Пропустить — малый объём
+489,Beas,False,0,DECLINING_SMALL,SKIP,LOW,3392398,-47.69,426,1267.88,DECLINING,Пропустить — малый объём
+490,Jelai,False,0,DECLINING_SMALL,SKIP,LOW,3333175,-78.85,30,634.67,DECLINING,Пропустить — малый объём
+491,Oilparfume,False,0,STABLE_SMALL,SKIP,LOW,3329758,-9.98,4524,514.86,STABLE,Пропустить — малый объём
+493,ALDIMI,False,0,STABLE_SMALL,SKIP,LOW,3257813,-9.01,124,1291.61,STABLE,Пропустить — малый объём
+494,Шикарда,False,0,DECLINING_SMALL,SKIP,LOW,3229761,-66.64,72,223.72,DECLINING,Пропустить — малый объём
+495,Aromaya,False,0,DECLINING_SMALL,SKIP,LOW,3186157,-34.62,84,939.57,DECLINING,Пропустить — малый объём
+496,ZɅPɅH,False,0,DECLINING_SMALL,SKIP,LOW,3170378,-70.59,113,595.07,DECLINING,Пропустить — малый объём
+497,HAYAATI,False,0,DECLINING_SMALL,SKIP,LOW,3170319,-51.90,24,1712.05,DECLINING,Пропустить — малый объём
+498,мужские духи,False,0,DECLINING_SMALL,SKIP,LOW,3162438,-51.44,17713,2226.23,SOFT_BLOCK,Пропустить — малый объём
+499,INITIO Parfumes,False,0,DECLINING_SMALL,SKIP,LOW,3141641,-77.42,66,2713.53,DECLINING,Пропустить — малый объём
+500,M-Z,False,0,DECLINING_SMALL,SKIP,LOW,3134340,-38.48,727,402.86,DECLINING,Пропустить — малый объём
+501,ANNA LÖR,False,0,DECLINING_SMALL,SKIP,LOW,3091385,-52.17,88,820.45,DECLINING,Пропустить — малый объём
+503,КПК-Парфюм,False,0,DECLINING_SMALL,SKIP,LOW,3024308,-55.08,934,975.52,DECLINING,Пропустить — малый объём
+504,ECO BAR,False,0,DECLINING_SMALL,SKIP,LOW,2997074,-27.61,36,1656.22,STABLE,Пропустить — малый объём
+505,Myriad Flavors,False,0,DECLINING_SMALL,SKIP,LOW,2990619,-51.84,64,377.50,DECLINING,Пропустить — малый объём
+506,Parfumiracle,False,0,DECLINING_SMALL,SKIP,LOW,2987816,-66.51,25126,647.79,DECLINING,Пропустить — малый объём
+507,MAISON ALHAMBRA ORIGINAL,False,0,STABLE_SMALL,SKIP,LOW,2932357,1.19,18,6488.30,STABLE,Пропустить — малый объём
+508,VICTORIA'S SECRET,True,24,DECLINING_SMALL,REVIEW,LOW,2906584,-89.81,1648,1518.42,DECLINING,Пересмотреть — малый объём
+509,Chic Aroma,False,0,DECLINING_SMALL,SKIP,LOW,2868212,-30.02,207,642.66,DECLINING,Пропустить — малый объём
+510,Zenobiya,False,0,DECLINING_SMALL,SKIP,LOW,2856193,-41.91,114,815.02,DECLINING,Пропустить — малый объём
+511,ESTEL,False,0,DECLINING_SMALL,SKIP,LOW,2829084,-26.34,47,4591.94,STABLE,Пропустить — малый объём
+512,ROU ROU,False,0,DECLINING_SMALL,SKIP,LOW,2805896,-41.79,35,4180.03,DECLINING,Пропустить — малый объём
+513,AROMA.DAILY,False,0,DECLINING_SMALL,SKIP,LOW,2758068,-100.00,57,1676.00,HARD_BLOCK,Пропустить — малый объём
+514,Timss parfum,False,0,DECLINING_SMALL,SKIP,LOW,2751908,-36.25,54,744.84,DECLINING,Пропустить — малый объём
+515,Silvana Aroma West,False,0,DECLINING_SMALL,SKIP,LOW,2739544,-82.73,1042,1153.35,HARD_BLOCK,Пропустить — малый объём
+516,MEMO,False,0,STABLE_SMALL,SKIP,LOW,2722094,15.87,870,1370.44,STABLE_RISING,Пропустить — малый объём
+517,KO&KO PARFUME,False,0,DECLINING_SMALL,SKIP,LOW,2718724,-100.00,90,981.00,HARD_BLOCK,Пропустить — малый объём
+519,SMTHNG SMELL,False,0,DECLINING_SMALL,SKIP,LOW,2665574,-23.01,388,860.98,STABLE,Пропустить — малый объём
+520,United Hits,False,0,DECLINING_SMALL,SKIP,LOW,2615893,-85.88,9,1945.71,DECLINING,Пропустить — малый объём
+521,zollider,False,0,DECLINING_SMALL,SKIP,LOW,2609834,-34.85,39,1269.85,DECLINING,Пропустить — малый объём
+522,LOMANI,True,5,DECLINING_SMALL,REVIEW,LOW,2585398,-58.81,307,1876.26,DECLINING,Пересмотреть — малый объём
+523,Rodoro,False,0,DECLINING_SMALL,SKIP,LOW,2564787,-63.49,174,268.95,DECLINING,Пропустить — малый объём
+524,BeBloom_parfum,False,0,STABLE_SMALL,SKIP,LOW,2563813,-13.08,264,1032.56,STABLE,Пропустить — малый объём
+525,East Nights,False,0,STABLE_SMALL,SKIP,LOW,2530956,9.05,1416,1935.23,STABLE,Пропустить — малый объём
+526,Richard White Chocola,False,0,DECLINING_SMALL,SKIP,LOW,2529080,-99.57,47,1650.38,HARD_BLOCK,Пропустить — малый объём
+527,fragnance from uae,False,0,STABLE_SMALL,SKIP,LOW,2524022,-17.09,378,572.91,STABLE,Пропустить — малый объём
+528,Remy Latour,True,10,DECLINING_SMALL,REVIEW,LOW,2497179,-76.78,143,3004.08,DECLINING,Пересмотреть — малый объём
+529,ПРОБНИКИ,False,0,STABLE_SMALL,SKIP,LOW,2494035,3.62,38734,695.71,SOFT_BLOCK,Пропустить — малый объём
+530,МУСАБ,False,0,DECLINING_SMALL,SKIP,LOW,2484725,-77.51,6368,1032.57,DECLINING,Пропустить — малый объём
+531,SNNM,False,0,STABLE_SMALL,SKIP,LOW,2475382,0.21,38,1125.87,STABLE,Пропустить — малый объём
+532,Azalia Parfums,False,0,STABLE_SMALL,SKIP,LOW,2471991,18.24,69,987.00,STABLE_RISING,Пропустить — малый объём
+533,Selective Perfume Prime,False,0,DECLINING_SMALL,SKIP,LOW,2444538,-100.00,64,2082.17,HARD_BLOCK,Пропустить — малый объём
+534,Орифлейм,False,0,DECLINING_SMALL,SKIP,LOW,2428551,-48.11,694,2876.65,DECLINING,Пропустить — малый объём
+535,Hello Kitty,False,0,DECLINING_SMALL,SKIP,LOW,2415787,-78.27,298,981.33,DECLINING,Пропустить — малый объём
+536,Selektiv.bar,False,0,STABLE_SMALL,SKIP,LOW,2408224,-7.34,109,1525.87,STABLE,Пропустить — малый объём
+538,СТОП СЛОВО,False,0,DECLINING_SMALL,SKIP,LOW,2387115,-53.20,43,5692.40,DECLINING,Пропустить — малый объём
+539,Alina Orlova,False,0,DECLINING_SMALL,SKIP,LOW,2363803,-67.45,2364,1116.42,DECLINING,Пропустить — малый объём
+540,распив парфюмерии,False,0,DECLINING_SMALL,SKIP,LOW,2354635,-94.69,2709,1365.74,DECLINING,Пропустить — малый объём
+541,Aphrodisiac Love,False,0,DECLINING_SMALL,SKIP,LOW,2354575,-48.13,18,939.89,DECLINING,Пропустить — малый объём
+542,LAB FRAGRANCE,False,0,DECLINING_SMALL,SKIP,LOW,2353513,-87.74,121,4759.11,DECLINING,Пропустить — малый объём
+544,Karl Antony,False,0,DECLINING_SMALL,SKIP,LOW,2314261,-60.05,136,1717.68,DECLINING,Пропустить — малый объём
+545,MILENA&T,False,0,DECLINING_SMALL,SKIP,LOW,2302861,-55.01,116,991.25,DECLINING,Пропустить — малый объём
+546,WOMEN'SECRET,False,0,DECLINING_SMALL,SKIP,LOW,2273931,-41.87,248,2437.70,DECLINING,Пропустить — малый объём
+547,BLACK OUD разливная парфюмерия,False,0,STABLE_SMALL,SKIP,LOW,2254536,-15.44,159,877.80,STABLE,Пропустить — малый объём
+548,1PERFECT_PARFUM,False,0,STABLE_SMALL,SKIP,LOW,2203228,-5.85,232,854.50,STABLE,Пропустить — малый объём
+549,Bruno Banani,True,33,DECLINING_SMALL,REVIEW,LOW,2169531,-70.06,721,2224.55,SOFT_BLOCK,Пересмотреть — малый объём
+550,ВYRЕDО,False,0,DECLINING_SMALL,SKIP,LOW,2160820,-98.23,462,2323.15,DECLINING,Пропустить — малый объём
+551,ОРИГИНАЛЬНЫЕ ДУХИ,False,0,DECLINING_SMALL,SKIP,LOW,2143082,-44.17,8718,2809.13,SOFT_BLOCK,Пропустить — малый объём
+552,ML AROMAT,False,0,STABLE_SMALL,SKIP,LOW,2142401,-11.15,67,512.72,STABLE,Пропустить — малый объём
+553,"Honey, buy",False,0,STABLE_SMALL,SKIP,LOW,2138152,8.53,126,927.84,STABLE,Пропустить — малый объём
+555,Francis Kurkdjian,False,0,DECLINING_SMALL,SKIP,LOW,2132768,-23.86,370,5481.76,STABLE,Пропустить — малый объём
+557,Ессенс парфюм,False,0,DECLINING_SMALL,SKIP,LOW,2104527,-98.08,209,3438.48,DECLINING,Пропустить — малый объём
+558,FRIEDRICH PARFUM,False,0,DECLINING_SMALL,SKIP,LOW,2096349,-26.50,138,767.16,STABLE,Пропустить — малый объём
+559,Sheikh⁺,False,0,STABLE_SMALL,SKIP,LOW,2072261,-6.68,248,811.43,STABLE,Пропустить — малый объём
+560,Otlivant shop,False,0,DECLINING_SMALL,SKIP,LOW,2042529,-60.03,729,1473.19,DECLINING,Пропустить — малый объём
+561,XXI CENTURY Parfums,False,0,DECLINING_SMALL,SKIP,LOW,2038959,-77.17,204,557.49,DECLINING,Пропустить — малый объём
+562,Graf,False,0,STABLE_SMALL,SKIP,LOW,2036799,-16.53,9,2321.88,STABLE,Пропустить — малый объём
+564,Perfume_shleif,False,0,DECLINING_SMALL,SKIP,LOW,2013377,-26.38,1604,525.76,STABLE,Пропустить — малый объём
+566,Lovelvx,False,0,DECLINING_SMALL,SKIP,LOW,2012309,-34.15,29,633.24,DECLINING,Пропустить — малый объём
+567,AmoZur,False,0,DECLINING_SMALL,SKIP,LOW,1996194,-97.53,392,822.97,DECLINING,Пропустить — малый объём
+569,ОРИГИНАЛЬНЫЕ ПРОБНИКИ,False,0,STABLE_SMALL,SKIP,LOW,1969522,-3.09,5020,707.58,STABLE,Пропустить — малый объём
+570,Dr. Gritti,False,0,DECLINING_SMALL,SKIP,LOW,1946200,-20.04,210,1108.47,STABLE,Пропустить — малый объём
+571,TIZIANA TERENZI PARFUMS,False,0,DECLINING_SMALL,SKIP,LOW,1937049,-100.00,286,1291.53,HARD_BLOCK,Пропустить — малый объём
+572,Santalia,False,0,DECLINING_SMALL,SKIP,LOW,1928363,-74.76,29,722.00,DECLINING,Пропустить — малый объём
+573,NEBOSWOOD,False,0,STABLE_SMALL,SKIP,LOW,1898389,-13.98,129,601.19,STABLE,Пропустить — малый объём
+574,Love Is,False,0,DECLINING_SMALL,SKIP,LOW,1888468,-76.84,82,1254.64,DECLINING,Пропустить — малый объём
+575,SAMIR PERFUME,False,0,DECLINING_SMALL,SKIP,LOW,1882151,-64.82,155,466.41,DECLINING,Пропустить — малый объём
+576,MISTIKA FANTASTICA,False,0,STABLE_SMALL,SKIP,LOW,1871927,-15.96,33,757.10,STABLE,Пропустить — малый объём
+577,Iren Adler,False,0,DECLINING_SMALL,SKIP,LOW,1856104,-58.94,208,515.85,DECLINING,Пропустить — малый объём
+578,Swela parfum,False,0,DECLINING_SMALL,SKIP,LOW,1851124,-65.32,15,511.13,DECLINING,Пропустить — малый объём
+580,Фелансиэль,False,0,DECLINING_SMALL,SKIP,LOW,1835890,-67.99,47,780.49,DECLINING,Пропустить — малый объём
+581,Golden Fox Perfume,False,0,DECLINING_SMALL,SKIP,LOW,1832067,-45.38,133,798.35,DECLINING,Пропустить — малый объём
+582,Sirens,False,0,DECLINING_SMALL,SKIP,LOW,1831681,-99.25,15,363.23,DECLINING,Пропустить — малый объём
+583,PdParizz,False,0,DECLINING_SMALL,SKIP,LOW,1813754,-95.59,230,915.02,DECLINING,Пропустить — малый объём
+584,The Merchant of Venice,True,2,DECLINING_SMALL,REVIEW,LOW,1808637,-50.18,272,5205.23,DECLINING,Пересмотреть — малый объём
+585,BOGART,False,0,DECLINING_SMALL,SKIP,LOW,1799645,-99.46,110,2526.92,HARD_BLOCK,Пропустить — малый объём
+586,15.15,False,0,DECLINING_SMALL,SKIP,LOW,1795465,-79.38,12,1318.18,DECLINING,Пропустить — малый объём
+587,ESSENS PERFUME,False,0,DECLINING_SMALL,SKIP,LOW,1794016,-61.61,420,2074.73,DECLINING,Пропустить — малый объём
+588,Solio Rolio,False,0,DECLINING_SMALL,SKIP,LOW,1791744,-100.00,20,2683.50,HARD_BLOCK,Пропустить — малый объём
+589,KANAP,False,0,DECLINING_SMALL,SKIP,LOW,1787453,-79.18,14,4754.30,DECLINING,Пропустить — малый объём
+590,Aroma West,False,0,DECLINING_SMALL,SKIP,LOW,1786601,-55.95,1656,921.08,DECLINING,Пропустить — малый объём
+592,F`EROS,False,0,DECLINING_SMALL,SKIP,LOW,1764942,-23.55,39,374.15,STABLE,Пропустить — малый объём
+594,BeStyle Perfumes,False,0,DECLINING_SMALL,SKIP,LOW,1762568,-73.91,12,903.00,DECLINING,Пропустить — малый объём
+595,Фандом.РФ,False,0,DECLINING_SMALL,SKIP,LOW,1752751,-100.00,173,1851.04,HARD_BLOCK,Пропустить — малый объём
+596,Amway,False,0,DECLINING_SMALL,SKIP,LOW,1739668,-93.55,62,11309.18,DECLINING,Пропустить — малый объём
+598,Marina de Bourbon Perfumes,False,0,DECLINING_SMALL,SKIP,LOW,1733053,-80.99,16,2726.69,DECLINING,Пропустить — малый объём
+600,PERFUME 21,False,0,DECLINING_SMALL,SKIP,LOW,1718714,-94.82,58,611.49,DECLINING,Пропустить — малый объём
+601,PEPEE,False,0,DECLINING_SMALL,SKIP,LOW,1706640,-38.14,60,225.52,DECLINING,Пропустить — малый объём
+603,Наташенька Shop,False,0,STABLE_SMALL,SKIP,LOW,1700291,-14.10,568,296.36,STABLE,Пропустить — малый объём
+604,Nectares,False,0,DECLINING_SMALL,SKIP,LOW,1696421,-93.57,16,322.71,DECLINING,Пропустить — малый объём
+606,KIRICHENKO FAMILY PARFUM,False,0,DECLINING_SMALL,SKIP,LOW,1692797,-36.31,1114,1462.38,DECLINING,Пропустить — малый объём
+607,Arno Sorel,False,0,DECLINING_SMALL,SKIP,LOW,1683110,-79.42,256,1355.60,DECLINING,Пропустить — малый объём
+608,PARELLI,False,0,DECLINING_SMALL,SKIP,LOW,1673222,-67.67,28,3042.00,DECLINING,Пропустить — малый объём
+609,Stephane Humbert Lucas 777,False,0,STABLE_SMALL,SKIP,LOW,1665436,-15.84,140,2818.97,STABLE,Пропустить — малый объём
+610,Trend perfume,False,0,STABLE_SMALL,SKIP,LOW,1658948,-17.65,54,674.13,STABLE,Пропустить — малый объём
+611,Масляные духи,False,0,STABLE_SMALL,SKIP,LOW,1651711,-7.66,13082,443.68,STABLE,Пропустить — малый объём
+612,SmirnovaSelectiv,False,0,STABLE_SMALL,SKIP,LOW,1649872,10.85,424,962.87,STABLE_RISING,Пропустить — малый объём
+613,Ambre4u,False,0,STABLE_SMALL,SKIP,LOW,1648384,13.71,216,1685.77,STABLE_RISING,Пропустить — малый объём
+615,SILVANA TREND,False,0,STABLE_SMALL,SKIP,LOW,1634276,1.89,824,895.05,STABLE,Пропустить — малый объём
+617,Midair Original Perfu.ME,False,0,DECLINING_SMALL,SKIP,LOW,1604184,-37.85,133,974.87,DECLINING,Пропустить — малый объём
+618,Pshik Shop,False,0,DECLINING_SMALL,SKIP,LOW,1588633,-76.20,616,1265.31,DECLINING,Пропустить — малый объём
+619,Frederic Malle,False,0,STABLE_SMALL,SKIP,LOW,1577598,19.09,52,858.97,STABLE_RISING,Пропустить — малый объём
+620,ZADIG & VOLTAIRE,True,48,DECLINING_SMALL,REVIEW,LOW,1549561,-74.65,504,2709.67,DECLINING,Пересмотреть — малый объём
+622,VAVA Perfume,False,0,DECLINING_SMALL,SKIP,LOW,1535103,-25.03,103,314.10,STABLE,Пропустить — малый объём
+623,LILOVIY,False,0,STABLE_SMALL,SKIP,LOW,1532995,19.45,92,251.91,STABLE_RISING,Пропустить — малый объём
+624,Loris Parfum,False,0,DECLINING_SMALL,SKIP,LOW,1524629,-83.26,119,1038.63,DECLINING,Пропустить — малый объём
+625,Parfum Trend,False,0,STABLE_SMALL,SKIP,LOW,1521753,-7.70,58,442.67,STABLE,Пропустить — малый объём
+626,Hormone Paris,False,0,STABLE_SMALL,SKIP,LOW,1516330,1.14,428,2428.85,STABLE,Пропустить — малый объём
+627,PRORASO,False,0,DECLINING_SMALL,SKIP,LOW,1516290,-56.23,30,2563.93,DECLINING,Пропустить — малый объём
+628,FB Parfumes,False,0,DECLINING_SMALL,SKIP,LOW,1507998,-93.39,1134,1337.15,DECLINING,Пропустить — малый объём
+629,Sample Boutique,False,0,DECLINING_SMALL,SKIP,LOW,1495880,-23.98,922,1176.08,STABLE,Пропустить — малый объём
+632,AROMADAR,False,0,STABLE_SMALL,SKIP,LOW,1487928,-17.12,3386,553.55,STABLE,Пропустить — малый объём
+633,ROKEL,False,0,DECLINING_SMALL,SKIP,LOW,1483879,-26.69,55,667.76,STABLE,Пропустить — малый объём
+634,купить духи,False,0,STABLE_SMALL,SKIP,LOW,1479288,3.31,8426,1585.71,SOFT_BLOCK,Пропустить — малый объём
+637,Maison Martin Margiela,True,2,STABLE_SMALL,REVIEW,LOW,1458070,-5.33,151,1005.69,STABLE,Пересмотреть — малый объём
+638,PALAZZO DELLA BELLEZZA,False,0,DECLINING_SMALL,SKIP,LOW,1451485,-41.74,27,1024.56,DECLINING,Пропустить — малый объём
+639,TOM FORD PARFUME,False,0,DECLINING_SMALL,SKIP,LOW,1402703,-100.00,109,2374.63,HARD_BLOCK,Пропустить — малый объём
+640,OUDI,False,0,DECLINING_SMALL,SKIP,LOW,1399510,-29.86,81,243.43,STABLE,Пропустить — малый объём
+641,Dina Cosmetics,False,0,DECLINING_SMALL,SKIP,LOW,1394704,-95.77,27,2427.54,DECLINING,Пропустить — малый объём
+642,Ароматы Сочи,False,0,DECLINING_SMALL,SKIP,LOW,1389297,-75.69,122,614.56,DECLINING,Пропустить — малый объём
+643,AVON SALES,False,0,DECLINING_SMALL,SKIP,LOW,1387557,-80.72,38,686.71,DECLINING,Пропустить — малый объём
+644,Parfum_Karina,False,0,STABLE_SMALL,SKIP,LOW,1387550,10.02,330,670.83,STABLE_RISING,Пропустить — малый объём
+645,perfumery,False,0,STABLE_SMALL,SKIP,LOW,1382940,1.14,2138,206.73,STABLE,Пропустить — малый объём
+646,Aromatic,False,0,STABLE_SMALL,SKIP,LOW,1379922,-0.70,246,366.69,STABLE,Пропустить — малый объём
+647,PARFUM STUDIO,False,0,STABLE_SMALL,SKIP,LOW,1377500,3.59,114,809.18,STABLE,Пропустить — малый объём
+648,AVON BRAND,False,0,DECLINING_SMALL,SKIP,LOW,1376597,-60.42,218,1241.92,DECLINING,Пропустить — малый объём
+649,MS. SOBLAZN,False,0,DECLINING_SMALL,SKIP,LOW,1376118,-49.48,22,490.23,DECLINING,Пропустить — малый объём
+651,Emporio Armani,False,0,DECLINING_SMALL,SKIP,LOW,1358835,-74.76,224,2528.00,HARD_BLOCK,Пропустить — малый объём
+652,DZINTARS,False,0,DECLINING_SMALL,SKIP,LOW,1351663,-64.15,195,6032.66,DECLINING,Пропустить — малый объём
+653,ДУХИ СТОЙКИЕ,False,0,DECLINING_SMALL,SKIP,LOW,1350428,-20.72,29270,4287.14,SOFT_BLOCK,Пропустить — малый объём
+654,thomas kosmala,True,3,STABLE_SMALL,REVIEW,LOW,1344566,-11.39,722,1294.62,STABLE,Пересмотреть — малый объём
+655,Мэри кей,False,0,DECLINING_SMALL,SKIP,LOW,1339170,-95.48,158,3356.48,HARD_BLOCK,Пропустить — малый объём
+656,MEMO Parfum,False,0,DECLINING_SMALL,SKIP,LOW,1329979,-100.00,155,1525.16,HARD_BLOCK,Пропустить — малый объём
+657,PARFUME STORE,False,0,DECLINING_SMALL,SKIP,LOW,1317915,-28.10,614,1673.02,SOFT_BLOCK,Пропустить — малый объём
+658,Nyan,False,0,DECLINING_SMALL,SKIP,LOW,1308988,-99.57,63,500.71,HARD_BLOCK,Пропустить — малый объём
+659,ПарфюмТренд,False,0,DECLINING_SMALL,SKIP,LOW,1307456,-21.15,34,777.35,STABLE,Пропустить — малый объём
+660,Lyu de'sense,False,0,DECLINING_SMALL,SKIP,LOW,1301040,-68.74,25,267.42,DECLINING,Пропустить — малый объём
+661,Atomoji,False,0,DECLINING_SMALL,SKIP,LOW,1284565,-60.83,59,743.07,DECLINING,Пропустить — малый объём
+662,Ин100#грамм,False,0,DECLINING_SMALL,SKIP,LOW,1278058,-65.05,44,387.50,DECLINING,Пропустить — малый объём
+663,Parfums Eternel,False,0,DECLINING_SMALL,SKIP,LOW,1259902,-23.00,144,831.88,STABLE,Пропустить — малый объём
+664,IHVA PERFUME,False,0,DECLINING_SMALL,SKIP,LOW,1256571,-97.48,640,464.88,DECLINING,Пропустить — малый объём
+665,ORIGINALS PARFUMS,False,0,DECLINING_SMALL,SKIP,LOW,1253144,-51.40,272,6054.95,DECLINING,Пропустить — малый объём
+666,byLYKO,False,0,DECLINING_SMALL,SKIP,LOW,1252446,-48.62,26,783.43,DECLINING,Пропустить — малый объём
+667,Parfum-enigma,False,0,DECLINING_SMALL,SKIP,LOW,1250895,-26.31,1484,1729.90,STABLE,Пропустить — малый объём
+668,Demeter Fragrance Library,False,0,DECLINING_SMALL,SKIP,LOW,1234966,-100.00,24,2456.67,HARD_BLOCK,Пропустить — малый объём
+670,арабские духи,False,0,DECLINING_SMALL,SKIP,LOW,1229578,-32.18,5832,1977.48,SOFT_BLOCK,Пропустить — малый объём
+671,Midals,False,0,DECLINING_SMALL,SKIP,LOW,1223767,-81.26,106,2463.84,DECLINING,Пропустить — малый объём
+672,MORIKI DORIKI,False,0,DECLINING_SMALL,SKIP,LOW,1212965,-33.52,47,943.55,DECLINING,Пропустить — малый объём
+675,I'M PARFUM,False,0,DECLINING_SMALL,SKIP,LOW,1203950,-46.78,22,499.76,DECLINING,Пропустить — малый объём
+677,Detaille,True,16,STABLE_SMALL,REVIEW,LOW,1197629,12.63,17,5990.47,STABLE_RISING,Пересмотреть — малый объём
+678,TATAU,False,0,DECLINING_SMALL,SKIP,LOW,1193708,-77.47,10,781.25,DECLINING,Пропустить — малый объём
+679,Betty Barclay,True,1,DECLINING_SMALL,REVIEW,LOW,1183283,-42.02,157,1474.15,DECLINING,Пересмотреть — малый объём
+681,ded Moroz,False,0,DECLINING_SMALL,SKIP,LOW,1178473,-100.00,1192,922.00,HARD_BLOCK,Пропустить — малый объём
+682,ВПАРФЮМЕ,False,0,DECLINING_SMALL,SKIP,LOW,1176682,-99.26,26,3091.90,HARD_BLOCK,Пропустить — малый объём
+684,Брокард,False,0,DECLINING_SMALL,SKIP,LOW,1174590,-82.71,88,1784.28,DECLINING,Пропустить — малый объём
+685,Van Cleef & Arpels,True,6,STABLE_SMALL,REVIEW,LOW,1163278,-12.28,351,3188.66,STABLE,Пересмотреть — малый объём
+686,AROMA SFERA,False,0,DECLINING_SMALL,SKIP,LOW,1158284,-81.79,25,427.52,DECLINING,Пропустить — малый объём
+688,ЧЕБУРАШКА,False,0,DECLINING_SMALL,SKIP,LOW,1143512,-38.33,17,657.71,DECLINING,Пропустить — малый объём
+690,Fragnance World,False,0,DECLINING_SMALL,SKIP,LOW,1138251,-21.96,48,1038.19,STABLE,Пропустить — малый объём
+693,тройной,False,0,DECLINING_SMALL,SKIP,LOW,1130716,-35.91,32,787.31,DECLINING,Пропустить — малый объём
+694,Adriano Domianni,False,0,DECLINING_SMALL,SKIP,LOW,1128571,-60.12,135,1775.95,DECLINING,Пропустить — малый объём
+695,CHENEL,False,0,DECLINING_SMALL,SKIP,LOW,1127648,-41.04,252,2014.08,DECLINING,Пропустить — малый объём
+696,RUSSIE,False,0,DECLINING_SMALL,SKIP,LOW,1124005,-54.86,83,16262.62,DECLINING,Пропустить — малый объём
+697,Miss Anna Store,False,0,DECLINING_SMALL,SKIP,LOW,1094744,-100.00,61,1167.73,HARD_BLOCK,Пропустить — малый объём
+698,Le Labo,False,0,DECLINING_SMALL,SKIP,LOW,1089512,-35.39,65,2282.18,DECLINING,Пропустить — малый объём
+699,mary kay,False,0,DECLINING_SMALL,SKIP,LOW,1079207,-49.98,124,3927.50,DECLINING,Пропустить — малый объём
+701,La sultane de saba,False,0,DECLINING_SMALL,SKIP,LOW,1064892,-70.45,200,2186.00,DECLINING,Пропустить — малый объём
+702,100BON,False,0,STABLE_SMALL,SKIP,LOW,1055394,-1.04,63,5546.97,STABLE,Пропустить — малый объём
+703,Пробники ОАЭ,False,0,DECLINING_SMALL,SKIP,LOW,1052463,-74.73,4748,1418.68,SOFT_BLOCK,Пропустить — малый объём
+704,SANATES,False,0,DECLINING_SMALL,SKIP,LOW,1049413,-34.98,109,1067.78,DECLINING,Пропустить — малый объём
+705,ORIFLAME KIA,False,0,DECLINING_SMALL,SKIP,LOW,1035954,-53.28,46,2263.48,DECLINING,Пропустить — малый объём
+706,СИ ВИФ,False,0,DECLINING_SMALL,SKIP,LOW,1025414,-24.03,608,3918.59,STABLE,Пропустить — малый объём
+707,YVESS SAINT LAURENT,False,0,DECLINING_SMALL,SKIP,LOW,1024762,-59.37,152,2879.79,DECLINING,Пропустить — малый объём
+708,AngeLine,False,0,DECLINING_SMALL,SKIP,LOW,1013430,-85.94,137,4082.61,DECLINING,Пропустить — малый объём
+712,Lemaks-aroma-Lambre,False,0,DECLINING_SMALL,SKIP,LOW,991884,-53.47,76,4066.46,DECLINING,Пропустить — малый объём
+714,sarv_cosmetic,False,0,DECLINING_SMALL,SKIP,LOW,956261,-81.92,100,2169.36,DECLINING,Пропустить — малый объём
+715,ПАРФЮМ ДЕЛАЙТ,False,0,DECLINING_SMALL,SKIP,LOW,953826,-47.48,2292,542.48,DECLINING,Пропустить — малый объём
+717,Soulful Scents,False,0,STABLE_SMALL,SKIP,LOW,931196,-19.18,1127,1361.00,STABLE,Пропустить — малый объём
+718,swiss arabian,True,1,DECLINING_SMALL,REVIEW,LOW,914328,-66.44,225,4176.60,DECLINING,Пересмотреть — малый объём
+719,LUCKY SHOPOGOLIC,False,0,STABLE_SMALL,SKIP,LOW,907115,-8.57,1347,427.52,STABLE,Пропустить — малый объём
+720,initio,False,0,DECLINING_SMALL,SKIP,LOW,906854,-63.00,285,1381.27,DECLINING,Пропустить — малый объём
+721,Nobile 1942,True,4,STABLE_SMALL,REVIEW,LOW,900590,-19.59,151,2457.51,STABLE,Пересмотреть — малый объём
+722,Yves-Rocher,False,0,DECLINING_SMALL,SKIP,LOW,893058,-81.70,246,10562.38,DECLINING,Пропустить — малый объём
+725,DRAGON PARFUMS,False,0,DECLINING_SMALL,SKIP,LOW,803798,-84.02,36,1317.59,DECLINING,Пропустить — малый объём
+726,Halston,True,8,STABLE_SMALL,REVIEW,LOW,785485,2.59,34,3911.47,STABLE,Пересмотреть — малый объём
+727,Perfumery Sets Core,False,0,DECLINING_SMALL,SKIP,LOW,781332,-100.00,44,2244.00,HARD_BLOCK,Пропустить — малый объём
+728,DIFE,False,0,STABLE_SMALL,SKIP,LOW,778741,-0.79,54,555.74,STABLE,Пропустить — малый объём
+729,LACOSSTE,False,0,DECLINING_SMALL,SKIP,LOW,777428,-22.20,32,1228.20,STABLE,Пропустить — малый объём
+730,Amouage PARFUMS,False,0,DECLINING_SMALL,SKIP,LOW,763793,-100.00,174,6464.31,HARD_BLOCK,Пропустить — малый объём
+731,Sansiro,False,0,DECLINING_SMALL,SKIP,LOW,754986,-95.38,33,8106.67,SOFT_BLOCK,Пропустить — малый объём
+733,GABRI PROFESSIONAL,False,0,DECLINING_SMALL,SKIP,LOW,719098,-99.64,16,2512.00,HARD_BLOCK,Пропустить — малый объём
+734,СУПЕР СТОЙКИЙ ОРИГИНАЛ АРОМАТ,False,0,DECLINING_SMALL,SKIP,LOW,701692,-44.07,1672,3115.82,SOFT_BLOCK,Пропустить — малый объём
+735,ОКСАНА РОБСКИ,False,0,DECLINING_SMALL,SKIP,LOW,696538,-99.74,9,710.50,DECLINING,Пропустить — малый объём
+736,newpeach.ru,False,0,DECLINING_SMALL,SKIP,LOW,688537,-94.59,1298,10309.39,HARD_BLOCK,Пропустить — малый объём
+739,Parfumeroff,False,0,STABLE_SMALL,SKIP,LOW,668378,9.94,2816,1306.36,STABLE,Пропустить — малый объём
+740,Avon Plus,False,0,STABLE_SMALL,SKIP,LOW,666324,-9.84,23,1083.38,STABLE,Пропустить — малый объём
+743,Aroma'Gold,False,0,DECLINING_SMALL,SKIP,LOW,654872,-32.93,142,798.00,DECLINING,Пропустить — малый объём
+744,парфюм,False,0,DECLINING_SMALL,SKIP,LOW,654564,-47.35,12556,3594.14,SOFT_BLOCK,Пропустить — малый объём
+745,Tesori d’Oriente,False,0,DECLINING_SMALL,SKIP,LOW,652697,-68.34,59,507.58,DECLINING,Пропустить — малый объём
+746,SEZZON,False,0,STABLE_SMALL,SKIP,LOW,643129,-17.34,464,2413.99,STABLE,Пропустить — малый объём
+747,GUUCCI,False,0,DECLINING_SMALL,SKIP,LOW,640248,-35.62,178,2535.73,DECLINING,Пропустить — малый объём
+748,SHOP-4U,False,0,DECLINING_SMALL,SKIP,LOW,634513,-81.36,870,1561.79,DECLINING,Пропустить — малый объём
+749,парфюмерные наборы,False,0,DECLINING_SMALL,SKIP,LOW,617287,-61.91,492,2919.73,SOFT_BLOCK,Пропустить — малый объём
+751,MM_shop,False,0,STABLE_SMALL,SKIP,LOW,613965,-5.63,463,751.10,STABLE,Пропустить — малый объём
+752,top_shop,False,0,STABLE_SMALL,SKIP,LOW,613042,5.15,1059,731.24,STABLE,Пропустить — малый объём
+753,Ensinita,False,0,DECLINING_SMALL,SKIP,LOW,604490,-100.00,8,838.25,HARD_BLOCK,Пропустить — малый объём
+754,Бахташ,False,0,STABLE_SMALL,SKIP,LOW,592966,4.78,328,329.16,STABLE,Пропустить — малый объём
+755,ДУХИ ЛЮКС,False,0,DECLINING_SMALL,SKIP,LOW,592234,-24.23,746,1211.74,STABLE,Пропустить — малый объём
+757,BagyShop,False,0,DECLINING_SMALL,SKIP,LOW,584659,-40.92,876,521.69,DECLINING,Пропустить — малый объём
+758,подарочный набор,False,0,DECLINING_SMALL,SKIP,LOW,584139,-93.79,1092,2381.42,SOFT_BLOCK,Пропустить — малый объём
+759,KHAYALI,False,0,DECLINING_SMALL,SKIP,LOW,583404,-89.73,27,14096.48,DECLINING,Пропустить — малый объём
+760,RICHARD,True,1,STABLE_SMALL,REVIEW,LOW,579156,1.47,162,1830.18,STABLE,Пересмотреть — малый объём
+761,ADAMUS,False,0,DECLINING_SMALL,SKIP,LOW,574162,-80.37,586,641.54,DECLINING,Пропустить — малый объём
+762,селективный парфюм,False,0,DECLINING_SMALL,SKIP,LOW,570421,-67.01,1102,1244.63,DECLINING,Пропустить — малый объём
+764,Тройной Эффект,False,0,DECLINING_SMALL,SKIP,LOW,557665,-32.40,42,772.95,DECLINING,Пропустить — малый объём
+766,Solomon shop Louis Vuitton,False,0,DECLINING_SMALL,SKIP,LOW,551849,-87.01,56,8092.29,DECLINING,Пропустить — малый объём
+769,ESCADA.,False,0,DECLINING_SMALL,SKIP,LOW,527585,-69.58,54,2671.46,DECLINING,Пропустить — малый объём
+770,Paris Line,False,0,DECLINING_SMALL,SKIP,LOW,522922,-34.97,74,928.67,DECLINING,Пропустить — малый объём
+771,Цвети и пахни,False,0,DECLINING_SMALL,SKIP,LOW,515237,-28.89,498,1447.24,STABLE,Пропустить — малый объём
+773,Yves De Sistelle,True,2,DECLINING_SMALL,REVIEW,LOW,509253,-73.41,81,2730.89,DECLINING,Пересмотреть — малый объём
+774,Корпорация молодости,False,0,DECLINING_SMALL,SKIP,LOW,508009,-39.88,3137,1109.78,DECLINING,Пропустить — малый объём
+775,Marffa,False,0,DECLINING_SMALL,SKIP,LOW,506129,-67.46,28,1084.69,DECLINING,Пропустить — малый объём
+776,Pure Aromas,False,0,DECLINING_SMALL,SKIP,LOW,504434,-87.37,1660,824.89,DECLINING,Пропустить — малый объём
+777,Мой флакон,False,0,STABLE_SMALL,SKIP,LOW,494756,4.92,2520,1397.49,STABLE,Пропустить — малый объём
+778,LOCHERBER MILANO,False,0,DECLINING_SMALL,SKIP,LOW,484297,-100.00,174,8672.59,HARD_BLOCK,Пропустить — малый объём
+780,LULU perfume,False,0,STABLE_SMALL,SKIP,LOW,470709,-7.31,15,652.14,STABLE,Пропустить — малый объём
+781,Estee Lauder,False,0,DECLINING_SMALL,SKIP,LOW,465992,-89.62,179,5478.22,DECLINING,Пропустить — малый объём
+782,Камали,False,0,DECLINING_SMALL,SKIP,LOW,464199,-62.29,86,666.19,DECLINING,Пропустить — малый объём
+783,Kajal,False,0,DECLINING_SMALL,SKIP,LOW,458459,-50.59,526,1734.68,DECLINING,Пропустить — малый объём
+784,RicHarD maison de parfum,False,0,STABLE_SMALL,SKIP,LOW,458347,-7.91,94,1771.57,STABLE,Пропустить — малый объём
+787,laboratorio olfattivo,True,17,DECLINING_SMALL,REVIEW,LOW,450088,-100.00,3,7600.33,HARD_BLOCK,Пересмотреть — малый объём
+789,Armelle,False,0,DECLINING_SMALL,SKIP,LOW,448390,-41.74,80,1407.30,DECLINING,Пропустить — малый объём
+790,CHRISTIAN DIIOR,False,0,DECLINING_SMALL,SKIP,LOW,447224,-82.09,76,2350.28,DECLINING,Пропустить — малый объём
+791,ZIMAYA,False,0,STABLE_SMALL,SKIP,LOW,437107,8.76,560,2160.91,STABLE,Пропустить — малый объём
+792,Дом парфюма,False,0,DECLINING_SMALL,SKIP,LOW,429481,-22.26,174,829.70,STABLE,Пропустить — малый объём
+793,GIVАNCHY,False,0,DECLINING_SMALL,SKIP,LOW,418830,-63.92,24,2753.78,DECLINING,Пропустить — малый объём
+794,d'Alba,False,0,DECLINING_SMALL,SKIP,LOW,414613,-100.00,1,2119.00,HARD_BLOCK,Пропустить — малый объём
+796,AG Perfum,False,0,DECLINING_SMALL,SKIP,LOW,406101,-100.00,241,2360.72,HARD_BLOCK,Пропустить — малый объём
+797,Perfume Loung,False,0,DECLINING_SMALL,SKIP,LOW,403478,-93.28,1127,903.95,DECLINING,Пропустить — малый объём
+798,MÉMOIRES D'AMOUR,False,0,DECLINING_SMALL,SKIP,LOW,401770,-80.64,9,24640.67,HARD_BLOCK,Пропустить — малый объём
+799,POUR POUR,False,0,STABLE_SMALL,SKIP,LOW,400340,-16.23,1928,1031.69,STABLE,Пропустить — малый объём
+800,Truefitt & Hill,False,0,DECLINING_SMALL,SKIP,LOW,389818,-100.00,16,9933.75,HARD_BLOCK,Пропустить — малый объём
+801,TOPTOP,False,0,DECLINING_SMALL,SKIP,LOW,386249,-79.87,2,7552.50,DECLINING,Пропустить — малый объём
+802,REANISA,False,0,DECLINING_SMALL,SKIP,LOW,383944,-36.88,18,394.00,DECLINING,Пропустить — малый объём
+803,parfam Clinique,False,0,DECLINING_SMALL,SKIP,LOW,383633,-100.00,3,4407.50,HARD_BLOCK,Пропустить — малый объём
+804,WARS,False,0,DECLINING_SMALL,SKIP,LOW,381612,-25.09,32,719.12,STABLE,Пропустить — малый объём
+806,GUESS Parfums,False,0,DECLINING_SMALL,SKIP,LOW,380400,-100.00,30,2901.00,HARD_BLOCK,Пропустить — малый объём
+807,L.N Atelier Parfumes,False,0,DECLINING_SMALL,SKIP,LOW,377950,-79.87,2,7672.50,DECLINING,Пропустить — малый объём
+808,мери кей,False,0,DECLINING_SMALL,SKIP,LOW,373265,-100.00,32,3040.83,HARD_BLOCK,Пропустить — малый объём
+809,PANDA PARFUM OFFICIAL,False,0,DECLINING_SMALL,SKIP,LOW,373148,-47.93,197,6327.81,DECLINING,Пропустить — малый объём
+810,Gamma Doro,False,0,DECLINING_SMALL,SKIP,LOW,370733,-39.41,94,3721.78,DECLINING,Пропустить — малый объём
+811,Coty,False,0,DECLINING_SMALL,SKIP,LOW,368067,-53.47,96,3313.52,DECLINING,Пропустить — малый объём
+813,AROMA PROVOKATOR,False,0,STABLE_SMALL,SKIP,LOW,360896,10.17,10703,497.37,SOFT_BLOCK,Пропустить — малый объём
+814,VIKTORIA SECRET,False,0,STABLE_SMALL,SKIP,LOW,356712,-10.12,20,2263.57,STABLE,Пропустить — малый объём
+815,DE LAVIE PARFUMS,False,0,DECLINING_SMALL,SKIP,LOW,353443,-47.02,81,7945.39,DECLINING,Пропустить — малый объём
+817,Murtazaalini,False,0,DECLINING_SMALL,SKIP,LOW,341358,-39.36,2,1475.00,DECLINING,Пропустить — малый объём
+818,Новогодняя Распродажа,False,0,STABLE_SMALL,SKIP,LOW,339642,-13.68,605,618.35,STABLE,Пропустить — малый объём
+819,Armaniy,False,0,DECLINING_SMALL,SKIP,LOW,338507,-67.74,14,2044.86,HARD_BLOCK,Пропустить — малый объём
+820,Samak_Market,False,0,DECLINING_SMALL,SKIP,LOW,336753,-100.00,44,3266.00,HARD_BLOCK,Пропустить — малый объём
+821,ПРОБНИКИ ДУХИ,False,0,STABLE_SMALL,SKIP,LOW,334316,3.41,21004,1533.28,SOFT_BLOCK,Пропустить — малый объём
+822,Famous Fragrance,False,0,DECLINING_SMALL,SKIP,LOW,333741,-36.20,256,1198.32,DECLINING,Пропустить — малый объём
+823,DOLCE I GABBANA,False,0,DECLINING_SMALL,SKIP,LOW,331045,-85.82,102,2330.00,HARD_BLOCK,Пропустить — малый объём
+824,ГУРМАНДИЗ,False,0,DECLINING_SMALL,SKIP,LOW,328079,-86.27,5,1714.80,DECLINING,Пропустить — малый объём
+825,Orens,False,0,DECLINING_SMALL,SKIP,LOW,326439,-100.00,21,9491.76,HARD_BLOCK,Пропустить — малый объём
+826,TILIN,False,0,DECLINING_SMALL,SKIP,LOW,324813,-48.31,898,561.47,DECLINING,Пропустить — малый объём
+827,Тройной одеколон,False,0,DECLINING_SMALL,SKIP,LOW,323474,-52.06,68,379.12,SOFT_BLOCK,Пропустить — малый объём
+828,avon kamilla,False,0,STABLE_SMALL,SKIP,LOW,323112,14.39,24,1236.45,STABLE_RISING,Пропустить — малый объём
+829,Supreme parfume.,False,0,DECLINING_SMALL,SKIP,LOW,322993,-53.49,375,656.53,DECLINING,Пропустить — малый объём
+830,MISS FLORA,False,0,DECLINING_SMALL,SKIP,LOW,322411,-94.01,12,3821.58,DECLINING,Пропустить — малый объём
+832,EYFEL PERFUME,False,0,DECLINING_SMALL,SKIP,LOW,321921,-100.00,124,1085.09,HARD_BLOCK,Пропустить — малый объём
+833,Solomon Shop 30 ml org,False,0,STABLE_SMALL,SKIP,LOW,318178,-17.58,50,797.16,STABLE,Пропустить — малый объём
+834,Escentric Molecule,False,0,DECLINING_SMALL,SKIP,LOW,317717,-60.78,10,4295.00,DECLINING,Пропустить — малый объём
+835,Floral Odor,False,0,DECLINING_SMALL,SKIP,LOW,314067,-100.00,4,238.75,HARD_BLOCK,Пропустить — малый объём
+836,ZALMAN&ROZENLIFE,False,0,DECLINING_SMALL,SKIP,LOW,312998,-86.07,21,1213.38,DECLINING,Пропустить — малый объём
+837,Euro vip 30 ml Solomon shop,False,0,DECLINING_SMALL,SKIP,LOW,310104,-82.25,110,642.96,DECLINING,Пропустить — малый объём
+838,AVON R,False,0,DECLINING_SMALL,SKIP,LOW,308530,-53.49,40,1153.33,DECLINING,Пропустить — малый объём
+842,MYNA parfume,False,0,DECLINING_SMALL,SKIP,LOW,293204,-84.27,65,2226.42,DECLINING,Пропустить — малый объём
+843,Fleur de Parfume,False,0,DECLINING_SMALL,SKIP,LOW,292572,-85.68,27,404.56,DECLINING,Пропустить — малый объём
+844,Подарочный женский набор,False,0,DECLINING_SMALL,SKIP,LOW,286414,-57.16,62,2724.84,DECLINING,Пропустить — малый объём
+845,JILO professional,False,0,DECLINING_SMALL,SKIP,LOW,284500,-72.40,10,782.00,DECLINING,Пропустить — малый объём
+846,Muhajir,False,0,STABLE_SMALL,SKIP,LOW,284090,-2.13,386,1555.12,STABLE,Пропустить — малый объём
+847,LEGACY of the EMPIRE,False,0,DECLINING_SMALL,SKIP,LOW,281202,-53.68,198,784.46,DECLINING,Пропустить — малый объём
+848,L'Eau,False,0,DECLINING_SMALL,SKIP,LOW,280854,-38.56,912,1172.23,DECLINING,Пропустить — малый объём
+849,KING,False,0,DECLINING_SMALL,SKIP,LOW,278726,-96.68,26,1261.43,DECLINING,Пропустить — малый объём
+850,ManKum,False,0,DECLINING_SMALL,SKIP,LOW,277889,-84.27,48,1967.33,DECLINING,Пропустить — малый объём
+851,подарочный набор духов,False,0,DECLINING_SMALL,SKIP,LOW,270131,-86.58,288,4576.77,DECLINING,Пропустить — малый объём
+852,Сила Сибири здоровье,False,0,DECLINING_SMALL,SKIP,LOW,269576,-95.84,327,2040.10,HARD_BLOCK,Пропустить — малый объём
+853,L'ERBOLARIO,False,0,DECLINING_SMALL,SKIP,LOW,262285,-85.41,60,4004.39,DECLINING,Пропустить — малый объём
+854,lada perfume,False,0,STABLE_SMALL,SKIP,LOW,262173,-17.34,2550,320.00,STABLE,Пропустить — малый объём
+855,A+D Solomon shop,False,0,DECLINING_SMALL,SKIP,LOW,259843,-40.28,332,2059.69,DECLINING,Пропустить — малый объём
+856,Mauboussin,True,10,STABLE_SMALL,REVIEW,LOW,258545,-16.11,319,4138.48,STABLE,Пересмотреть — малый объём
+857,ARTMEL,False,0,DECLINING_SMALL,SKIP,LOW,258395,-39.47,341,1359.83,DECLINING,Пропустить — малый объём
+858,USO Paris,False,0,DECLINING_SMALL,SKIP,LOW,257939,-66.67,162,3784.19,DECLINING,Пропустить — малый объём
+862,Том Форд,False,0,DECLINING_SMALL,SKIP,LOW,253649,-94.94,146,1751.12,DECLINING,Пропустить — малый объём
+863,Пробник оригинал,False,0,STABLE_SMALL,SKIP,LOW,253612,-16.84,1183,822.21,STABLE,Пропустить — малый объём
+864,Mary Kay Мэри Кей,False,0,DECLINING_SMALL,SKIP,LOW,253534,-97.48,100,2448.15,HARD_BLOCK,Пропустить — малый объём
+866,Aromazone,False,0,STABLE_SMALL,SKIP,LOW,253007,4.21,1000,2394.48,STABLE,Пропустить — малый объём
+867,Gourmandise,False,0,DECLINING_SMALL,SKIP,LOW,252012,-92.37,10,1255.70,DECLINING,Пропустить — малый объём
+868,"Lacoste,.",False,0,DECLINING_SMALL,SKIP,LOW,251771,-100.00,5,8392.40,HARD_BLOCK,Пропустить — малый объём
+869,Тестер,False,0,DECLINING_SMALL,SKIP,LOW,249369,-33.04,8168,1164.64,SOFT_BLOCK,Пропустить — малый объём
+870,VERUM PERFUMERY,False,0,DECLINING_SMALL,SKIP,LOW,248903,-36.29,3094,326.88,DECLINING,Пропустить — малый объём
+871,Point perfume,False,0,DECLINING_SMALL,SKIP,LOW,245594,-100.00,24,512.29,HARD_BLOCK,Пропустить — малый объём
+872,CHRIS CARSON,False,0,STABLE_SMALL,SKIP,LOW,245561,16.65,74,451.08,STABLE_RISING,Пропустить — малый объём
+873,Kayanur esans,False,0,STABLE_SMALL,SKIP,LOW,243935,-6.77,54,431.15,STABLE,Пропустить — малый объём
+874,Clubman Pinaud,False,0,DECLINING_SMALL,SKIP,LOW,243069,-69.95,14,1236.00,DECLINING,Пропустить — малый объём
+875,Mongu,False,0,DECLINING_SMALL,SKIP,LOW,242971,-96.07,58,2243.83,DECLINING,Пропустить — малый объём
+877,Cologne Plus,False,0,DECLINING_SMALL,SKIP,LOW,242688,-100.00,10,5651.00,HARD_BLOCK,Пропустить — малый объём
+879,Christian Lacroix,True,10,DECLINING_SMALL,REVIEW,LOW,236568,-25.04,36,6430.86,STABLE,Пересмотреть — малый объём
+880,Rance 1795,True,1,DECLINING_SMALL,REVIEW,LOW,236042,-61.28,19,8762.47,DECLINING,Пересмотреть — малый объём
+881,Bisamed,False,0,DECLINING_SMALL,SKIP,LOW,232579,-90.03,57,2471.64,DECLINING,Пропустить — малый объём
+882,Syndicate,False,0,DECLINING_SMALL,SKIP,LOW,232198,-100.00,10,646.33,HARD_BLOCK,Пропустить — малый объём
+883,KORLOFF PARIS,True,61,STABLE_SMALL,REVIEW,LOW,230731,-9.23,7,5829.00,STABLE,Пересмотреть — малый объём
+885,Amina professional,False,0,STABLE_SMALL,SKIP,LOW,230436,2.10,14,728.00,STABLE,Пропустить — малый объём
+887,BURRBERRY,False,0,DECLINING_SMALL,SKIP,LOW,229212,-27.45,84,2845.16,STABLE,Пропустить — малый объём
+889,PHILIPP PLEIN,False,0,DECLINING_SMALL,SKIP,LOW,225690,-56.61,90,5134.89,DECLINING,Пропустить — малый объём
+891,Royal Oil,False,0,DECLINING_SMALL,SKIP,LOW,224237,-100.00,9,465.00,HARD_BLOCK,Пропустить — малый объём
+892,Apaya Store,False,0,DECLINING_SMALL,SKIP,LOW,224138,-41.72,14,647.43,DECLINING,Пропустить — малый объём
+893,EL COSMETICS,False,0,DECLINING_SMALL,SKIP,LOW,222830,-100.00,38,817.28,HARD_BLOCK,Пропустить — малый объём
+894,KiVi Beauty,False,0,STABLE_SMALL,SKIP,LOW,221286,19.07,87,1102.33,STABLE_RISING,Пропустить — малый объём
+895,Raspito,False,0,DECLINING_SMALL,SKIP,LOW,220499,-32.51,279,1334.41,DECLINING,Пропустить — малый объём
+897,vparfume,False,0,DECLINING_SMALL,SKIP,LOW,219408,-54.73,3999,343.62,DECLINING,Пропустить — малый объём
+898,Festiva,False,0,STABLE_SMALL,SKIP,LOW,211301,19.44,31,1623.00,STABLE_RISING,Пропустить — малый объём
+899,DAR Perfum,False,0,DECLINING_SMALL,SKIP,LOW,211110,-75.80,21,1854.43,HARD_BLOCK,Пропустить — малый объём
+900,Parfam-Clinique,False,0,DECLINING_SMALL,SKIP,LOW,210703,-100.00,2,3549.50,HARD_BLOCK,Пропустить — малый объём
+903,Люксовый аромат,False,0,STABLE_SMALL,SKIP,LOW,207366,-17.49,1564,1847.38,SOFT_BLOCK,Пропустить — малый объём
+906,LORENTI/ЛОРЕНТИ,False,0,DECLINING_SMALL,SKIP,LOW,202863,-100.00,18,7200.00,HARD_BLOCK,Пропустить — малый объём
+907,Lux collection,False,0,DECLINING_SMALL,SKIP,LOW,202602,-91.61,22,1197.73,DECLINING,Пропустить — малый объём
+908,Мист для тела/Спрей для тела,False,0,DECLINING_SMALL,SKIP,LOW,200891,-80.86,18,774.00,DECLINING,Пропустить — малый объём
+910,ERSAG G,False,0,DECLINING_SMALL,SKIP,LOW,196013,-81.70,7,3549.71,HARD_BLOCK,Пропустить — малый объём
+912,Ожен,False,0,STABLE_SMALL,SKIP,LOW,193965,-18.74,16,438.25,STABLE,Пропустить — малый объём
+913,Les Soeurs de Noe,False,0,DECLINING_SMALL,SKIP,LOW,191396,-100.00,43,5992.67,HARD_BLOCK,Пропустить — малый объём
+914,Avon GN,False,0,STABLE_SMALL,SKIP,LOW,189892,11.85,37,1059.15,STABLE_RISING,Пропустить — малый объём
+915,Версаче,False,0,DECLINING_SMALL,SKIP,LOW,186952,-100.00,28,2290.14,HARD_BLOCK,Пропустить — малый объём
+916,D&Z Aroma,False,0,STABLE_SMALL,SKIP,LOW,186453,7.86,15,2042.00,STABLE,Пропустить — малый объём
+917,Favorite&W&Brand,False,0,DECLINING_SMALL,SKIP,LOW,183812,-29.25,1210,171.22,STABLE,Пропустить — малый объём
+918,Bill Blass,True,32,DECLINING_SMALL,REVIEW,LOW,183804,-90.93,40,1818.85,HARD_BLOCK,Пересмотреть — малый объём
+919,Cosa Nostra,False,0,DECLINING_SMALL,SKIP,LOW,182174,-100.00,12,1298.70,HARD_BLOCK,Пропустить — малый объём
+920,Miss_Oliya,False,0,DECLINING_SMALL,SKIP,LOW,181581,-100.00,4,1479.00,HARD_BLOCK,Пропустить — малый объём
+921,Mary Kay stratos,False,0,DECLINING_SMALL,SKIP,LOW,180334,-100.00,1,2501.00,HARD_BLOCK,Пропустить — малый объём
+922,Organell,False,0,STABLE_SMALL,SKIP,LOW,179962,18.24,154,402.03,STABLE_RISING,Пропустить — малый объём
+923,AVON A,False,0,STABLE_SMALL,SKIP,LOW,179241,-1.72,35,1126.43,STABLE,Пропустить — малый объём
+925,Givenchi,False,0,DECLINING_SMALL,SKIP,LOW,176934,-38.78,26,1513.23,DECLINING,Пропустить — малый объём
+926,Mary key,False,0,DECLINING_SMALL,SKIP,LOW,176879,-100.00,12,323.00,HARD_BLOCK,Пропустить — малый объём
+927,Parfum Louis Armand,False,0,DECLINING_SMALL,SKIP,LOW,175303,-100.00,18,433.67,HARD_BLOCK,Пропустить — малый объём
+928,Oriflaime,False,0,DECLINING_SMALL,SKIP,LOW,172934,-92.54,172,1487.53,DECLINING,Пропустить — малый объём
+929,Parfum shop,False,0,STABLE_SMALL,SKIP,LOW,166024,4.28,249,269.60,STABLE,Пропустить — малый объём
+931,SISLEY,True,3,STABLE_SMALL,REVIEW,LOW,163982,-8.48,34,2522.06,STABLE,Пересмотреть — малый объём
+934,aksa,False,0,DECLINING_SMALL,SKIP,LOW,158253,-69.03,12,476.67,DECLINING,Пропустить — малый объём
+935,Maurer & Wirtz,False,0,DECLINING_SMALL,SKIP,LOW,157268,-72.42,200,2619.05,SOFT_BLOCK,Пропустить — малый объём
+938,Selection Boutigue,False,0,DECLINING_SMALL,SKIP,LOW,154933,-39.60,110,1109.71,DECLINING,Пропустить — малый объём
+939,TOM FORD PARFUMES,False,0,DECLINING_SMALL,SKIP,LOW,153362,-44.95,166,1825.55,IP_RISK_SANCTIONED,Пропустить — малый объём
+940,The Niche,False,0,DECLINING_SMALL,SKIP,LOW,151580,-66.22,74,1030.96,DECLINING,Пропустить — малый объём
+942,Tiffany,True,19,DECLINING_SMALL,REVIEW,LOW,150048,-44.84,102,1304.04,DECLINING,Пересмотреть — малый объём
+943,Cerutti,False,0,DECLINING_SMALL,SKIP,LOW,150017,-61.61,22,1398.45,DECLINING,Пропустить — малый объём
+944,CONSTANCIA,False,0,DECLINING_SMALL,SKIP,LOW,147971,-40.55,19,357.00,DECLINING,Пропустить — малый объём
+945,Luxury Perfume Collection,False,0,DECLINING_SMALL,SKIP,LOW,146549,-35.55,413,433.33,DECLINING,Пропустить — малый объём
+946,Roxelis,False,0,DECLINING_SMALL,SKIP,LOW,145180,-32.89,93,534.08,DECLINING,Пропустить — малый объём
+947,Bargello,False,0,DECLINING_SMALL,SKIP,LOW,142410,-100.00,40,2636.00,HARD_BLOCK,Пропустить — малый объём
+948,VIP collection Solomon shop,False,0,DECLINING_SMALL,SKIP,LOW,140856,-100.00,52,2546.58,HARD_BLOCK,Пропустить — малый объём
+949,Exploratrice,False,0,DECLINING_SMALL,SKIP,LOW,140407,-44.59,847,1162.60,DECLINING,Пропустить — малый объём
+950,VISSTY PERFUMERY,False,0,DECLINING_SMALL,SKIP,LOW,138640,-33.47,972,186.45,DECLINING,Пропустить — малый объём
+952,mari kai,False,0,DECLINING_SMALL,SKIP,LOW,134881,-100.00,1,2501.00,HARD_BLOCK,Пропустить — малый объём
+953,OAroma,False,0,DECLINING_SMALL,SKIP,LOW,134816,-90.50,111,2167.64,HARD_BLOCK,Пропустить — малый объём
+955,BOTAVIKOS,False,0,STABLE_SMALL,SKIP,LOW,132986,11.85,30,660.67,STABLE_RISING,Пропустить — малый объём
+956,LUZI AG,False,0,DECLINING_SMALL,SKIP,LOW,132564,-54.79,167,777.78,DECLINING,Пропустить — малый объём
+958,CHRONIC MEN,False,0,STABLE_SMALL,SKIP,LOW,131864,17.44,6,1274.33,STABLE_RISING,Пропустить — малый объём
+959,Ichy perfumery,False,0,DECLINING_SMALL,SKIP,LOW,131813,-54.18,373,178.14,DECLINING,Пропустить — малый объём
+960,vatan,False,0,DECLINING_SMALL,SKIP,LOW,130944,-43.10,4,539.50,DECLINING,Пропустить — малый объём
+961,YOUR SALE,False,0,DECLINING_SMALL,SKIP,LOW,130799,-64.41,120,1383.90,DECLINING,Пропустить — малый объём
+963,SPADA,False,0,DECLINING_SMALL,SKIP,LOW,127138,-100.00,12,3764.50,HARD_BLOCK,Пропустить — малый объём
+964,CHIBA FEHU&DAGAZ,False,0,STABLE_SMALL,SKIP,LOW,126411,-11.61,2026,505.70,SOFT_BLOCK,Пропустить — малый объём
+965,Luchi,False,0,STABLE_SMALL,SKIP,LOW,126298,7.16,35,561.17,STABLE,Пропустить — малый объём
+969,Женский парфюм на распив,False,0,STABLE_SMALL,SKIP,LOW,120801,-11.70,176,1258.22,STABLE,Пропустить — малый объём
+970,ПАРФЮМЕРИЯ,False,0,DECLINING_SMALL,SKIP,LOW,120766,-85.62,46,1544.76,HARD_BLOCK,Пропустить — малый объём
+971,What We Do Is Secret,False,0,DECLINING_SMALL,SKIP,LOW,120106,-100.00,30,6934.75,HARD_BLOCK,Пропустить — малый объём
+973,Silvercat.me,False,0,DECLINING_SMALL,SKIP,LOW,118651,-100.00,7,702.86,HARD_BLOCK,Пропустить — малый объём
+974,Rudy Profumi,False,0,DECLINING_SMALL,SKIP,LOW,118317,-21.35,16,3483.31,STABLE,Пропустить — малый объём
+975,Parf Mall,False,0,STABLE_SMALL,SKIP,LOW,117647,2.95,1328,749.60,SOFT_BLOCK,Пропустить — малый объём
+977,LANCOMME,False,0,DECLINING_SMALL,SKIP,LOW,116329,-66.44,56,5943.90,HARD_BLOCK,Пропустить — малый объём
+978,BEAUTY MARKET,False,0,DECLINING_SMALL,SKIP,LOW,115723,-38.37,159,1268.15,HARD_BLOCK,Пропустить — малый объём
+979,PARFUM_ATOMIC,False,0,DECLINING_SMALL,SKIP,LOW,115615,-52.43,102,459.82,DECLINING,Пропустить — малый объём
+980,ZEPTER,False,0,DECLINING_SMALL,SKIP,LOW,115376,-100.00,8,18469.75,HARD_BLOCK,Пропустить — малый объём
+981,Christian Louboutin,False,0,DECLINING_SMALL,SKIP,LOW,115076,-81.70,26,1560.00,DECLINING,Пропустить — малый объём
+982,Армани аква диджой хоум,False,0,DECLINING_SMALL,SKIP,LOW,114654,-32.89,4,2229.50,DECLINING,Пропустить — малый объём
+983,Abar,False,0,DECLINING_SMALL,SKIP,LOW,114573,-32.27,132,292.33,DECLINING,Пропустить — малый объём
+984,Collection-love,False,0,STABLE_SMALL,SKIP,LOW,114111,15.17,98,393.49,STABLE_RISING,Пропустить — малый объём
+985,AVON от Soliha,False,0,STABLE_SMALL,SKIP,LOW,113866,-9.04,22,1605.22,STABLE,Пропустить — малый объём
+986,Baldessarini .,False,0,STABLE_SMALL,SKIP,LOW,113581,19.84,23,5256.37,STABLE_RISING,Пропустить — малый объём
+987,Katrinkaparfumer,False,0,STABLE_SMALL,SKIP,LOW,110646,2.62,808,984.93,STABLE,Пропустить — малый объём
+989,Oriflame YN,False,0,STABLE_SMALL,SKIP,LOW,108517,10.10,1,1164.00,STABLE_RISING,Пропустить — малый объём
+990,Диор,False,0,DECLINING_SMALL,SKIP,LOW,108128,-56.14,6,543.33,DECLINING,Пропустить — малый объём
+991,ОРИФЛЕЙМ МИСС ЖОРДАНИ FK,False,0,DECLINING_SMALL,SKIP,LOW,107720,-65.68,2,2684.00,HARD_BLOCK,Пропустить — малый объём
+992,Luxparfum_,False,0,DECLINING_SMALL,SKIP,LOW,107716,-83.01,67,731.95,DECLINING,Пропустить — малый объём
+993,тестер 33 мл,False,0,DECLINING_SMALL,SKIP,LOW,107645,-26.56,57,331.71,STABLE,Пропустить — малый объём
+994,Taboo,False,0,DECLINING_SMALL,SKIP,LOW,107538,-38.27,80,2028.26,DECLINING,Пропустить — малый объём
+996,Aroma Fetish,False,0,DECLINING_SMALL,SKIP,LOW,105217,-74.51,32,1258.44,HARD_BLOCK,Пропустить — малый объём
+998,Chakra Perfume,False,0,DECLINING_SMALL,SKIP,LOW,103935,-100.00,5,1653.00,HARD_BLOCK,Пропустить — малый объём
+999,REPUTE,False,0,DECLINING_SMALL,SKIP,LOW,102064,-100.00,2,1181.50,HARD_BLOCK,Пропустить — малый объём
+1000,Udumbara,False,0,DECLINING_SMALL,SKIP,LOW,101983,-100.00,36,2132.61,HARD_BLOCK,Пропустить — малый объём
+1001,Bvlgari .,False,0,DECLINING_SMALL,SKIP,LOW,101349,-61.28,9,105440.70,HARD_BLOCK,Пропустить — малый объём
+1003,Bvlgari Parfum,False,0,DECLINING_SMALL,SKIP,LOW,100339,-100.00,2,3820.00,HARD_BLOCK,Пропустить — малый объём
+1004,набор пробников,False,0,DECLINING_SMALL,SKIP,LOW,100075,-86.93,12,1520.00,HARD_BLOCK,Пропустить — малый объём
+14,Valentino,True,4,CASH_COW,MAINTAIN,MEDIUM,233492269,8.99,1785,3501.48,STABLE,Поддерживать — стабильная выручка
+19,Burberry,True,232,CASH_COW,MAINTAIN,MEDIUM,216478847,10.61,6386,4258.26,STABLE_RISING,Поддерживать — стабильная выручка
+27,Bvlgari,True,103,CASH_COW,MAINTAIN,MEDIUM,183192890,16.72,7147,4859.63,STABLE_RISING,Поддерживать — стабильная выручка
+31,trussardi,True,186,CASH_COW,MAINTAIN,MEDIUM,167463924,-13.00,13394,4522.27,STABLE,Поддерживать — стабильная выручка
+39,NASOMATTO,True,1,CASH_COW,MAINTAIN,MEDIUM,136049162,-14.64,2243,4095.14,STABLE,Поддерживать — стабильная выручка
+44,Juliette has a Gun,True,261,CASH_COW,MAINTAIN,MEDIUM,125147064,-14.94,6106,6682.10,STABLE,Поддерживать — стабильная выручка
+45,Jimmy Choo,True,180,CASH_COW,MAINTAIN,MEDIUM,122411396,-17.64,4967,4778.86,STABLE,Поддерживать — стабильная выручка
+75,Salvatore Ferragamo,True,305,CASH_COW,MAINTAIN,MEDIUM,80921408,10.31,4998,4969.03,STABLE_RISING,Поддерживать — стабильная выручка
+84,Lancome,True,19,CASH_COW,MAINTAIN,MEDIUM,70622207,9.40,7943,3784.75,STABLE,Поддерживать — стабильная выручка
+99,Jacques Bogart,True,62,CASH_COW,MAINTAIN,MEDIUM,56591507,6.37,876,3351.93,STABLE,Поддерживать — стабильная выручка
+119,Rochas,True,119,CASH_COW,MAINTAIN,MEDIUM,48340830,-6.09,1687,5977.39,STABLE,Поддерживать — стабильная выручка
+131,Abercrombie & Fitch,True,137,CASH_COW,MAINTAIN,MEDIUM,44037948,-0.74,2898,4622.47,STABLE,Поддерживать — стабильная выручка
+133,Giardino Benessere,True,41,CASH_COW,MAINTAIN,MEDIUM,42483086,-13.65,219,14436.18,STABLE,Поддерживать — стабильная выручка
+136,VILHELM PARFUMERIE,True,16,CASH_COW,MAINTAIN,MEDIUM,41156600,-14.18,3486,10999.85,STABLE,Поддерживать — стабильная выручка
+144,Baldessarini,True,25,CASH_COW,MAINTAIN,MEDIUM,38129171,-8.66,2574,4532.80,STABLE,Поддерживать — стабильная выручка
+146,Xerjoff,True,58,CASH_COW,MAINTAIN,MEDIUM,37865852,16.63,3602,7492.38,STABLE_RISING,Поддерживать — стабильная выручка
+152,Nina Ricci,True,100,CASH_COW,MAINTAIN,MEDIUM,36344358,0.49,2586,5096.56,STABLE,Поддерживать — стабильная выручка
+154,GUESS,True,77,CASH_COW,MAINTAIN,MEDIUM,35708378,-18.08,1440,4148.26,STABLE,Поддерживать — стабильная выручка
+158,elizabeth arden,True,212,CASH_COW,MAINTAIN,MEDIUM,34150914,7.59,3632,2804.53,STABLE,Поддерживать — стабильная выручка
+171,Gianni Versace,True,201,CASH_COW,MAINTAIN,MEDIUM,30414689,-16.97,204,5804.12,STABLE,Поддерживать — стабильная выручка
+185,SALVADOR DALI,True,82,CASH_COW,MAINTAIN,MEDIUM,28699875,-6.06,2022,3549.64,STABLE,Поддерживать — стабильная выручка
+200,Coach,True,46,CASH_COW,MAINTAIN,MEDIUM,24570564,14.84,1594,5476.80,STABLE_RISING,Поддерживать — стабильная выручка
+202,Nishane,True,1,CASH_COW,MAINTAIN,MEDIUM,24371638,-10.67,971,9737.27,STABLE,Поддерживать — стабильная выручка
+211,sergio tacchini,True,26,CASH_COW,MAINTAIN,MEDIUM,23013326,-11.09,1722,2882.53,STABLE,Поддерживать — стабильная выручка
+216,MONT BLANC,True,126,CASH_COW,MAINTAIN,MEDIUM,21544440,15.65,603,4292.48,STABLE_RISING,Поддерживать — стабильная выручка
+225,DAVIDOFF,True,94,CASH_COW,MAINTAIN,MEDIUM,20479002,12.70,828,4295.54,STABLE_RISING,Поддерживать — стабильная выручка
+229,Gian Marco Venturi,True,63,CASH_COW,MAINTAIN,MEDIUM,19665643,-1.49,1515,2442.14,STABLE,Поддерживать — стабильная выручка
+232,Sergio Nero,True,8,CASH_COW,MAINTAIN,MEDIUM,19181298,-2.11,2728,1005.83,STABLE,Поддерживать — стабильная выручка
+240,CERRUTI,True,62,CASH_COW,MAINTAIN,MEDIUM,18203577,-11.85,1213,3682.57,STABLE,Поддерживать — стабильная выручка
+251,YOHJI YAMAMOTO,True,67,CASH_COW,MAINTAIN,MEDIUM,16508717,15.69,1242,4541.63,STABLE_RISING,Поддерживать — стабильная выручка
+254,SHISEIDO,True,38,CASH_COW,MAINTAIN,MEDIUM,16309156,-2.37,605,7579.36,STABLE,Поддерживать — стабильная выручка
+271,FRANCK BOCLET,True,152,CASH_COW,MAINTAIN,MEDIUM,14860507,-19.32,1103,6164.54,STABLE,Поддерживать — стабильная выручка
+274,Angel Schlesser,True,56,CASH_COW,MAINTAIN,MEDIUM,14624079,-12.15,1430,4292.07,STABLE,Поддерживать — стабильная выручка
+284,DONNA KARAN,True,104,CASH_COW,MAINTAIN,MEDIUM,13377024,8.96,397,5246.39,STABLE,Поддерживать — стабильная выручка
+285,Carner Barcelona,True,83,CASH_COW,MAINTAIN,MEDIUM,13090939,-17.15,2160,5428.88,STABLE,Поддерживать — стабильная выручка
+303,Alfred Dunhill,True,80,CASH_COW,MAINTAIN,MEDIUM,12397856,1.49,292,4971.81,STABLE,Поддерживать — стабильная выручка
+308,BYBOZO,True,6,CASH_COW,MAINTAIN,MEDIUM,11951977,-17.85,1120,5479.70,STABLE,Поддерживать — стабильная выручка
+316,Banana Republic,True,107,CASH_COW,MAINTAIN,MEDIUM,11511853,8.77,556,4434.59,STABLE,Поддерживать — стабильная выручка
+330,Laura Biagiotti,True,46,CASH_COW,MAINTAIN,MEDIUM,10688329,-0.35,291,5118.38,STABLE,Поддерживать — стабильная выручка
+337,Eisenberg,True,78,CASH_COW,MAINTAIN,MEDIUM,10193472,-0.78,1218,7206.03,STABLE,Поддерживать — стабильная выручка
+341,Dsquared2,True,41,CASH_COW,MAINTAIN,MEDIUM,9954302,1.64,290,6806.50,STABLE,Поддерживать — стабильная выручка
+342,prada,True,39,CASH_COW,MAINTAIN,MEDIUM,9953734,18.47,830,4996.48,STABLE_RISING,Поддерживать — стабильная выручка
+349,Loris Azzaro,True,122,CASH_COW,MAINTAIN,MEDIUM,9724632,-19.05,212,5978.04,STABLE,Поддерживать — стабильная выручка
+388,Brioni,True,10,CASH_COW,MAINTAIN,MEDIUM,7258890,8.81,281,7663.31,STABLE,Поддерживать — стабильная выручка
+414,Agent Provocateur,True,44,CASH_COW,MAINTAIN,MEDIUM,6424515,-8.80,540,5972.61,STABLE,Поддерживать — стабильная выручка
+427,LOLITA LEMPICKA,True,52,CASH_COW,MAINTAIN,MEDIUM,5928642,7.68,247,5227.03,STABLE,Поддерживать — стабильная выручка
+441,Jennifer Lopez,True,58,CASH_COW,MAINTAIN,MEDIUM,5339847,9.57,211,4374.84,STABLE,Поддерживать — стабильная выручка
+454,G.A PERFUME,False,0,QUESTION_MARK,ADD,MEDIUM,4996742,54.68,458,1501.87,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+456,Rayhaan Eau De Parfum,False,0,QUESTION_MARK,ADD,MEDIUM,4869317,28.33,51,2259.61,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+462,SVOJ,False,0,QUESTION_MARK,ADD,MEDIUM,4507445,41.35,58,1221.12,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+467,HIOLON,False,0,QUESTION_MARK,ADD,MEDIUM,4359067,73.04,36,1318.71,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+470,Acqua di Parma,True,29,QUESTION_MARK,WATCH,MEDIUM,4260916,26.48,676,5250.00,STABLE_RISING,Наблюдать — расширять после подтверждения тренда
+473,Lovely-Box,False,0,QUESTION_MARK,ADD,MEDIUM,4004678,76.91,652,1605.50,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+477,BestParfume,False,0,QUESTION_MARK,ADD,MEDIUM,3797107,28.19,10268,617.73,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+479,VireLia,False,0,QUESTION_MARK,ADD,MEDIUM,3741172,32.10,550,305.58,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+480,SYNONYME,False,0,QUESTION_MARK,ADD,MEDIUM,3676595,50.83,34,5929.90,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+481,пробники парфюмерные,False,0,QUESTION_MARK,ADD,MEDIUM,3648020,91.83,12552,828.14,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+492,Aromagia original,False,0,QUESTION_MARK,ADD,MEDIUM,3261158,101.94,1654,1754.97,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+502,ARCHITECT DEMIDOFF for men only,False,0,QUESTION_MARK,ADD,MEDIUM,3075141,108.99,26,2705.24,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+518,Royal Misk,False,0,QUESTION_MARK,ADD,MEDIUM,2682519,25.95,142,578.33,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+537,ДУХИ AROMATIQUE,False,0,QUESTION_MARK,ADD,MEDIUM,2400196,180.71,5448,555.75,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+543,PARFUME EXTRA BOUTIQUE,False,0,QUESTION_MARK,ADD,MEDIUM,2330851,37.69,66,757.34,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+554,Parli,False,0,QUESTION_MARK,ADD,MEDIUM,2138059,121.47,110,701.70,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+556,АРОООМИКС,False,0,QUESTION_MARK,ADD,MEDIUM,2119967,62.11,5152,574.34,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+563,Феечка Парфюмерии,False,0,QUESTION_MARK,ADD,MEDIUM,2019096,7571.13,101,551.13,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+565,Monde Parfume,False,0,QUESTION_MARK,ADD,MEDIUM,2013202,50.35,360,275.86,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+568,ПарФФэшн,False,0,QUESTION_MARK,ADD,MEDIUM,1985921,134.36,73,1163.58,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+579,worldparfum,False,0,QUESTION_MARK,ADD,MEDIUM,1845727,356.33,393,1425.63,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+591,Sauvage Aroma,False,0,QUESTION_MARK,ADD,MEDIUM,1766688,35.26,64,459.97,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+593,PHEROLAB,False,0,QUESTION_MARK,ADD,MEDIUM,1762573,74.64,17,1321.29,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+597,люкс духи,False,0,QUESTION_MARK,ADD,MEDIUM,1735035,337.95,1242,1315.47,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+599,ADIOS,False,0,QUESTION_MARK,ADD,MEDIUM,1732766,154.81,61,696.08,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+602,MARLISS,False,0,QUESTION_MARK,ADD,MEDIUM,1700491,124.81,145,1786.10,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+605,POTUTKOV,False,0,QUESTION_MARK,ADD,MEDIUM,1695673,157.88,24,1567.13,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+614,Lera Nena,False,0,QUESTION_MARK,ADD,MEDIUM,1638128,68.27,29,7061.93,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+616,RICH AROMA,False,0,QUESTION_MARK,ADD,MEDIUM,1611866,225.90,237,2578.48,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+621,Maison Crivelli,False,0,QUESTION_MARK,ADD,MEDIUM,1535247,66.74,131,2536.05,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+630,Store12186,False,0,QUESTION_MARK,ADD,MEDIUM,1494601,111.05,39,1057.63,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+631,Zara,False,0,QUESTION_MARK,ADD,MEDIUM,1492362,91.57,364,2237.12,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+635,Селективная коллекция,False,0,QUESTION_MARK,ADD,MEDIUM,1477978,30.05,424,567.80,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+636,Aromaaleks,False,0,QUESTION_MARK,ADD,MEDIUM,1463587,501.53,295,1147.01,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+650,SEINE,False,0,QUESTION_MARK,ADD,MEDIUM,1373635,138.31,28,2677.11,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+669,TRUEFITT&HILL,False,0,QUESTION_MARK,ADD,MEDIUM,1231788,58.95,58,12319.00,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+673,DiVina Terra,False,0,QUESTION_MARK,ADD,MEDIUM,1212598,116.71,24,16099.12,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+674,духи рени/433,False,0,QUESTION_MARK,ADD,MEDIUM,1204798,45.49,1477,2559.06,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+676,Mary kay G,False,0,QUESTION_MARK,ADD,MEDIUM,1200633,71.70,178,4780.67,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+680,Magnum Lucrum,False,0,QUESTION_MARK,ADD,MEDIUM,1180478,140.75,31,801.65,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+683,CLINIQUE,False,0,QUESTION_MARK,ADD,MEDIUM,1174801,42.12,54,7272.67,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+687,TRY PERFUME,False,0,QUESTION_MARK,ADD,MEDIUM,1154878,582.50,2029,521.98,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+689,Aroma-Cosmetics,False,0,QUESTION_MARK,ADD,MEDIUM,1141212,37.23,54,1187.81,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+691,Max Philip,False,0,QUESTION_MARK,ADD,MEDIUM,1135757,106.17,262,2227.42,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+692,Boadicea the Victorious,False,0,QUESTION_MARK,ADD,MEDIUM,1135205,27.88,30,2011.07,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+700,ATKINSONS,True,4,QUESTION_MARK,WATCH,MEDIUM,1075495,202.00,28,11901.50,GROWING_ALT,Наблюдать — расширять после подтверждения тренда
+709,Сладость Ноты,False,0,QUESTION_MARK,ADD,MEDIUM,1009704,889.05,816,771.03,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+710,Theodoros Kalotinis,False,0,QUESTION_MARK,ADD,MEDIUM,1005503,42.23,20,486.70,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+711,SCENT BY SCENT,False,0,QUESTION_MARK,ADD,MEDIUM,994108,29.25,188,753.07,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+713,Emmanuelle Jane,False,0,QUESTION_MARK,ADD,MEDIUM,960192,440.16,36,12718.14,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+716,Acca Kappa,False,0,QUESTION_MARK,ADD,MEDIUM,931743,206.52,50,4189.92,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+723,Osmassino,False,0,QUESTION_MARK,ADD,MEDIUM,835054,70.62,87,987.13,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+724,arbuzova Parfum,False,0,QUESTION_MARK,ADD,MEDIUM,812013,114.37,203,1995.67,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+732,PRESS GURWITZ PERFUMERIE,False,0,QUESTION_MARK,ADD,MEDIUM,733337,24.74,103,3023.54,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+737,TOPSHOP,False,0,QUESTION_MARK,ADD,MEDIUM,688269,42.39,1031,673.68,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+738,Designer Shaik,False,0,QUESTION_MARK,ADD,MEDIUM,687300,488.16,33,2549.68,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+741,Atelier Cologne,True,31,QUESTION_MARK,WATCH,MEDIUM,656760,86.95,598,4958.24,SOFT_BLOCK,Наблюдать — расширять после подтверждения тренда
+742,Giorgio Arrmani,False,0,QUESTION_MARK,ADD,MEDIUM,655420,47.37,180,2725.12,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+750,духи Ганимед,False,0,QUESTION_MARK,ADD,MEDIUM,616533,3402.36,2,3019.50,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+756,MIXIT,False,0,QUESTION_MARK,ADD,MEDIUM,585319,152410.00,3,752.33,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+763,PerfumeJoy,False,0,QUESTION_MARK,ADD,MEDIUM,566002,58.53,572,1514.02,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+765,LIQUIDES IMAGINAIRES,False,0,QUESTION_MARK,ADD,MEDIUM,556229,39.29,74,2292.83,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+767,A&M Parfum,False,0,QUESTION_MARK,ADD,MEDIUM,547000,58.19,398,2269.09,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+768,TUBBEES,False,0,QUESTION_MARK,ADD,MEDIUM,536983,132.18,22,1422.00,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+772,Black Heart,False,0,QUESTION_MARK,ADD,MEDIUM,513137,149.12,43,4986.09,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+779,ARAMIS,True,13,QUESTION_MARK,WATCH,MEDIUM,472750,3423.33,14,12695.29,GROWING_ALT,Наблюдать — расширять после подтверждения тренда
+785,Huggo Boss,False,0,QUESTION_MARK,ADD,MEDIUM,453028,49.93,72,3342.44,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+786,Lanvin.,False,0,QUESTION_MARK,ADD,MEDIUM,452643,106.85,16,3963.81,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+788,Art Parfum,False,0,QUESTION_MARK,ADD,MEDIUM,449473,466.89,11,1122.73,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+795,GIANNI GENTILE,False,0,QUESTION_MARK,ADD,MEDIUM,413810,78.94,88,383.71,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+805,Marmara Barber,False,0,QUESTION_MARK,ADD,MEDIUM,380580,32.46,184,1383.17,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+812,KORLOFF,False,0,QUESTION_MARK,ADD,MEDIUM,365410,20.11,4,4066.00,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+816,VERDii,False,0,QUESTION_MARK,ADD,MEDIUM,351765,51.00,10,16923.00,HARD_BLOCK,Закупить пилотно — ранний растущий бренд
+831,Avon J&A,False,0,QUESTION_MARK,ADD,MEDIUM,322359,100.00,109,895.67,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+839,crazyDanKos,False,0,QUESTION_MARK,ADD,MEDIUM,305481,92.94,1501,571.86,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+840,Maison Berger,False,0,QUESTION_MARK,ADD,MEDIUM,304702,64.13,33,5667.94,HARD_BLOCK,Закупить пилотно — ранний растущий бренд
+841,Obvious,False,0,QUESTION_MARK,ADD,MEDIUM,295201,75.07,48,4733.83,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+859,Givanchy,False,0,QUESTION_MARK,ADD,MEDIUM,256326,42.25,94,2285.60,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+860,ORIFLAME NS,False,0,QUESTION_MARK,ADD,MEDIUM,255788,666.62,78,1554.94,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+861,Уголок парфюма,False,0,QUESTION_MARK,ADD,MEDIUM,254616,97.74,75,3574.94,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+865,Zaragoza,False,0,QUESTION_MARK,ADD,MEDIUM,253050,212.68,310,2214.11,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+876,OilParfum,False,0,QUESTION_MARK,ADD,MEDIUM,242905,26.81,715,372.94,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+878,Пробники оригинал,False,0,QUESTION_MARK,ADD,MEDIUM,242335,81.15,8554,1551.85,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+884,GLORIA PERFUME,False,0,QUESTION_MARK,ADD,MEDIUM,230640,43.81,296,1083.37,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+886,Пробник,False,0,QUESTION_MARK,ADD,MEDIUM,230292,30.06,8978,628.12,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+888,LELAS,False,0,QUESTION_MARK,ADD,MEDIUM,228131,160.34,177,4087.31,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+890,AVON HIT,False,0,QUESTION_MARK,ADD,MEDIUM,225535,64.35,77,1253.73,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+896,AVON эйвон,False,0,QUESTION_MARK,ADD,MEDIUM,220401,41.56,132,1305.15,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+901,SOL DE JANEIRO,False,0,QUESTION_MARK,ADD,MEDIUM,209665,202.42,76,832.68,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+902,KenZzo,False,0,QUESTION_MARK,ADD,MEDIUM,209145,178.87,98,1622.39,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+904,Benetton,True,11,QUESTION_MARK,WATCH,MEDIUM,206624,184.49,19,2601.89,HARD_BLOCK,Наблюдать — расширять после подтверждения тренда
+905,Рисалат,False,0,QUESTION_MARK,ADD,MEDIUM,205817,162.61,1,789.00,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+909,Herve Gambs Paris,True,4,QUESTION_MARK,WATCH,MEDIUM,199249,1158.33,5,5670.40,GROWING_ALT,Наблюдать — расширять после подтверждения тренда
+911,Луна_лу2,False,0,QUESTION_MARK,ADD,MEDIUM,195840,100.00,312,1107.06,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+924,Avon/Эйвон,False,0,QUESTION_MARK,ADD,MEDIUM,177658,409.25,35,1327.85,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+930,1000 Мелочей,False,0,QUESTION_MARK,ADD,MEDIUM,164986,312.51,12,709.83,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+932,BALDESSARINI PARFUMS,True,6,QUESTION_MARK,WATCH,MEDIUM,163806,21.49,28,8260.21,STABLE_RISING,Наблюдать — расширять после подтверждения тренда
+933,Vegas & Co.,False,0,QUESTION_MARK,ADD,MEDIUM,159853,33.29,1016,2147.16,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+936,PALOMA PICASSO,True,36,QUESTION_MARK,WATCH,MEDIUM,156796,130.69,5,3913.00,GROWING_ALT,Наблюдать — расширять после подтверждения тренда
+937,InLeoShop,False,0,QUESTION_MARK,ADD,MEDIUM,155018,84.92,154,290.34,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+941,Пробники стойкие,False,0,QUESTION_MARK,ADD,MEDIUM,150052,86.47,1058,1443.01,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+951,Simphony of Fragrances,False,0,QUESTION_MARK,ADD,MEDIUM,137908,32.25,76,219.21,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+954,Selective parfums Solomon shop,False,0,QUESTION_MARK,ADD,MEDIUM,134470,170.08,70,2695.03,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+957,PARF CONCEPT,False,0,QUESTION_MARK,ADD,MEDIUM,132094,69.66,31,1556.33,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+962,BIGHILL Perfume 50 ml,False,0,QUESTION_MARK,ADD,MEDIUM,128641,81.53,20,2283.38,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+966,Oriflame mk,False,0,QUESTION_MARK,ADD,MEDIUM,122934,157.52,26,2457.75,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+967,BOTEGA VENETTA,False,0,QUESTION_MARK,ADD,MEDIUM,121870,40.93,10,3981.80,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+968,Perfume Delicacy,False,0,QUESTION_MARK,ADD,MEDIUM,121473,90.78,170,1011.04,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+972,MM Oriflame,False,0,QUESTION_MARK,ADD,MEDIUM,119008,196.84,3,1783.00,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+976,Парфюм на распив,False,0,QUESTION_MARK,ADD,MEDIUM,117272,47.91,1531,541.74,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+988,ПРОБНИКИ ДУХОВ МУЖСКИЕ,False,0,QUESTION_MARK,ADD,MEDIUM,110586,25.83,3795,371.03,SOFT_BLOCK,Закупить пилотно — ранний растущий бренд
+995,Духи Тестеры Пробник,False,0,QUESTION_MARK,ADD,MEDIUM,106554,176.72,364,362.72,GROWING_ALT,Закупить пилотно — ранний растущий бренд
+997,Де Марли,False,0,QUESTION_MARK,ADD,MEDIUM,104038,29.89,4,2097.50,STABLE_RISING,Закупить пилотно — ранний растущий бренд
+1002,Avon ot JS,False,0,QUESTION_MARK,ADD,MEDIUM,100913,1510.67,47,821.04,GROWING_ALT,Закупить пилотно — ранний растущий бренд

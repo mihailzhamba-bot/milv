@@ -1,0 +1,441 @@
+brand_normalized,as_in_1st,sku_count_1st,status,market_rank,market_revenue_180d,market_sales_180d,growth_pct_30d,market_items,avg_price,verdict,zero_tail_days,signals
+montale,Montale,765,IN_MARKET_DECLINING,17.00,218982592.00,48488.00,-41.13,19669.00,8769.02,DECLINING,0.00,4_stock_no_sale
+dolce gabbana,D&G / DOLCE & GABBANA / Dolce And Gabbana,221,IN_MARKET_DECLINING,169.00,30703550.00,5911.00,-48.26,325.00,3468.62,DECLINING,7.00,
+lanvin,lanvin,211,IN_MARKET_DECLINING,12.00,236407982.00,83716.00,-65.95,15282.00,3240.76,DECLINING,0.00,"1_drop,4_stock_no_sale"
+moschino,MOSCHINO,197,IN_MARKET_DECLINING,49.00,115349050.00,37321.00,-49.63,11722.00,3388.57,DECLINING,0.00,4_stock_no_sale
+kenzo,Kenzo,188,IN_MARKET_DECLINING,62.00,93742911.00,29087.00,-48.43,6544.00,4761.01,DECLINING,0.00,4_stock_no_sale
+comptoir sud pacifique,Comptoir SUD Pacifique,171,IN_MARKET_DECLINING,248.00,17051149.00,3392.00,-30.22,907.00,5303.94,DECLINING,0.00,4_stock_no_sale
+keiko mecheri,Keiko Mecheri,124,IN_MARKET_DECLINING,247.00,17090305.00,2382.00,-80.92,243.00,6243.32,DECLINING,3.00,"1_drop,4_stock_no_sale"
+antonio banderas,ANTONIO BANDERAS,120,IN_MARKET_DECLINING,22.00,200327869.00,77822.00,-61.46,7714.00,2896.38,DECLINING,0.00,"1_drop,4_stock_no_sale"
+gucci,Gucci,103,IN_MARKET_DECLINING,21.00,201469342.00,69801.00,-78.98,12277.00,11292.50,DECLINING,0.00,"1_drop,4_stock_no_sale"
+armand basi,armand basi,100,IN_MARKET_DECLINING,71.00,87529934.00,27337.00,-54.66,5076.00,3004.21,DECLINING,0.00,4_stock_no_sale
+escentric molecules,Escentric Molecules,93,IN_MARKET_DECLINING,93.00,61672574.00,27098.00,-63.42,10473.00,4134.93,DECLINING,0.00,"1_drop,4_stock_no_sale"
+zarkoperfume,Zarkoperfume,93,IN_MARKET_DECLINING,128.00,44989884.00,20947.00,-56.28,5988.00,3649.08,DECLINING,0.00,4_stock_no_sale
+hermetica,HERMETICA,79,IN_MARKET_DECLINING,336.00,10230106.00,2557.00,-34.61,269.00,4307.01,DECLINING,2.00,4_stock_no_sale
+franck olivier,Franck Olivier,72,IN_MARKET_DECLINING,210.00,23138557.00,10385.00,-40.07,1858.00,2662.52,DECLINING,0.00,4_stock_no_sale
+issey miyake,ISSEY MIYAKE,72,IN_MARKET_DECLINING,52.00,107696422.00,23273.00,-47.56,2186.00,5221.19,DECLINING,0.00,4_stock_no_sale
+bentley,BENTLEY,64,IN_MARKET_DECLINING,380.00,7992106.00,1534.00,-40.57,154.00,4635.65,DECLINING,0.00,4_stock_no_sale
+kenneth cole,Kenneth Cole,55,IN_MARKET_DECLINING,387.00,7416879.00,992.00,-64.71,269.00,6000.23,DECLINING,0.00,"1_drop,4_stock_no_sale"
+zadig & voltaire,ZADIG & VOLTAIRE,48,IN_MARKET_DECLINING,620.00,1549561.00,2211.00,-74.65,504.00,2709.67,DECLINING,0.00,"1_drop,4_stock_no_sale"
+loewe,Loewe,43,IN_MARKET_DECLINING,208.00,23527692.00,6854.00,-43.02,684.00,6884.75,DECLINING,0.00,4_stock_no_sale
+mexx,MEXX,41,IN_MARKET_DECLINING,280.00,13547077.00,8058.00,-36.08,1777.00,2209.33,DECLINING,0.00,4_stock_no_sale
+marina de bourbon,Marina De Bourbon,35,IN_MARKET_DECLINING,279.00,13755507.00,5050.00,-32.01,1076.00,3482.56,DECLINING,0.00,4_stock_no_sale
+chloe,chloe,31,IN_MARKET_DECLINING,141.00,39402482.00,19275.00,-60.88,3692.00,3565.13,DECLINING,0.00,"1_drop,4_stock_no_sale"
+adidas,adidas,29,IN_MARKET_DECLINING,334.00,10303401.00,8976.00,-63.24,1167.00,1395.53,DECLINING,0.00,"1_drop,4_stock_no_sale"
+tous,Tous,29,IN_MARKET_DECLINING,155.00,35539490.00,8668.00,-46.20,988.00,5067.12,DECLINING,0.00,4_stock_no_sale
+essential parfums,Essential Parfums,25,IN_MARKET_DECLINING,276.00,14285517.00,9848.00,-69.08,2817.00,2811.46,DECLINING,0.00,"1_drop,4_stock_no_sale"
+victoria's secret,VICTORIA'S SECRET,24,IN_MARKET_DECLINING,508.00,2906584.00,3375.00,-89.81,1648.00,1518.42,DECLINING,0.00,"1_drop,4_stock_no_sale"
+tiffany,Tiffany,19,IN_MARKET_DECLINING,942.00,150048.00,243.00,-44.84,102.00,1304.04,DECLINING,2.00,4_stock_no_sale
+27 87 perfumes,27 87 Perfumes,15,IN_MARKET_DECLINING,117.00,49145129.00,4346.00,-37.36,1828.00,19581.27,DECLINING,0.00,4_stock_no_sale
+remy latour,Remy Latour,10,IN_MARKET_DECLINING,528.00,2497179.00,1678.00,-76.78,143.00,3004.08,DECLINING,0.00,"1_drop,4_stock_no_sale"
+formula sexy,Formula Sexy,7,IN_MARKET_DECLINING,77.00,78438010.00,295663.00,-33.81,6828.00,1653.01,DECLINING,0.00,4_stock_no_sale
+brocard,Brocard,6,IN_MARKET_DECLINING,25.00,190290985.00,280033.00,-37.26,16009.00,901.53,DECLINING,0.00,4_stock_no_sale
+masaki matsushima,MASAKI MATSUSHIMA,6,IN_MARKET_DECLINING,58.00,96269475.00,36867.00,-50.01,1409.00,3469.55,DECLINING,0.00,4_stock_no_sale
+azzaro,azzaro,5,IN_MARKET_DECLINING,157.00,34543598.00,9072.00,-63.01,1679.00,3968.85,DECLINING,0.00,"1_drop,4_stock_no_sale"
+lomani,LOMANI,5,IN_MARKET_DECLINING,522.00,2585398.00,2829.00,-58.81,307.00,1876.26,DECLINING,0.00,4_stock_no_sale
+rasasi,RASASI,5,IN_MARKET_DECLINING,346.00,9901240.00,5121.00,-58.85,1671.00,2814.29,DECLINING,0.00,4_stock_no_sale
+shakira,Shakira,5,IN_MARKET_DECLINING,440.00,5383250.00,3599.00,-36.35,172.00,2507.80,DECLINING,0.00,4_stock_no_sale
+amouage,Amouage,4,IN_MARKET_DECLINING,30.00,168258034.00,21151.00,-33.30,11140.00,17209.61,DECLINING,0.00,4_stock_no_sale
+byredo,BYREDO,4,IN_MARKET_DECLINING,9.00,259083553.00,63514.00,-57.42,17496.00,8001.84,DECLINING,0.00,4_stock_no_sale
+carven,Carven,4,IN_MARKET_DECLINING,430.00,5725073.00,1252.00,-46.15,96.00,7749.96,DECLINING,0.00,4_stock_no_sale
+montblanc,MontBlanc,4,IN_MARKET_DECLINING,72.00,86656288.00,26647.00,-80.92,3911.00,3943.94,DECLINING,0.00,"1_drop,4_stock_no_sale"
+paris line parfums,Paris Line Parfums,4,IN_MARKET_DECLINING,273.00,14781535.00,22548.00,-35.96,1200.00,853.48,DECLINING,0.00,4_stock_no_sale
+tiziana terenzi,Tiziana Terenzi,4,IN_MARKET_DECLINING,28.00,179098435.00,10978.00,-31.56,5446.00,12607.61,DECLINING,0.00,4_stock_no_sale
+haute fragrance company,Haute Fragrance Company,3,IN_MARKET_DECLINING,231.00,19402123.00,15488.00,-55.46,3266.00,4520.83,DECLINING,0.00,4_stock_no_sale
+the merchant of venice,The Merchant of Venice,2,IN_MARKET_DECLINING,584.00,1808637.00,1188.00,-50.18,272.00,5205.23,DECLINING,0.00,4_stock_no_sale
+yves de sistelle,Yves De Sistelle,2,IN_MARKET_DECLINING,773.00,509253.00,279.00,-73.41,81.00,2730.89,DECLINING,0.00,"1_drop,4_stock_no_sale"
+betty barclay,Betty Barclay,1,IN_MARKET_DECLINING,679.00,1183283.00,639.00,-42.02,157.00,1474.15,DECLINING,0.00,4_stock_no_sale
+ex nihilo,Ex nihilo,1,IN_MARKET_DECLINING,160.00,33983611.00,21207.00,-41.86,9938.00,4081.37,DECLINING,0.00,4_stock_no_sale
+initio parfums prives,INITIO PARFUMS PRIVES,1,IN_MARKET_DECLINING,300.00,12601790.00,9267.00,-44.46,1778.00,5386.42,DECLINING,0.00,4_stock_no_sale
+rance 1795,Rance 1795,1,IN_MARKET_DECLINING,880.00,236042.00,28.00,-61.28,19.00,8762.47,DECLINING,10.00,"1_drop,4_stock_no_sale"
+swiss arabian,swiss arabian,1,IN_MARKET_DECLINING,718.00,914328.00,224.00,-66.44,225.00,4176.60,DECLINING,0.00,"1_drop,4_stock_no_sale"
+lalique,LALIQUE,226,IN_MARKET_GROWING,47.00,118498708.00,34574.00,102.73,4870.00,4722.64,GROWING_ALT,0.00,4_stock_no_sale
+dolce gabbana,D&G / DOLCE & GABBANA / Dolce And Gabbana,221,IN_MARKET_GROWING,36.00,146640931.00,40435.00,68.80,16613.00,5026.28,GROWING_ALT,0.00,4_stock_no_sale
+hermes,Hermes,144,IN_MARKET_GROWING,327.00,10771323.00,508.00,513.23,99.00,20523.54,GROWING_ALT,0.00,4_stock_no_sale
+oscar de la renta,Oscar De La Renta,77,IN_MARKET_GROWING,400.00,6817737.00,1338.00,90.96,193.00,5516.70,GROWING_ALT,0.00,4_stock_no_sale
+mugler,MUGLER,67,IN_MARKET_GROWING,443.00,5278987.00,666.00,141.60,227.00,9890.48,GROWING_ALT,0.00,4_stock_no_sale
+roberto cavalli,roberto cavalli,67,IN_MARKET_GROWING,309.00,11936344.00,1945.00,67.20,267.00,5678.24,GROWING_ALT,0.00,4_stock_no_sale
+elie saab,Elie Saab,56,IN_MARKET_GROWING,181.00,29402806.00,4597.00,41.72,788.00,6954.03,GROWING_ALT,0.00,4_stock_no_sale
+britney spears,BRITNEY SPEARS,41,IN_MARKET_GROWING,355.00,9564461.00,2798.00,35.94,493.00,3847.42,GROWING_ALT,0.00,4_stock_no_sale
+paloma picasso,PALOMA PICASSO,36,IN_MARKET_GROWING,936.00,156796.00,35.00,130.69,5.00,3913.00,GROWING_ALT,3.00,4_stock_no_sale
+cartier,CARTIER,32,IN_MARKET_GROWING,266.00,15478366.00,1432.00,46.60,450.00,10032.74,GROWING_ALT,0.00,4_stock_no_sale
+michael kors,Michael Kors,32,IN_MARKET_GROWING,394.00,7062630.00,1240.00,51.58,202.00,6658.50,GROWING_ALT,0.00,4_stock_no_sale
+jacques zolty,Jacques Zolty,28,IN_MARKET_GROWING,331.00,10612146.00,851.00,104.66,145.00,11620.70,GROWING_ALT,0.00,4_stock_no_sale
+gritti,GRITTI,22,IN_MARKET_GROWING,401.00,6798453.00,846.00,36.04,686.00,7320.09,GROWING_ALT,1.00,4_stock_no_sale
+serge lutens,SERGE LUTENS,21,IN_MARKET_GROWING,234.00,19098392.00,3342.00,71.68,399.00,14255.96,GROWING_ALT,0.00,4_stock_no_sale
+lancome,Lancome,19,IN_MARKET_GROWING,429.00,5869271.00,333.00,656.89,65.00,17895.42,GROWING_ALT,0.00,4_stock_no_sale
+moresque,Moresque,19,IN_MARKET_GROWING,302.00,12420185.00,625.00,474.01,219.00,12924.22,GROWING_ALT,0.00,4_stock_no_sale
+guy laroche,Guy Laroche,17,IN_MARKET_GROWING,391.00,7158431.00,1880.00,55.63,294.00,5404.21,GROWING_ALT,0.00,4_stock_no_sale
+aramis,ARAMIS,13,IN_MARKET_GROWING,779.00,472750.00,8.00,3423.33,14.00,12695.29,GROWING_ALT,10.00,2_no_sells
+ormonde jayne,ORMONDE JAYNE,12,IN_MARKET_GROWING,194.00,25855784.00,5697.00,59.98,1947.00,9294.83,GROWING_ALT,0.00,4_stock_no_sale
+state of mind,State of Mind,10,IN_MARKET_GROWING,448.00,5155100.00,493.00,282.89,261.00,7787.76,GROWING_ALT,1.00,4_stock_no_sale
+jean paul gaultier,Jean Paul Gaultier,8,IN_MARKET_GROWING,375.00,8267703.00,476.00,314.62,146.00,13298.17,GROWING_ALT,0.00,4_stock_no_sale
+atkinsons,ATKINSONS,4,IN_MARKET_GROWING,700.00,1075495.00,56.00,202.00,28.00,11901.50,GROWING_ALT,3.00,4_stock_no_sale
+herve gambs paris,Herve Gambs Paris,4,IN_MARKET_GROWING,909.00,199249.00,14.00,1158.33,5.00,5670.40,GROWING_ALT,10.00,4_stock_no_sale
+calvin klein,CALVIN KLEIN / CALVIN KLEIN PARFUMS,374,IN_MARKET_HARD_BLOCK,42.00,130147811.00,37460.00,-65.53,5574.00,4174.13,HARD_BLOCK,0.00,"1_drop,4_stock_no_sale,5_sanctioned"
+versace,Gianni Versace / VERSACE,201,IN_MARKET_HARD_BLOCK,393.00,7085986.00,1405.00,-41.63,95.00,2382.32,HARD_BLOCK,18.00,"3_hard_tail,4_stock_no_sale,5_sanctioned"
+bulgari,Bvlgari,103,IN_MARKET_HARD_BLOCK,1001.00,101349.00,14.00,-61.28,9.00,105440.70,HARD_BLOCK,17.00,"1_drop,3_hard_tail,4_stock_no_sale,5_sanctioned"
+bulgari,Bvlgari,103,IN_MARKET_HARD_BLOCK,1003.00,100339.00,24.00,-100.00,2.00,3820.00,HARD_BLOCK,120.00,"1_drop,3_hard_tail,5_sanctioned"
+armani,Armani,101,IN_MARKET_HARD_BLOCK,95.00,59221408.00,22974.00,-63.13,4449.00,4152.31,HARD_BLOCK,0.00,"1_drop,4_stock_no_sale,5_sanctioned"
+diesel,Diesel,92,IN_MARKET_HARD_BLOCK,368.00,8684856.00,2862.00,-60.96,556.00,3457.69,HARD_BLOCK,1.00,"1_drop,4_stock_no_sale,5_sanctioned"
+bill blass,Bill Blass,32,IN_MARKET_HARD_BLOCK,918.00,183804.00,113.00,-90.93,40.00,1818.85,HARD_BLOCK,25.00,"1_drop,3_hard_tail"
+laboratorio olfattivo,laboratorio olfattivo,17,IN_MARKET_HARD_BLOCK,787.00,450088.00,44.00,-100.00,3.00,7600.33,HARD_BLOCK,95.00,"1_drop,3_hard_tail"
+benetton,Benetton,11,IN_MARKET_HARD_BLOCK,904.00,206624.00,72.00,184.49,19.00,2601.89,HARD_BLOCK,20.00,3_hard_tail
+yves saint laurent,Yves Saint Laurent,8,IN_MARKET_HARD_BLOCK,13.00,234170386.00,90771.00,-71.67,11998.00,5719.20,HARD_BLOCK,0.00,"1_drop,4_stock_no_sale,5_sanctioned"
+creed,Creed,4,IN_MARKET_HARD_BLOCK,33.00,166981864.00,65083.00,-85.33,8089.00,3428.18,HARD_BLOCK,0.00,"1_drop,4_stock_no_sale,5_sanctioned"
+hugo boss,Hugo Boss,354,IN_MARKET_HEALTHY,43.00,128834158.00,32110.00,-21.67,11676.00,3516.33,STABLE,0.00,4_stock_no_sale
+mancera,Mancera,318,IN_MARKET_HEALTHY,23.00,198955504.00,31588.00,21.54,12145.00,7035.96,STABLE_RISING,0.00,4_stock_no_sale
+salvatore ferragamo,Salvatore Ferragamo,305,IN_MARKET_HEALTHY,75.00,80921408.00,16650.00,10.31,4998.00,4969.03,STABLE_RISING,0.00,4_stock_no_sale
+juliette has a gun,Juliette has a Gun,261,IN_MARKET_HEALTHY,44.00,125147064.00,20613.00,-14.94,6106.00,6682.10,STABLE,0.00,4_stock_no_sale
+burberry,Burberry,232,IN_MARKET_HEALTHY,19.00,216478847.00,66656.00,10.61,6386.00,4258.26,STABLE_RISING,0.00,4_stock_no_sale
+elizabeth arden,elizabeth arden,212,IN_MARKET_HEALTHY,158.00,34150914.00,13049.00,7.59,3632.00,2804.53,STABLE,0.00,4_stock_no_sale
+versace,Gianni Versace / VERSACE,201,IN_MARKET_HEALTHY,171.00,30414689.00,6398.00,-16.97,204.00,5804.12,STABLE,0.00,4_stock_no_sale
+trussardi,trussardi,186,IN_MARKET_HEALTHY,31.00,167463924.00,54738.00,-13.00,13394.00,4522.27,STABLE,0.00,4_stock_no_sale
+jimmy choo,Jimmy Choo,180,IN_MARKET_HEALTHY,45.00,122411396.00,29420.00,-17.64,4967.00,4778.86,STABLE,0.00,4_stock_no_sale
+cacharel,Cacharel,152,IN_MARKET_HEALTHY,150.00,36760906.00,8409.00,25.29,1867.00,5536.34,STABLE_RISING,0.00,4_stock_no_sale
+franck boclet,FRANCK BOCLET,152,IN_MARKET_HEALTHY,271.00,14860507.00,5103.00,-19.32,1103.00,6164.54,STABLE,0.00,4_stock_no_sale
+abercrombie & fitch,Abercrombie & Fitch,137,IN_MARKET_HEALTHY,131.00,44037948.00,10108.00,-0.74,2898.00,4622.47,STABLE,0.00,4_stock_no_sale
+mont blanc,MONT BLANC,126,IN_MARKET_HEALTHY,216.00,21544440.00,4041.00,15.65,603.00,4292.48,STABLE_RISING,0.00,4_stock_no_sale
+loris azzaro,Loris Azzaro,122,IN_MARKET_HEALTHY,349.00,9724632.00,2021.00,-19.05,212.00,5978.04,STABLE,0.00,4_stock_no_sale
+rochas,Rochas,119,IN_MARKET_HEALTHY,119.00,48340830.00,10290.00,-6.09,1687.00,5977.39,STABLE,0.00,4_stock_no_sale
+banana republic,Banana Republic,107,IN_MARKET_HEALTHY,316.00,11511853.00,2690.00,8.77,556.00,4434.59,STABLE,0.00,4_stock_no_sale
+donna karan,DONNA KARAN,104,IN_MARKET_HEALTHY,284.00,13377024.00,3040.00,8.96,397.00,5246.39,STABLE,0.00,4_stock_no_sale
+bulgari,Bvlgari,103,IN_MARKET_HEALTHY,27.00,183192890.00,61582.00,16.72,7147.00,4859.63,STABLE_RISING,0.00,4_stock_no_sale
+bulgari,Bvlgari,103,IN_MARKET_HEALTHY,347.00,9899904.00,1305.00,12.85,439.00,9776.03,STABLE_RISING,8.00,4_stock_no_sale
+bulgari,Bvlgari,103,IN_MARKET_HEALTHY,372.00,8558335.00,1053.00,25.39,247.00,12735.45,STABLE_RISING,12.00,4_stock_no_sale
+armani,Armani,101,IN_MARKET_HEALTHY,406.00,6677557.00,856.00,28.42,191.00,12801.20,STABLE_RISING,11.00,4_stock_no_sale
+karl lagerfeld,Karl Lagerfeld,100,IN_MARKET_HEALTHY,78.00,76271177.00,23107.00,-25.62,2289.00,3843.06,STABLE,0.00,4_stock_no_sale
+nina ricci,Nina Ricci,100,IN_MARKET_HEALTHY,152.00,36344358.00,8250.00,0.49,2586.00,5096.56,STABLE,0.00,4_stock_no_sale
+chopard,chopard,94,IN_MARKET_HEALTHY,312.00,11734241.00,2532.00,22.31,582.00,5706.66,STABLE_RISING,0.00,4_stock_no_sale
+davidoff,DAVIDOFF,94,IN_MARKET_HEALTHY,225.00,20479002.00,5100.00,12.70,828.00,4295.54,STABLE_RISING,0.00,4_stock_no_sale
+escada,Escada,93,IN_MARKET_HEALTHY,228.00,19928984.00,4883.00,24.13,2056.00,3770.26,STABLE_RISING,0.00,4_stock_no_sale
+carner barcelona,Carner Barcelona,83,IN_MARKET_HEALTHY,285.00,13090939.00,4132.00,-17.15,2160.00,5428.88,STABLE,0.00,4_stock_no_sale
+salvador dali,SALVADOR DALI,82,IN_MARKET_HEALTHY,185.00,28699875.00,10949.00,-6.06,2022.00,3549.64,STABLE,0.00,4_stock_no_sale
+alfred dunhill,Alfred Dunhill,80,IN_MARKET_HEALTHY,303.00,12397856.00,1764.00,1.49,292.00,4971.81,STABLE,0.00,4_stock_no_sale
+eisenberg,Eisenberg,78,IN_MARKET_HEALTHY,337.00,10193472.00,2089.00,-0.78,1218.00,7206.03,STABLE,0.00,4_stock_no_sale
+guess,GUESS,77,IN_MARKET_HEALTHY,154.00,35708378.00,9045.00,-18.08,1440.00,4148.26,STABLE,0.00,4_stock_no_sale
+john varvatos,JOHN VARVATOS,68,IN_MARKET_HEALTHY,310.00,11856443.00,2399.00,-29.16,343.00,4710.05,STABLE,0.00,4_stock_no_sale
+yohji yamamoto,YOHJI YAMAMOTO,67,IN_MARKET_HEALTHY,251.00,16508717.00,5538.00,15.69,1242.00,4541.63,STABLE_RISING,0.00,4_stock_no_sale
+gian marco venturi,Gian Marco Venturi,63,IN_MARKET_HEALTHY,229.00,19665643.00,9781.00,-1.49,1515.00,2442.14,STABLE,0.00,4_stock_no_sale
+cerruti,CERRUTI,62,IN_MARKET_HEALTHY,240.00,18203577.00,5415.00,-11.85,1213.00,3682.57,STABLE,0.00,4_stock_no_sale
+jacques bogart,Jacques Bogart,62,IN_MARKET_HEALTHY,99.00,56591507.00,19614.00,6.37,876.00,3351.93,STABLE,0.00,4_stock_no_sale
+korloff paris,KORLOFF PARIS,61,IN_MARKET_HEALTHY,883.00,230731.00,72.00,-9.23,7.00,5829.00,STABLE,5.00,4_stock_no_sale
+jennifer lopez,Jennifer Lopez,58,IN_MARKET_HEALTHY,441.00,5339847.00,1460.00,9.57,211.00,4374.84,STABLE,0.00,4_stock_no_sale
+xerjoff,Xerjoff,58,IN_MARKET_HEALTHY,146.00,37865852.00,11556.00,16.63,3602.00,7492.38,STABLE_RISING,0.00,4_stock_no_sale
+angel schlesser,Angel Schlesser,56,IN_MARKET_HEALTHY,274.00,14624079.00,4199.00,-12.15,1430.00,4292.07,STABLE,0.00,4_stock_no_sale
+lolita lempicka,LOLITA LEMPICKA,52,IN_MARKET_HEALTHY,427.00,5928642.00,1203.00,7.68,247.00,5227.03,STABLE,0.00,4_stock_no_sale
+coach,Coach,46,IN_MARKET_HEALTHY,200.00,24570564.00,4570.00,14.84,1594.00,5476.80,STABLE_RISING,0.00,4_stock_no_sale
+laura biagiotti,Laura Biagiotti,46,IN_MARKET_HEALTHY,330.00,10688329.00,2009.00,-0.35,291.00,5118.38,STABLE,0.00,4_stock_no_sale
+agent provocateur,Agent Provocateur,44,IN_MARKET_HEALTHY,414.00,6424515.00,1369.00,-8.80,540.00,5972.61,STABLE,0.00,4_stock_no_sale
+dsquared2,Dsquared2,41,IN_MARKET_HEALTHY,341.00,9954302.00,1488.00,1.64,290.00,6806.50,STABLE,0.00,4_stock_no_sale
+giardino benessere,Giardino Benessere,41,IN_MARKET_HEALTHY,133.00,42483086.00,2711.00,-13.65,219.00,14436.18,STABLE,0.00,4_stock_no_sale
+prada,prada,39,IN_MARKET_HEALTHY,342.00,9953734.00,4393.00,18.47,830.00,4996.48,STABLE_RISING,0.00,4_stock_no_sale
+costume national,CoStume National,38,IN_MARKET_HEALTHY,204.00,24251720.00,3632.00,-26.28,484.00,7509.65,STABLE,0.00,4_stock_no_sale
+shiseido,SHISEIDO,38,IN_MARKET_HEALTHY,254.00,16309156.00,1976.00,-2.37,605.00,7579.36,STABLE,0.00,4_stock_no_sale
+mandarina duck,MANDARINA DUCK,33,IN_MARKET_HEALTHY,340.00,9973263.00,2921.00,26.59,908.00,3373.78,STABLE_RISING,0.00,4_stock_no_sale
+sarah jessica parker,Sarah Jessica Parker,31,IN_MARKET_HEALTHY,446.00,5207015.00,1741.00,-27.58,248.00,3217.07,STABLE,0.00,4_stock_no_sale
+vince camuto,Vince Camuto,31,IN_MARKET_HEALTHY,405.00,6687348.00,845.00,-20.71,216.00,6306.11,STABLE,0.00,4_stock_no_sale
+acqua di parma,Acqua di Parma,29,IN_MARKET_HEALTHY,470.00,4260916.00,2659.00,26.48,676.00,5250.00,STABLE_RISING,0.00,4_stock_no_sale
+sergio tacchini,sergio tacchini,26,IN_MARKET_HEALTHY,211.00,23013326.00,9386.00,-11.09,1722.00,2882.53,STABLE,0.00,4_stock_no_sale
+baldessarini,Baldessarini,25,IN_MARKET_HEALTHY,144.00,38129171.00,9538.00,-8.66,2574.00,4532.80,STABLE,0.00,4_stock_no_sale
+lancome,Lancome,19,IN_MARKET_HEALTHY,84.00,70622207.00,29180.00,9.40,7943.00,3784.75,STABLE,0.00,4_stock_no_sale
+detaille,Detaille,16,IN_MARKET_HEALTHY,677.00,1197629.00,175.00,12.63,17.00,5990.47,STABLE_RISING,3.00,4_stock_no_sale
+vilhelm parfumerie,VILHELM PARFUMERIE,16,IN_MARKET_HEALTHY,136.00,41156600.00,9625.00,-14.18,3486.00,10999.85,STABLE,0.00,4_stock_no_sale
+bois 1920,Bois 1920,12,IN_MARKET_HEALTHY,344.00,9930248.00,2376.00,25.11,358.00,9887.43,STABLE_RISING,0.00,4_stock_no_sale
+brioni,Brioni,10,IN_MARKET_HEALTHY,388.00,7258890.00,1007.00,8.81,281.00,7663.31,STABLE,0.00,4_stock_no_sale
+christian lacroix,Christian Lacroix,10,IN_MARKET_HEALTHY,879.00,236568.00,54.00,-25.04,36.00,6430.86,STABLE,6.00,4_stock_no_sale
+mauboussin,Mauboussin,10,IN_MARKET_HEALTHY,856.00,258545.00,63.00,-16.11,319.00,4138.48,STABLE,2.00,4_stock_no_sale
+halston,Halston,8,IN_MARKET_HEALTHY,726.00,785485.00,189.00,2.59,34.00,3911.47,STABLE,3.00,4_stock_no_sale
+sergio nero,Sergio Nero,8,IN_MARKET_HEALTHY,232.00,19181298.00,24427.00,-2.11,2728.00,1005.83,STABLE,0.00,4_stock_no_sale
+yves saint laurent,Yves Saint Laurent,8,IN_MARKET_HEALTHY,426.00,6019131.00,930.00,13.40,346.00,8934.96,STABLE_RISING,4.00,4_stock_no_sale
+baldessarini parfums,BALDESSARINI PARFUMS,6,IN_MARKET_HEALTHY,932.00,163806.00,36.00,21.49,28.00,8260.21,STABLE_RISING,4.00,4_stock_no_sale
+bybozo,BYBOZO,6,IN_MARKET_HEALTHY,308.00,11951977.00,3649.00,-17.85,1120.00,5479.70,STABLE,0.00,4_stock_no_sale
+van cleef & arpels,Van Cleef & Arpels,6,IN_MARKET_HEALTHY,685.00,1163278.00,2392.00,-12.28,351.00,3188.66,STABLE,0.00,4_stock_no_sale
+nobile 1942,Nobile 1942,4,IN_MARKET_HEALTHY,721.00,900590.00,1510.00,-19.59,151.00,2457.51,STABLE,0.00,4_stock_no_sale
+valentino,Valentino,4,IN_MARKET_HEALTHY,14.00,233492269.00,84365.00,8.99,1785.00,3501.48,STABLE,0.00,4_stock_no_sale
+sisley,SISLEY,3,IN_MARKET_HEALTHY,931.00,163982.00,78.00,-8.48,34.00,2522.06,STABLE,2.00,4_stock_no_sale
+thomas kosmala,thomas kosmala,3,IN_MARKET_HEALTHY,654.00,1344566.00,2151.00,-11.39,722.00,1294.62,STABLE,0.00,4_stock_no_sale
+maison martin margiela,Maison Martin Margiela,2,IN_MARKET_HEALTHY,637.00,1458070.00,3651.00,-5.33,151.00,1005.69,STABLE,0.00,4_stock_no_sale
+orto parisi,Orto Parisi,2,IN_MARKET_HEALTHY,104.00,54265209.00,6342.00,-29.21,773.00,5121.24,STABLE,0.00,4_stock_no_sale
+nasomatto,NASOMATTO,1,IN_MARKET_HEALTHY,39.00,136049162.00,32815.00,-14.64,2243.00,4095.14,STABLE,0.00,4_stock_no_sale
+nishane,Nishane,1,IN_MARKET_HEALTHY,202.00,24371638.00,4233.00,-10.67,971.00,9737.27,STABLE,0.00,4_stock_no_sale
+penhaligon's,Penhaligon's,1,IN_MARKET_HEALTHY,278.00,14012321.00,4591.00,-27.07,1039.00,8495.53,STABLE,0.00,4_stock_no_sale
+richard,RICHARD,1,IN_MARKET_HEALTHY,760.00,579156.00,602.00,1.47,162.00,1830.18,STABLE,0.00,4_stock_no_sale
+v canto,V Canto,1,IN_MARKET_HEALTHY,237.00,18771884.00,1946.00,-21.00,361.00,12697.21,STABLE,0.00,4_stock_no_sale
+versace,Gianni Versace / VERSACE,201,IN_MARKET_IP_RISK,6.00,326893367.00,107853.00,-54.76,23628.00,3415.71,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+carolina herrera,CAROLINA HERRERA,173,IN_MARKET_IP_RISK,35.00,152173957.00,41707.00,-56.41,11632.00,4804.58,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+lacoste,lacoste,165,IN_MARKET_IP_RISK,4.00,434774241.00,174558.00,-24.65,23214.00,2438.32,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+lacoste,lacoste,165,IN_MARKET_IP_RISK,176.00,30054992.00,8392.00,-38.71,858.00,3988.76,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+givenchy,GIVENCHY,161,IN_MARKET_IP_RISK,5.00,400113913.00,144545.00,-29.93,14374.00,3890.62,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+givenchy,GIVENCHY,161,IN_MARKET_IP_RISK,264.00,15645282.00,4054.00,-54.81,452.00,4505.92,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+hermes,Hermes,144,IN_MARKET_IP_RISK,94.00,59432067.00,20903.00,-41.90,5680.00,6020.93,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+paco rabanne,PACO RABANNE,134,IN_MARKET_IP_RISK,69.00,87663332.00,31175.00,-28.18,17027.00,3613.86,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+armani,Armani,101,IN_MARKET_IP_RISK,46.00,120598860.00,48472.00,-40.32,12245.00,3724.73,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+narciso rodriguez,NARCISO RODRIGUEZ,98,IN_MARKET_IP_RISK,54.00,106113442.00,35664.00,-58.57,3392.00,4294.98,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+boucheron,Boucheron,88,IN_MARKET_IP_RISK,287.00,13035040.00,2572.00,-36.28,565.00,5400.79,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+guerlain,GUERLAIN,67,IN_MARKET_IP_RISK,55.00,101474639.00,32040.00,-39.24,8240.00,5993.85,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+dior,Dior,18,IN_MARKET_IP_RISK,3.00,463702191.00,166148.00,-40.66,23869.00,11011.67,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+chanel,Chanel,2,IN_MARKET_IP_RISK,8.00,272887267.00,113250.00,-30.05,29734.00,6484.56,IP_RISK_SANCTIONED,0.00,"4_stock_no_sale,5_sanctioned"
+bruno banani,Bruno Banani,33,IN_MARKET_SOFT_BLOCK,549.00,2169531.00,1336.00,-70.06,721.00,2224.55,SOFT_BLOCK,0.00,"1_drop,2_no_sells,4_stock_no_sale"
+atelier cologne,Atelier Cologne,31,IN_MARKET_SOFT_BLOCK,741.00,656760.00,48.00,86.95,598.00,4958.24,SOFT_BLOCK,3.00,"2_no_sells,4_stock_no_sale"
+juicy couture,Juicy Couture,82,NOT_IN_TOP,,,,,,,,,
+alexandre j,ALEXANDRE J,62,NOT_IN_TOP,,,,,,,,,
+s.t. dupont,S.T. DUPONT,54,NOT_IN_TOP,,,,,,,,,
+iceberg,Iceberg,52,NOT_IN_TOP,,,,,,,,,
+gres,GRES,47,NOT_IN_TOP,,,,,,,,,
+ungaro,UNGARO,45,NOT_IN_TOP,,,,,,,,,
+marcjacobs,Marcjacobs,44,NOT_IN_TOP,,,,,,,,,
+ralph lauren,ralph Lauren,41,NOT_IN_TOP,,,,,,,,,
+jil sander,Jil Sander,40,NOT_IN_TOP,,,,,,,,,
+tommy hilfiger,TOMMY HILFIGER,34,NOT_IN_TOP,,,,,,,,,
+joop,JOOP,33,NOT_IN_TOP,,,,,,,,,
+viktor & rolf,Viktor & Rolf,33,NOT_IN_TOP,,,,,,,,,
+ted lapidus,TED LAPIDUS,32,NOT_IN_TOP,,,,,,,,,
+christina aguilera,Christina Aguilera,30,NOT_IN_TOP,,,,,,,,,
+jesus del pozo,Jesus Del Pozo,30,NOT_IN_TOP,,,,,,,,,
+caron,CARON,28,NOT_IN_TOP,,,,,,,,,
+elizabeth taylor,Elizabeth Taylor,28,NOT_IN_TOP,,,,,,,,,
+john richmond,John Richmond,28,NOT_IN_TOP,,,,,,,,,
+paris hilton,Paris Hilton,28,NOT_IN_TOP,,,,,,,,,
+vera wang,Vera Wang,28,NOT_IN_TOP,,,,,,,,,
+blumarine,Blumarine,26,NOT_IN_TOP,,,,,,,,,
+ghost,Ghost,26,NOT_IN_TOP,,,,,,,,,
+leiber,Leiber,26,NOT_IN_TOP,,,,,,,,,
+miumiu,MIUMIU,25,NOT_IN_TOP,,,,,,,,,
+jaguar,Jaguar,24,NOT_IN_TOP,,,,,,,,,
+emilio pucci,EMILIO PUCCI,22,NOT_IN_TOP,,,,,,,,,
+gianfranco ferre,Gianfranco Ferre,22,NOT_IN_TOP,,,,,,,,,
+anna sui,Anna Sui,20,NOT_IN_TOP,,,,,,,,,
+carla fracci,CARLA FRACCI,20,NOT_IN_TOP,,,,,,,,,
+ellen tracy,ELLEN TRACY,20,NOT_IN_TOP,,,,,,,,,
+reminiscence,REMINISCENCE,20,NOT_IN_TOP,,,,,,,,,
+balmain,Balmain,19,NOT_IN_TOP,,,,,,,,,
+bottega veneta,Bottega Veneta,19,NOT_IN_TOP,,,,,,,,,
+cesare paciotti,Cesare Paciotti,19,NOT_IN_TOP,,,,,,,,,
+ferrari,FERRARI,19,NOT_IN_TOP,,,,,,,,,
+parfums et senteurs du pays basque,Parfums et Senteurs du Pays Basque,19,NOT_IN_TOP,,,,,,,,,
+alfred sung,Alfred Sung,18,NOT_IN_TOP,,,,,,,,,
+arteolfatto,Arteolfatto,18,NOT_IN_TOP,,,,,,,,,
+chevignon,Chevignon,18,NOT_IN_TOP,,,,,,,,,
+jean couturier,JEAN COUTURIER,18,NOT_IN_TOP,,,,,,,,,
+louis feraud,Louis Feraud,18,NOT_IN_TOP,,,,,,,,,
+rouge bunny rouge,Rouge Bunny Rouge,18,NOT_IN_TOP,,,,,,,,,
+thameen,Thameen,18,NOT_IN_TOP,,,,,,,,,
+ella mikao,Ella Mikao,17,NOT_IN_TOP,,,,,,,,,
+jacomo,Jacomo,17,NOT_IN_TOP,,,,,,,,,
+lobogal,LOBOGAL,17,NOT_IN_TOP,,,,,,,,,
+orlov paris,ORLOV PARIS,17,NOT_IN_TOP,,,,,,,,,
+etro,Etro,16,NOT_IN_TOP,,,,,,,,,
+giorgio beverly hills,Giorgio Beverly Hills,16,NOT_IN_TOP,,,,,,,,,
+missoni,Missoni,16,NOT_IN_TOP,,,,,,,,,
+sonia rykiel,SONIA RYKIEL,16,NOT_IN_TOP,,,,,,,,,
+christian audigier,Christian Audigier,15,NOT_IN_TOP,,,,,,,,,
+eight & bob,EIGHT & BOB,15,NOT_IN_TOP,,,,,,,,,
+hanae mori,Hanae Mori,15,NOT_IN_TOP,,,,,,,,,
+la perla,LA PERLA,15,NOT_IN_TOP,,,,,,,,,
+aquolina,Aquolina,14,NOT_IN_TOP,,,,,,,,,
+jean-louis scherrer,Jean-Louis Scherrer,14,NOT_IN_TOP,,,,,,,,,
+adam levine,ADAM LEVINE,13,NOT_IN_TOP,,,,,,,,,
+ariana grande,ariana grande,13,NOT_IN_TOP,,,,,,,,,
+cristiano ronaldo,Cristiano Ronaldo,13,NOT_IN_TOP,,,,,,,,,
+cuba paris,Cuba Paris,13,NOT_IN_TOP,,,,,,,,,
+nicki minaj,Nicki Minaj,13,NOT_IN_TOP,,,,,,,,,
+teo cabanel,Teo Cabanel,13,NOT_IN_TOP,,,,,,,,,
+bcbg max azria,BCBG Max Azria,12,NOT_IN_TOP,,,,,,,,,
+chris adams,Chris Adams,12,NOT_IN_TOP,,,,,,,,,
+ego facto,Ego Facto,12,NOT_IN_TOP,,,,,,,,,
+geoffrey beene,Geoffrey Beene,12,NOT_IN_TOP,,,,,,,,,
+krizia,KRIZIA,12,NOT_IN_TOP,,,,,,,,,
+ramon monegal,Ramon Monegal,12,NOT_IN_TOP,,,,,,,,,
+parfums du chateau de versailles,Parfums du Chateau de Versailles,11,NOT_IN_TOP,,,,,,,,,
+chabaud maison de parfum,Chabaud Maison De Parfum,10,NOT_IN_TOP,,,,,,,,,
+etienne aigner,Etienne Aigner,10,NOT_IN_TOP,,,,,,,,,
+frapin,Frapin,10,NOT_IN_TOP,,,,,,,,,
+la maison de la vanille,LA MAISON DE LA VANILLE,10,NOT_IN_TOP,,,,,,,,,
+lulu castagnette,Lulu Castagnette,10,NOT_IN_TOP,,,,,,,,,
+m.micallef,M.Micallef,10,NOT_IN_TOP,,,,,,,,,
+mercedes-benz,MERCEDES-BENZ,10,NOT_IN_TOP,,,,,,,,,
+porsche design,Porsche Design,10,NOT_IN_TOP,,,,,,,,,
+rampage,RAMPAGE,10,NOT_IN_TOP,,,,,,,,,
+sean john (puff daddy),Sean John (Puff Daddy),10,NOT_IN_TOP,,,,,,,,,
+faconnable,Faconnable,9,NOT_IN_TOP,,,,,,,,,
+francesco smalto,Francesco Smalto,9,NOT_IN_TOP,,,,,,,,,
+gloria vanderbilt,GLORIA VANDERBILT,9,NOT_IN_TOP,,,,,,,,,
+rania j,RANIA J,9,NOT_IN_TOP,,,,,,,,,
+yacht man,Yacht Man,9,NOT_IN_TOP,,,,,,,,,
+zirh international,Zirh International,9,NOT_IN_TOP,,,,,,,,,
+accendis,Accendis,8,NOT_IN_TOP,,,,,,,,,
+le parfumeur,LE PARFUMEUR,8,NOT_IN_TOP,,,,,,,,,
+bebe,bebe,7,NOT_IN_TOP,,,,,,,,,
+david & victoria beckham,David & Victoria Beckham,7,NOT_IN_TOP,,,,,,,,,
+hollister,Hollister,7,NOT_IN_TOP,,,,,,,,,
+jean patou,Jean Patou,7,NOT_IN_TOP,,,,,,,,,
+jean reno,JEAN RENO,7,NOT_IN_TOP,,,,,,,,,
+rene solange,Rene Solange,7,NOT_IN_TOP,,,,,,,,,
+rodier,Rodier,7,NOT_IN_TOP,,,,,,,,,
+slava zaitsev,SLAVA ZAITSEV,7,NOT_IN_TOP,,,,,,,,,
+bijan,Bijan,6,NOT_IN_TOP,,,,,,,,,
+castelbajac,CASTELBAJAC,6,NOT_IN_TOP,,,,,,,,,
+clean,CLEAN,6,NOT_IN_TOP,,,,,,,,,
+courreges,Courreges,6,NOT_IN_TOP,,,,,,,,,
+diane von furstenberg,Diane von Furstenberg,6,NOT_IN_TOP,,,,,,,,,
+fendi,Fendi,6,NOT_IN_TOP,,,,,,,,,
+hayari parfums,HAYARI PARFUMS,6,NOT_IN_TOP,,,,,,,,,
+katy perry,Katy Perry,6,NOT_IN_TOP,,,,,,,,,
+mazzolari,MAZZOLARI,6,NOT_IN_TOP,,,,,,,,,
+stella mccartney,Stella McCartney,6,NOT_IN_TOP,,,,,,,,,
+true religion,True Religion,6,NOT_IN_TOP,,,,,,,,,
+xoxo,XOXO,6,NOT_IN_TOP,,,,,,,,,
+annayake,ANNAYAKE,5,NOT_IN_TOP,,,,,,,,,
+carrera,Carrera,5,NOT_IN_TOP,,,,,,,,,
+custo barcelona,Custo Barcelona,5,NOT_IN_TOP,,,,,,,,,
+diptyque,Diptyque,5,NOT_IN_TOP,,,,,,,,,
+eon productions,Eon Productions,5,NOT_IN_TOP,,,,,,,,,
+gap,GAP,5,NOT_IN_TOP,,,,,,,,,
+harajuku lovers,Harajuku Lovers,5,NOT_IN_TOP,,,,,,,,,
+hugh parsons,Hugh Parsons,5,NOT_IN_TOP,,,,,,,,,
+hummer,Hummer,5,NOT_IN_TOP,,,,,,,,,
+jessica simpson,Jessica Simpson,5,NOT_IN_TOP,,,,,,,,,
+kim kardashian,Kim Kardashian,5,NOT_IN_TOP,,,,,,,,,
+liz claiborne,Liz Claiborne,5,NOT_IN_TOP,,,,,,,,,
+matthew williamson,Matthew Williamson,5,NOT_IN_TOP,,,,,,,,,
+naomi campbell,Naomi Campbell,5,NOT_IN_TOP,,,,,,,,,
+reyane,Reyane,5,NOT_IN_TOP,,,,,,,,,
+roccobarocco,Roccobarocco,5,NOT_IN_TOP,,,,,,,,,
+charriol,Charriol,4,NOT_IN_TOP,,,,,,,,,
+dana,dana,4,NOT_IN_TOP,,,,,,,,,
+dear rose,DEAR ROSE,4,NOT_IN_TOP,,,,,,,,,
+exte,EXTE,4,NOT_IN_TOP,,,,,,,,,
+frankie morello,Frankie Morello,4,NOT_IN_TOP,,,,,,,,,
+georges rech,GEORGES RECH,4,NOT_IN_TOP,,,,,,,,,
+jasper conran,JASPER CONRAN,4,NOT_IN_TOP,,,,,,,,,
+jivago,Jivago,4,NOT_IN_TOP,,,,,,,,,
+l`arc,L`ARC,4,NOT_IN_TOP,,,,,,,,,
+maria sharapova,Maria Sharapova,4,NOT_IN_TOP,,,,,,,,,
+monotheme fine fragrances venezia,Monotheme Fine Fragrances Venezia,4,NOT_IN_TOP,,,,,,,,,
+nicolai parfumeur-createur paris,Nicolai Parfumeur-Createur Paris,4,NOT_IN_TOP,,,,,,,,,
+orlane,Orlane,4,NOT_IN_TOP,,,,,,,,,
+oros,OROS,4,NOT_IN_TOP,,,,,,,,,
+perry ellis,PERRY ELLIS,4,NOT_IN_TOP,,,,,,,,,
+replay,Replay,4,NOT_IN_TOP,,,,,,,,,
+roberto verino,ROBERTO VERINO,4,NOT_IN_TOP,,,,,,,,,
+salvador dali parfums,SALVADOR DALI PARFUMS,4,NOT_IN_TOP,,,,,,,,,
+simone cosac profumi,Simone Cosac Profumi,4,NOT_IN_TOP,,,,,,,,,
+antonio puig,Antonio Puig,3,NOT_IN_TOP,,,,,,,,,
+badgley mischka,BADGLEY MISCHKA,3,NOT_IN_TOP,,,,,,,,,
+baldinini,Baldinini,3,NOT_IN_TOP,,,,,,,,,
+beyonce,Beyonce,3,NOT_IN_TOP,,,,,,,,,
+brecourt,Brecourt,3,NOT_IN_TOP,,,,,,,,,
+dorin,Dorin,3,NOT_IN_TOP,,,,,,,,,
+gabriela sabatini,Gabriela Sabatini,3,NOT_IN_TOP,,,,,,,,,
+gerani,Gerani,3,NOT_IN_TOP,,,,,,,,,
+l`artisan parfumeur,L`Artisan Parfumeur,3,NOT_IN_TOP,,,,,,,,,
+leonard,LEONARD,3,NOT_IN_TOP,,,,,,,,,
+miss sixty,Miss Sixty,3,NOT_IN_TOP,,,,,,,,,
+montana,Montana,3,NOT_IN_TOP,,,,,,,,,
+morgan,Morgan,3,NOT_IN_TOP,,,,,,,,,
+nikos,NIKOS,3,NOT_IN_TOP,,,,,,,,,
+philly & phill,PHILLY & PHILL,3,NOT_IN_TOP,,,,,,,,,
+premiere note,premiere note,3,NOT_IN_TOP,,,,,,,,,
+roger & gallet,Roger & Gallet,3,NOT_IN_TOP,,,,,,,,,
+tommy bahama,Tommy Bahama,3,NOT_IN_TOP,,,,,,,,,
+usher,Usher,3,NOT_IN_TOP,,,,,,,,,
+women' secret,Women' Secret,3,NOT_IN_TOP,,,,,,,,,
+12 parfumeurs francais,12 Parfumeurs Francais,2,NOT_IN_TOP,,,,,,,,,
+acqua di monaco,Acqua di Monaco,2,NOT_IN_TOP,,,,,,,,,
+adrienne vittadini,Adrienne Vittadini,2,NOT_IN_TOP,,,,,,,,,
+alex simone,Alex Simone,2,NOT_IN_TOP,,,,,,,,,
+alexandre j.,ALEXANDRE J.,2,NOT_IN_TOP,,,,,,,,,
+betsey johnson,Betsey Johnson,2,NOT_IN_TOP,,,,,,,,,
+bob mackie,Bob Mackie,2,NOT_IN_TOP,,,,,,,,,
+cafe-cafe,Cafe-Cafe,2,NOT_IN_TOP,,,,,,,,,
+cathy guetta,Cathy Guetta,2,NOT_IN_TOP,,,,,,,,,
+chantal thomass,Chantal Thomass,2,NOT_IN_TOP,,,,,,,,,
+chkoudra,Chkoudra,2,NOT_IN_TOP,,,,,,,,,
+clayeux,Clayeux,2,NOT_IN_TOP,,,,,,,,,
+corduroy,Corduroy,2,NOT_IN_TOP,,,,,,,,,
+daddy yankee,Daddy Yankee,2,NOT_IN_TOP,,,,,,,,,
+ermenegildo zegna,Ermenegildo Zegna,2,NOT_IN_TOP,,,,,,,,,
+fleur narcotique,fleur narcotique,2,NOT_IN_TOP,,,,,,,,,
+floris,Floris,2,NOT_IN_TOP,,,,,,,,,
+fubu,FUBU,2,NOT_IN_TOP,,,,,,,,,
+genny,GENNY,2,NOT_IN_TOP,,,,,,,,,
+jacques fath,Jacques Fath,2,NOT_IN_TOP,,,,,,,,,
+jessica mcclintock,Jessica McClintock,2,NOT_IN_TOP,,,,,,,,,
+justin bieber,Justin Bieber,2,NOT_IN_TOP,,,,,,,,,
+karen low,Karen Low,2,NOT_IN_TOP,,,,,,,,,
+kylie minogue,Kylie Minogue,2,NOT_IN_TOP,,,,,,,,,
+lady gaga,LADY GAGA,2,NOT_IN_TOP,,,,,,,,,
+lui niche,Lui Niche,2,NOT_IN_TOP,,,,,,,,,
+lulu guinness,Lulu Guinness,2,NOT_IN_TOP,,,,,,,,,
+parfums bdk paris,Parfums BDK Paris,2,NOT_IN_TOP,,,,,,,,,
+pepe jeans london,PEPE JEANS LONDON,2,NOT_IN_TOP,,,,,,,,,
+police,POLICE,2,NOT_IN_TOP,,,,,,,,,
+sofia vergara,Sofia Vergara,2,NOT_IN_TOP,,,,,,,,,
+tonino lamborghini,Tonino Lamborghini,2,NOT_IN_TOP,,,,,,,,,
+torrente,Torrente,2,NOT_IN_TOP,,,,,,,,,
+vertus,Vertus,2,NOT_IN_TOP,,,,,,,,,
+victorinox,Victorinox,2,NOT_IN_TOP,,,,,,,,,
+acqua di sardegna,Acqua Di Sardegna,1,NOT_IN_TOP,,,,,,,,,
+afnan perfumes,Afnan Perfumes,1,NOT_IN_TOP,,,,,,,,,
+alviero martini,Alviero Martini,1,NOT_IN_TOP,,,,,,,,,
+alyson oldoini,Alyson Oldoini,1,NOT_IN_TOP,,,,,,,,,
+alyssa ashley,Alyssa Ashley,1,NOT_IN_TOP,,,,,,,,,
+anne fontaine,Anne Fontaine,1,NOT_IN_TOP,,,,,,,,,
+aubusson,Aubusson,1,NOT_IN_TOP,,,,,,,,,
+axis,AXIS,1,NOT_IN_TOP,,,,,,,,,
+ben sherman,Ben Sherman,1,NOT_IN_TOP,,,,,,,,,
+blackglama,BLACKGLAMA,1,NOT_IN_TOP,,,,,,,,,
+byblos,BYBLOS,1,NOT_IN_TOP,,,,,,,,,
+carolina herrera.,CAROLINA HERRERA.,1,NOT_IN_TOP,,,,,,,,,
+celine,CELINE,1,NOT_IN_TOP,,,,,,,,,
+chaumet,Chaumet,1,NOT_IN_TOP,,,,,,,,,
+christian siriano,Christian Siriano,1,NOT_IN_TOP,,,,,,,,,
+clarins,CLARINS,1,NOT_IN_TOP,,,,,,,,,
+cofinluxe,Cofinluxe,1,NOT_IN_TOP,,,,,,,,,
+collistar,Collistar,1,NOT_IN_TOP,,,,,,,,,
+danielle steel,Danielle Steel,1,NOT_IN_TOP,,,,,,,,,
+deray,Deray,1,NOT_IN_TOP,,,,,,,,,
+ducati,Ducati,1,NOT_IN_TOP,,,,,,,,,
+dusita,Dusita,1,NOT_IN_TOP,,,,,,,,,
+dynasty of monaco,Dynasty of Monaco,1,NOT_IN_TOP,,,,,,,,,
+english laundry,English Laundry,1,NOT_IN_TOP,,,,,,,,,
+esprit,ESPRIT,1,NOT_IN_TOP,,,,,,,,,
+eutopie,Eutopie,1,NOT_IN_TOP,,,,,,,,,
+fifty (50) cent,Fifty (50) Cent,1,NOT_IN_TOP,,,,,,,,,
+franck muller geneve,Franck Muller Geneve,1,NOT_IN_TOP,,,,,,,,,
+gilles cantuel,Gilles Cantuel,1,NOT_IN_TOP,,,,,,,,,
+halle berry,Halle Berry,1,NOT_IN_TOP,,,,,,,,,
+histoires de parfums,HISTOIRES de PARFUMS,1,NOT_IN_TOP,,,,,,,,,
+illuminum,Illuminum,1,NOT_IN_TOP,,,,,,,,,
+joe sorrento,JOE SORRENTO,1,NOT_IN_TOP,,,,,,,,,
+l'artisan parfumeur,L'Artisan Parfumeur,1,NOT_IN_TOP,,,,,,,,,
+le cercle des parfumeurs createurs,Le Cercle Des Parfumeurs Createurs,1,NOT_IN_TOP,,,,,,,,,
+luciano soprani,Luciano Soprani,1,NOT_IN_TOP,,,,,,,,,
+luigi borrelli,Luigi Borrelli,1,NOT_IN_TOP,,,,,,,,,
+map of the heart,Map Of The Heart,1,NOT_IN_TOP,,,,,,,,,
+max deville,Max Deville,1,NOT_IN_TOP,,,,,,,,,
+micaelangelo,Micaelangelo,1,NOT_IN_TOP,,,,,,,,,
+michel germain,Michel Germain,1,NOT_IN_TOP,,,,,,,,,
+nautilus,Nautilus,1,NOT_IN_TOP,,,,,,,,,
+new york yankees,New York Yankees,1,NOT_IN_TOP,,,,,,,,,
+olfactive studio,Olfactive Studio,1,NOT_IN_TOP,,,,,,,,,
+one direction,One Direction,1,NOT_IN_TOP,,,,,,,,,
+pacoma,Pacoma,1,NOT_IN_TOP,,,,,,,,,
+pal zileri,PAL ZILERI,1,NOT_IN_TOP,,,,,,,,,
+panouge,Panouge,1,NOT_IN_TOP,,,,,,,,,
+parfums genty,Parfums Genty,1,NOT_IN_TOP,,,,,,,,,
+paul smith,PAUL SMITH,1,NOT_IN_TOP,,,,,,,,,
+pierre cardin,pierre cardin,1,NOT_IN_TOP,,,,,,,,,
+pitbull,PITBULL,1,NOT_IN_TOP,,,,,,,,,
+pola,POLA,1,NOT_IN_TOP,,,,,,,,,
+ponti parfum,Ponti Parfum,1,NOT_IN_TOP,,,,,,,,,
+prism parfums,Prism Parfums,1,NOT_IN_TOP,,,,,,,,,
+puccini,Puccini,1,NOT_IN_TOP,,,,,,,,,
+quiksilver,quiksilver,1,NOT_IN_TOP,,,,,,,,,
+ramon molvizar,Ramon Molvizar,1,NOT_IN_TOP,,,,,,,,,
+reem acra,Reem Acra,1,NOT_IN_TOP,,,,,,,,,
+repetto,REPETTO,1,NOT_IN_TOP,,,,,,,,,
+roads,Roads,1,NOT_IN_TOP,,,,,,,,,
+roberto capucci,Roberto Capucci,1,NOT_IN_TOP,,,,,,,,,
+teresa helbig,TERESA HELBIG,1,NOT_IN_TOP,,,,,,,,,

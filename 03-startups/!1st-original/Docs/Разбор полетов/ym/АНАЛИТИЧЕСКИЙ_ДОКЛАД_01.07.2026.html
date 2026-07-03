@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитический доклад — YM просадка — 1st-original — 01.07.2026</title>
+<style>
+@page { size: A4; margin: 18mm 16mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, "Helvetica Neue", "SF Pro Text", "Arial", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: #1d1d1f;
+  max-width: 100%;
+}
+h1 { font-size: 20pt; color: #003a70; border-bottom: 3px solid #003a70; padding-bottom: 8px; margin-top: 0; }
+h2 { font-size: 15pt; color: #003a70; border-bottom: 1px solid #c9d4e0; padding-bottom: 4px; margin-top: 22px; page-break-after: avoid; }
+h3 { font-size: 12pt; color: #1d1d1f; margin-top: 18px; page-break-after: avoid; }
+h4 { font-size: 11pt; color: #444; margin-top: 14px; page-break-after: avoid; }
+p { margin: 6px 0; }
+strong { color: #003a70; }
+em { color: #444; }
+a { color: #0066cc; text-decoration: none; }
+code, pre {
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  background: #f5f5f7;
+  font-size: 9pt;
+}
+code { padding: 1px 4px; border-radius: 3px; }
+pre { padding: 8px 12px; border-radius: 5px; overflow-x: auto; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 10px 0;
+  font-size: 9.5pt;
+  page-break-inside: avoid;
+}
+th, td {
+  border: 1px solid #c9d4e0;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #003a70; color: white; font-weight: 600; }
+tr:nth-child(even) td { background: #f5f8fb; }
+hr { border: none; border-top: 1px solid #c9d4e0; margin: 18px 0; }
+ul, ol { margin: 6px 0; padding-left: 22px; }
+li { margin: 2px 0; }
+blockquote {
+  border-left: 3px solid #003a70;
+  padding: 4px 12px;
+  background: #f5f8fb;
+  color: #555;
+  margin: 8px 0;
+}
+/* Page break helpers */
+h1, h2 { page-break-after: avoid; }
+table, pre { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+<h1 id="ym-2026-3">АНАЛИТИЧЕСКИЙ ДОКЛАД · YM просадка июня 2026 · 3 кабинета · выводы и задачи</h1>
+<p><strong>Проект:</strong> 1st-original (парфюмерный e-com Андрея Тимошенко)
+<strong>Автор:</strong> Mike, Коммерческий директор
+<strong>Дата:</strong> 2026-07-01
+<strong>Источники:</strong> три Excel-выгрузки из кабинетов ЯМ от 01.07.2026 (1st, PC, FDP), период 30.03–05.07.2026
+<strong>Документ:</strong> единый аналитический отчёт на основе <code>YM_DIAGNOSTIC_3cabinets_01.07.2026.xlsx</code> (12 листов). Заменяет разрозненные memo от 30.06 как source of truth для sync с Андреем 03.07.</p>
+<hr />
+<h2 id="1-executive-summary">1. Executive Summary</h2>
+<p>За последнюю неделю наблюдений (нормализованная к 7 дням) <strong>выручка ЯМ по 3 кабинетам составила 2.56 млн ₽ против 8.70 млн ₽ в здоровую неделю 15–22.06 — упущено 6.14 млн ₽/нед</strong> (1st: −4.33M, PC: −1.45M, FDP: −0.36M). Накопленные потери с 24.06 — ~5.3 млн ₽ (совпадает с оценкой memo 30.06).</p>
+<p><strong>Диагноз по данным (5 ключевых выводов):</strong></p>
+<ol>
+<li><strong>Все три кабинета показали TOP-FUNNEL collapse</strong> — слом на верху воронки (Показы −67…−81%), а не на конверсии.</li>
+<li><strong>Парадокс конверсии:</strong> CR в корзину вырос 3x, AOV вырос +9.7%, cancel rate упал. Это <strong>selection bias</strong> — схлопнут массовый трафик, остались только лояльные покупатели.</li>
+<li><strong>290 zombie SKU</strong> (153+103+34) — продавались в мае-июне, ноль заказов в последние 2 недели. Включая флагманы (Versace, Dior, Trussardi, Moschino).</li>
+<li><strong>FDP — не контрольная группа.</strong> Его structural break наступил <strong>18.05</strong> — на 4 недели раньше 1st+PC. Claim memo 30.06 «FDP +4%» — артефакт узкого окна.</li>
+<li><strong>1st и PC — related samples:</strong> 1203 общих SKU (78% каталога PC). Их синхронный обвал — один операционный контур, не внешний фактор ЯМ.</li>
+</ol>
+<p><strong>Что отвергаем</strong> (по данным): гипотезы «плохие карточки», «цены высокие», «конкуренты дешевле», «фото плохие», «fulfillment problem» — все опровергаются паттерном метрик.</p>
+<p><strong>Что наиболее вероятно</strong> (но требует внешних данных для подтверждения): <strong>stockout cascade</strong> (OOS по топ-брендам), <strong>catalog/indexing purge</strong> (ЯМ-алгоритм или YML-сбой), <strong>brand-level block</strong> (серый импорт). Эти три гипотезы данных согласуются с паттерном; финальный вердикт — после выполнения задач NS-1…NS-3 (см. раздел 6).</p>
+<hr />
+<h2 id="2">2. Методология</h2>
+<p>Свежий разбор <strong>с нуля</strong>, без привязки к 6 гипотезам H1–H6 из memo 30.06. Шесть слоёв анализа:</p>
+<table>
+<thead>
+<tr>
+<th>Слой</th>
+<th>Вопрос</th>
+<th>Инструмент</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1 · Top-line</td>
+<td>Что и когда упало</td>
+<td>14 недель × 3 кабинета, breakpoint detection</td>
+</tr>
+<tr>
+<td>L2 · Funnel</td>
+<td>Где сломалась воронка</td>
+<td>CR в корзину/заказ/покупку, cancel/return rates</td>
+</tr>
+<tr>
+<td>L3 · Segmentation</td>
+<td>Кто упал</td>
+<td>По брендам, SKU, ценовым сегментам, cross-cabinet</td>
+</tr>
+<tr>
+<td>L4 · Patterns</td>
+<td>Какие закономерности</td>
+<td>Корреляции цена↔заказы, AOV, аномалии</td>
+</tr>
+<tr>
+<td>L5 · Hypotheses</td>
+<td>Что наиболее вероятно</td>
+<td>Data-driven, с evidence</td>
+</tr>
+<tr>
+<td>L6 · Triage</td>
+<td>Что восстанавливать</td>
+<td>Top-30 SKU с priority P1/P2/P3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mapping кабинетов к файлам:</strong> ym1 = 1st, ym2 = PC, ym3 = FDP (подтверждено пользователем).</p>
+<hr />
+<h2 id="3">3. Квантификация · цифры</h2>
+<h3 id="31">3.1 Выручка по кабинетам (Сумма заказов, ₽/нед)</h3>
+<table>
+<thead>
+<tr>
+<th>Кабинет</th>
+<th style="text-align: right;">Здоровая (15–22.06)</th>
+<th style="text-align: right;">Текущая (29.06–05.07, 7-дневный экв.)</th>
+<th style="text-align: right;">Δ</th>
+<th style="text-align: right;">Δ от пика</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td style="text-align: right;">6 149 535</td>
+<td style="text-align: right;">1 819 818</td>
+<td style="text-align: right;"><strong>−70.4%</strong></td>
+<td style="text-align: right;">−87.3%</td>
+</tr>
+<tr>
+<td>PC</td>
+<td style="text-align: right;">2 020 619</td>
+<td style="text-align: right;">568 680</td>
+<td style="text-align: right;"><strong>−71.9%</strong></td>
+<td style="text-align: right;">−87.9%</td>
+</tr>
+<tr>
+<td>FDP</td>
+<td style="text-align: right;">529 518</td>
+<td style="text-align: right;">174 291</td>
+<td style="text-align: right;"><strong>−67.1%</strong></td>
+<td style="text-align: right;">−88.4%</td>
+</tr>
+<tr>
+<td><strong>Итого</strong></td>
+<td style="text-align: right;"><strong>8 699 672</strong></td>
+<td style="text-align: right;"><strong>2 562 789</strong></td>
+<td style="text-align: right;"><strong>−70.6%</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-breakpoint">3.2 Структурные breakpoint'ы</h3>
+<table>
+<thead>
+<tr>
+<th>Кабинет</th>
+<th>Последний локальный максимум</th>
+<th>Structural breakpoint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td>15.06–21.06 (6.15M)</td>
+<td><strong>22.06–28.06</strong></td>
+</tr>
+<tr>
+<td>PC</td>
+<td>15.06–21.06 (2.02M)</td>
+<td><strong>22.06–28.06</strong></td>
+</tr>
+<tr>
+<td>FDP</td>
+<td>11.05–17.05 (644K)</td>
+<td><strong>18.05–24.05</strong> ← на 4 недели раньше</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-funnel-verdict">3.3 Funnel verdict</h3>
+<table>
+<thead>
+<tr>
+<th>Кабинет</th>
+<th style="text-align: right;">Δ Показы (healthy→latest)</th>
+<th style="text-align: right;">Δ CR в корзину (пп)</th>
+<th style="text-align: right;">Δ Cancel rate (пп)</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td style="text-align: right;"><strong>−67.1%</strong></td>
+<td style="text-align: right;">+0.02</td>
+<td style="text-align: right;">−11.98</td>
+<td><strong>TOP-FUNNEL</strong></td>
+</tr>
+<tr>
+<td>PC</td>
+<td style="text-align: right;"><strong>−81.3%</strong></td>
+<td style="text-align: right;">+0.20</td>
+<td style="text-align: right;">−8.71</td>
+<td><strong>TOP-FUNNEL</strong></td>
+</tr>
+<tr>
+<td>FDP</td>
+<td style="text-align: right;"><strong>−71.2%</strong></td>
+<td style="text-align: right;">+0.02</td>
+<td style="text-align: right;">−11.76</td>
+<td><strong>TOP-FUNNEL</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-zombie-sku-129-21">3.4 Zombie SKU (потеря 1.29 млн ₽/нед = 21% всех потерь)</h3>
+<table>
+<thead>
+<tr>
+<th>Кабинет</th>
+<th style="text-align: right;">Кол-во zombie</th>
+<th style="text-align: right;">Потеря/нед</th>
+<th style="text-align: right;">% от потерь кабинета</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">847 277 ₽</td>
+<td style="text-align: right;">19.6%</td>
+</tr>
+<tr>
+<td>PC</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">331 195 ₽</td>
+<td style="text-align: right;">22.8%</td>
+</tr>
+<tr>
+<td>FDP</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">109 320 ₽</td>
+<td style="text-align: right;">30.8%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Топ-zombie-флагманы:</strong> Versace Bright Crystal (65→0), Trussardi Uomo (64→0), Dior Sauvage (25→0), Moschino Funny (62→0), Marc-Antoine Barrois Ganymede, Franck Boclet Sugar, Thomas Kosmala №4.</p>
+<h3 id="35">3.5 Концентрация потерь по брендам</h3>
+<table>
+<thead>
+<tr>
+<th>Кабинет</th>
+<th>Top-5 брендов</th>
+<th style="text-align: right;">Доля потерь</th>
+<th>Top-10</th>
+<th style="text-align: right;">Доля</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st</td>
+<td>Versace, D&amp;G, Hugo Boss, CH, Banderas</td>
+<td style="text-align: right;"><strong>42.6%</strong></td>
+<td>+ YSL, CK, Paco Rabanne, Lacoste, Armaf</td>
+<td style="text-align: right;">62.6%</td>
+</tr>
+<tr>
+<td>PC</td>
+<td>Versace, Lacoste, D&amp;G, Moschino, …</td>
+<td style="text-align: right;"><strong>59.6%</strong></td>
+<td>…</td>
+<td style="text-align: right;">74.7%</td>
+</tr>
+<tr>
+<td>FDP</td>
+<td>Lacoste, Tiziana Terenzi, …</td>
+<td style="text-align: right;"><strong>62.1%</strong></td>
+<td>…</td>
+<td style="text-align: right;">94.9%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="36-cross-cabinet-overlap">3.6 Cross-cabinet overlap</h3>
+<table>
+<thead>
+<tr>
+<th>Пересечение</th>
+<th style="text-align: right;">Кол-во SKU</th>
+<th>Комментарий</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st ∩ PC</td>
+<td style="text-align: right;">1 203</td>
+<td>78% каталога PC → related samples</td>
+</tr>
+<tr>
+<td>1st ∩ FDP</td>
+<td style="text-align: right;">929</td>
+<td>49% каталога 1st → частично разные</td>
+</tr>
+<tr>
+<td>PC ∩ FDP</td>
+<td style="text-align: right;">1 023</td>
+<td>66% каталога FDP</td>
+</tr>
+<tr>
+<td>Все три</td>
+<td style="text-align: right;">860</td>
+<td>Ядро ассортимента</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4">4. Ключевые выводы · что мы узнали</h2>
+<h3 id="1-top-funnel-collapse">Вывод 1 · TOP-FUNNEL collapse — слом на видимости, не на конверсии</h3>
+<p>Все 3 кабинета показывают одинаковый паттерн: Показы рухнули на 67–81% от healthy-недели, при этом <strong>CR в корзину не упал, а местами вырос</strong>. Это однозначно классифицирует проблему как <strong>reach/visibility breakdown</strong> (сток, indexing, алгоритм, YML), а не как card/price/checkout problem.</p>
+<p><strong>Доказательная сила:</strong> если бы卡片ка или цена стали хуже, CR в корзину упал бы, а не вырос. Если бы fulfillment сломался — cancel/return rates выросли бы, а не упали.</p>
+<h3 id="2-selection-bias">Вывод 2 · Парадокс конверсии = selection bias</h3>
+<p>В 1st за период просадки:
+- CR в корзину вырос с 0.30% (апрель) до 0.93% (W_DROP) — <strong>в 3 раза</strong>
+- AOV вырос с 4500₽ до 4936₽ — <strong>+9.7%</strong>
+- Cancel rate упал с ~19% до 0.63%</p>
+<p><strong>Интерпретация:</strong> оставшийся трафик — high-intent (прямой/брендовый поиск, закладки). Эти покупатели конвертируются лучше, покупают дороже, реже отменяют. Массовый browsing-трафик с каталога/поиска ЯМ <strong>схлопнут</strong>.</p>
+<p><strong>Что отсекает этот вывод:</strong>
+- ❌ Карточки стали хуже — CR бы упал
+- ❌ Цены высокие / конкуренты дешевле — AOV бы упал от down-trading
+- ❌ Качество фото — CR в заказ бы упал
+- ❌ Fulfillment — cancel/return rates выросли бы</p>
+<h3 id="3-fdp-cabinet-timeline">Вывод 3 · FDP — не контрольная группа, а cabinet с собственным timeline</h3>
+<p>Memo 30.06 использовало FDP как healthy baseline, claim «FDP +4%» относительно 16–22.06 vs 24–30.06. <strong>Это артефакт узкого окна.</strong> Структурный анализ 14 недель показывает: FDP упал с пика 18.05–24.05, на 4 недели раньше 1st+PC. К 29.06+ FDP потерял 67.1% от пика — почти столько же, сколько 1st и PC.</p>
+<p><strong>Следствие:</strong> сравнения «FDP healthy, 1st+PC больны» — методологически неверны. Каждый кабинет надо рассматривать с собственным timeline'ом.</p>
+<h3 id="4-1st-pc">Вывод 4 · 1st и PC — один операционный контур</h3>
+<p>1 203 общих SKU между 1st и PC = 78% каталога PC. Это указывает на <strong>общий поставщик, общий склад, общую ценовую политику, общий YML</strong>. Поэтому их синхронный обвал 22–28.06 — это <strong>один инцидент на две витрины</strong>, не два независимых.</p>
+<p><strong>Следствие:</strong> framing «синхронность 3 кабинетов = внешний фактор ЯМ» из memo 30.06 неверен. Синхронны только 1st+PC, и их синхронность объясняется внутренней связкой, не внешним воздействием. FDP с меньшим пересечением упал в своё время.</p>
+<h3 id="5-brand-concentrated-diffuse">Вывод 5 · Потери brand-concentrated, не diffuse</h3>
+<p>Топ-5 брендов дают 43–62% всех потерь кабинета, топ-10 — 63–95%. Это не «всё упало на 70%», а <strong>«топовые флагманы упали на 90%, long-tail пострадал меньше»</strong>. Такая концентрация — признак <strong>системного действия на brand-level</strong> (серый рынок, brand-specific блокировка, коллективный OOS по поставщику).</p>
+<h3 id="_1">Дополнительные наблюдения</h3>
+<ul>
+<li><strong>Цена↔просадка корреляция слабая</strong> (r=0.21 по top-50 SKU) — цены практически не двигались во время просадки.</li>
+<li><strong>Продвижение = 0</strong> в последние недели во всех 3 кабинетах, ноPromo никогда не было значимым каналом — не объясняет просадку.</li>
+<li><strong>Cancel/Return spikes</strong> (12 аномалий) распределены по всему периоду, не концентрируются в окне просадки.</li>
+</ul>
+<hr />
+<h2 id="5">5. Ограничения разбора</h2>
+<p>Что <strong>не может</strong> доказать или опровергнуть этот анализ на текущих данных:</p>
+<table>
+<thead>
+<tr>
+<th>Что не видно</th>
+<th>Что нужно для вердикта</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stock levels (склад)</td>
+<td>1С / FBY-кабинет — выгрузка по zombie SKU</td>
+</tr>
+<tr>
+<td>YML feed state</td>
+<td>Логи YML-выгрузок 22–26.06</td>
+</tr>
+<tr>
+<td>Competitor prices</td>
+<td>Парсинг цен топ-5 конкурентов по общим SKU</td>
+</tr>
+<tr>
+<td>ЯМ cabinet actions log</td>
+<td>Тикет в ЯМ-поддержку</td>
+</tr>
+<tr>
+<td>Search vs catalog traffic split</td>
+<td>Детализированный трафик-отчёт из кабинета</td>
+</tr>
+<tr>
+<td>Daily granularity</td>
+<td>Отдельный кабинет-экспорт по дням</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="6">6. ЗАДАЧИ · что делаем</h2>
+<p>Задачи prioritизированы по горизонту (немедленные / неделя / 2–4 недели). Для каждой: owner, deadline, формат отчёта, ожидаемый результат.</p>
+<h3 id="61-4872-sync-0307">6.1 Немедленные задачи (48–72 часа, до sync с Андреем 03.07)</h3>
+<h4 id="ns-1-zombie-sku-1">NS-1 · Сверка zombie-SKU со складом 1С</h4>
+<ul>
+<li><strong>Owner:</strong> Настя × логист</li>
+<li><strong>Deadline:</strong> 02.07 EOD</li>
+<li><strong>Вход:</strong> <code>YM_DIAGNOSTIC_3cabinets_01.07.2026.xlsx</code>, лист <code>04_SKU_zombie</code> (256 SKU по 1st+PC)</li>
+<li><strong>Действие:</strong> для каждого SKU получить статус: FBY stock / FBS stock / в пути / списано</li>
+<li><strong>Формат отчёта:</strong> Google Sheet с колонками <code>sku_market, brand, model, cabinet, status, qty, expected_restock_date</code></li>
+<li><strong>Ожидаемый результат:</strong> подтверждает или опровергает Cause #1 (stockout cascade). Если ≥60% zombie = OOS — сток primary cause. Если ≤30% OOS — indexing/algorithm primary.</li>
+</ul>
+<h4 id="ns-2-yml-diff-1st-pc">NS-2 · YML-фид diff для 1st и PC</h4>
+<ul>
+<li><strong>Owner:</strong> Ваня (опердир) / техспец</li>
+<li><strong>Deadline:</strong> 02.07 EOD</li>
+<li><strong>Действие:</strong> diff еженедельных YML-выгрузок 1st + PC между 22.06 и 26.06. Цель — найти structural change: available-флаги, категории, цены, картинки, stock-status</li>
+<li><strong>Формат отчёта:</strong> короткий memo: «OK / найдены отличия» + Excel-список затронутых SKU с типом отличия</li>
+<li><strong>Ожидаемый результат:</strong> подтверждает или опровергает Cause #2 (catalog/indexing purge). Если YML-сбой найден — фиксится за часы.</li>
+</ul>
+<h4 id="ns-3-cabinet-1st">NS-3 · Тикет в ЯМ-поддержку по cabinet 1st</h4>
+<ul>
+<li><strong>Owner:</strong> Никита (ЯМ-подрядчик)</li>
+<li><strong>Deadline:</strong> 03.07 (sync с Андреем)</li>
+<li><strong>Действие:</strong> запрос в ЯМ с описанием: «88% SKU обнулились 29.06 при стабильных ценах (1st cabinet). Проверьте journal of cabinet actions 22–30.06: акции, блокировки, фильтры, sanctions, brand-level restrictions»</li>
+<li><strong>Формат отчёта:</strong> ответ ЯМ (скриншот + краткий summary)</li>
+<li><strong>Ожидаемый результат:</strong> прямой ответ от ЯМ о cabinet-level events. Если ЯМ подтверждает блокировку/санкцию — это root cause.</li>
+</ul>
+<h4 id="ns-4-cross-cabinet-zombie-pattern-sku-1stpc">NS-4 · Cross-cabinet zombie pattern (общие SKU 1st+PC)</h4>
+<ul>
+<li><strong>Owner:</strong> Mike</li>
+<li><strong>Deadline:</strong> 02.07 EOD</li>
+<li><strong>Вход:</strong> 1203 общих SKU 1st+PC, из них zombie в обоих кабинетах / zombie только в одном</li>
+<li><strong>Действие:</strong> определить overlap zombie-паттерна. Если 80%+ zombie в обоих — это supplier/stockout (общий сток). Если разойдётся — это cabinet-specific (algorithm/indexing на кабинете)</li>
+<li><strong>Формат отчёта:</strong> таблица overlap + краткий memo-вердикт</li>
+<li><strong>Ожидаемый результат:</strong> разделяет «общий поставщик» vs «кабинет-specific ЯМ» гипотезы.</li>
+</ul>
+<h4 id="ns-5-root-cause-fdp-18052405">NS-5 · Root-cause-анализ FDP за 18.05–24.05</h4>
+<ul>
+<li><strong>Owner:</strong> Mike × Никита</li>
+<li><strong>Deadline:</strong> 03.07</li>
+<li><strong>Действие:</strong> попытаться найти event в FDP на неделе 18–24.05, который объясняет более ранний слом: отдельная акция ЯМ? Отдельный OOS? Отдельный ценовой шок? Отдельная блокировка бренда?</li>
+<li><strong>Формат отчёта:</strong> 1-page memo «Что произошло в FDP 18–24.05»</li>
+<li><strong>Ожидаемый результат:</strong> если FDP упал по той же причине, что 1st+PC, но раньше — это leading indicator, и root cause один на всех. Если по другой — это разные инциденты.</li>
+</ul>
+<hr />
+<h3 id="62-1-0707">6.2 Краткосрочные задачи (1 неделя, до 07.07)</h3>
+<h4 id="s-1-30-triage-sku">S-1 · Восстановление топ-30 triage SKU</h4>
+<ul>
+<li><strong>Owner:</strong> Настя × Ксения</li>
+<li><strong>Deadline:</strong> 07.07</li>
+<li><strong>Вход:</strong> <code>TRIAGE_TOP30_01.07.2026.md</code>, 26 P1 + 4 P2 SKU</li>
+<li><strong>Действие:</strong> для каждого P1 SKU — восстановить сток ИЛИ разблокировать карточку ИЛИ переиндексировать. Для P2 SKU (Versace Bright Crystal, D&amp;G) — откатить цену к уровню 22.06</li>
+<li><strong>Формат отчёта:</strong> Google Sheet с колонками <code>rank, sku, action_taken, status, expected_recovery_date, recovered_revenue_day_1..7</code></li>
+<li><strong>Ожидаемый результат:</strong> восстановление ≥50% оборота топ-30 к 07.07 = +1.5M₽/нед</li>
+</ul>
+<h4 id="s-2-brand-level-investigation-5">S-2 · Brand-level investigation по топ-5 брендов</h4>
+<ul>
+<li><strong>Owner:</strong> Никита × Mike</li>
+<li><strong>Deadline:</strong> 05.07</li>
+<li><strong>Вход:</strong> топ-5 брендов 1st: Versace, D&amp;G, Hugo Boss, Carolina Herrera, Antonio Banderas</li>
+<li><strong>Действие:</strong> для каждого бренда проверить: (а) поставщик стока, (б) есть ли блокировки серого импорта на ЯМ по этому бренду, (в) конкурентное окружение — кто ещё продаёт, по каким ценам, (г) brand-specific events (акции, sanctions)</li>
+<li><strong>Формат отчёта:</strong> 5 brand-profiles (по 1 странице)</li>
+<li><strong>Ожидаемый результат:</strong> разделяет «серый рынок блокируют» vs «поставщик OOS» vs «естественная просадка» по каждому бренду</li>
+</ul>
+<h4 id="s-3-daily-incident-standup-1100">S-3 · Daily incident standup 11:00</h4>
+<ul>
+<li><strong>Owner:</strong> Mike × Настя × Ксения × Никита × Владимир × Ваня</li>
+<li><strong>Deadline:</strong> с 02.07 до выхода из инцидента</li>
+<li><strong>Формат:</strong> 15 минут, жёсткая повестка: (1) что закрыли вчера, (2) что сегодня, (3) какие блокеры. Без стратегических тем</li>
+<li><strong>Формат отчёта:</strong> 3 строки в Telegram-чат инцидента после каждого standup</li>
+<li><strong>Ожидаемый результат:</strong> синхронизация команды, недопущение срыва задач как в прошлую итерацию (4 из 7 задач 26.06 не выполнены)</li>
+</ul>
+<h4 id="s-4-postmortem-4-2606">S-4 · Postmortem 4 невыполненных задач из отчёта 26.06</h4>
+<ul>
+<li><strong>Owner:</strong> Mike</li>
+<li><strong>Deadline:</strong> 03.07</li>
+<li><strong>Действие:</strong> по каждой из 4 задач (откат цен, сток FBY, аудит карточек, YML-проверка) — владелец, что блокировало, что менять в процессе</li>
+<li><strong>Формат отчёта:</strong> 1-page memo с 4 разделами</li>
+<li><strong>Ожидаемый результат:</strong> понимание, <strong>почему</strong> команды не выполняет согласованные задачи. Без этого новый action list повторит судьбу старого.</li>
+</ul>
+<hr />
+<h3 id="63-24-2807">6.3 Среднесрочные задачи (2–4 недели, до 28.07)</h3>
+<h4 id="m-1-raci">M-1 · RACI по ЯМ</h4>
+<ul>
+<li><strong>Owner:</strong> Mike × Настя</li>
+<li><strong>Deadline:</strong> 07.07</li>
+<li><strong>Действие:</strong> для каждого из 3 кабинетов (1st, PC, FDP) определить Responsible и Accountable за: (а) цены, (б) сток, (в) буст, (г) карточки, (д) реакцию на инциденты</li>
+<li><strong>Формат отчёта:</strong> матрица 5 процессов × 3 кабинета × 11 ролей</li>
+<li><strong>Ожидаемый результат:</strong> исчезает серая зона «чья это задача» при следующем инциденте</li>
+</ul>
+<h4 id="m-2-incident-register">M-2 · Incident register</h4>
+<ul>
+<li><strong>Owner:</strong> Mike</li>
+<li><strong>Deadline:</strong> 10.07</li>
+<li><strong>Действие:</strong> любая просадка &gt;10% за день в любом кабинете получает запись с SLA реакции (1 час — acknowledgment, 4 часа — triage, 24 часа — root cause hypothesis)</li>
+<li><strong>Формат отчёта:</strong> Google Sheet с колонками <code>date, cabinet, metric, delta_pct, severity, owner, status, root_cause</code></li>
+<li><strong>Ожидаемый результат:</strong> следующий инцидент не превращается в хаос</li>
+</ul>
+<h4 id="m-3-postmortem-template">M-3 · Postmortem template</h4>
+<ul>
+<li><strong>Owner:</strong> Mike</li>
+<li><strong>Deadline:</strong> 10.07</li>
+<li><strong>Действие:</strong> шаблон из 5 блоков: timeline, root cause, impact, what worked, action items</li>
+<li><strong>Формат отчёта:</strong> markdown-шаблон в <code>Docs/templates/</code></li>
+<li><strong>Ожидаемый результат:</strong> стандартизация процесса разбора инцидентов</li>
+</ul>
+<h4 id="m-4-torgstat-pilot">M-4 · Torgstat pilot</h4>
+<ul>
+<li><strong>Owner:</strong> Mike × Андрей (email + admin rights)</li>
+<li><strong>Deadline:</strong> 15.07 (после approval Андрея на sync 03.07)</li>
+<li><strong>Действие:</strong> пилот 30 дней на 1st + FDP + PC, заменить ручные Excel-выгрузки</li>
+<li><strong>Формат отчёта:</strong> пилотный отчёт через 30 дней</li>
+<li><strong>Ожидаемый результат:</strong> автоматический мониторинг просадок в реальном времени, а не недельные Excel-выгрузки</li>
+</ul>
+<h4 id="m-5-checkpoint-sync-0307-0707">M-5 · Checkpoint с Андреем на sync 03.07 и 07.07</h4>
+<ul>
+<li><strong>Owner:</strong> Mike</li>
+<li><strong>Deadline:</strong> 03.07 (статус), 07.07 (вердикт)</li>
+<li><strong>Действие:</strong> на sync 03.07 — статус стабилизации + промежуточные вердикты + 3 approval-запроса (бюджет на буст, Torgstat admin rights, 2-й РОП). На sync 07.07 — final root cause + что меняем в операционке</li>
+<li><strong>Формат отчёта:</strong> one-pager «Root cause + что меняем» для Андрея к 07.07</li>
+<li><strong>Ожидаемый результат:</strong> явное согласие Андрея на новый operating rhythm для ЯМ</li>
+</ul>
+<hr />
+<h2 id="7">7. Карта задач · сводное представление</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Задача</th>
+<th>Owner</th>
+<th>Deadline</th>
+<th>Горизонт</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NS-1</td>
+<td>Сверка zombie со складом 1С</td>
+<td>Настя × логист</td>
+<td>02.07 EOD</td>
+<td>48ч</td>
+</tr>
+<tr>
+<td>NS-2</td>
+<td>YML diff 22–26.06</td>
+<td>Ваня / техспец</td>
+<td>02.07 EOD</td>
+<td>48ч</td>
+</tr>
+<tr>
+<td>NS-3</td>
+<td>Тикет в ЯМ-поддержку</td>
+<td>Никита</td>
+<td>03.07</td>
+<td>72ч</td>
+</tr>
+<tr>
+<td>NS-4</td>
+<td>Cross-cabinet zombie overlap</td>
+<td>Mike</td>
+<td>02.07 EOD</td>
+<td>48ч</td>
+</tr>
+<tr>
+<td>NS-5</td>
+<td>Root-cause FDP 18–24.05</td>
+<td>Mike × Никита</td>
+<td>03.07</td>
+<td>72ч</td>
+</tr>
+<tr>
+<td>S-1</td>
+<td>Восстановление top-30 SKU</td>
+<td>Настя × Ксения</td>
+<td>07.07</td>
+<td>1 нед</td>
+</tr>
+<tr>
+<td>S-2</td>
+<td>Brand investigation top-5</td>
+<td>Никита × Mike</td>
+<td>05.07</td>
+<td>4 дня</td>
+</tr>
+<tr>
+<td>S-3</td>
+<td>Daily standup 11:00</td>
+<td>вся команда</td>
+<td>с 02.07</td>
+<td>ongoing</td>
+</tr>
+<tr>
+<td>S-4</td>
+<td>Postmortem 4 задач 26.06</td>
+<td>Mike</td>
+<td>03.07</td>
+<td>72ч</td>
+</tr>
+<tr>
+<td>M-1</td>
+<td>RACI по ЯМ</td>
+<td>Mike × Настя</td>
+<td>07.07</td>
+<td>1 нед</td>
+</tr>
+<tr>
+<td>M-2</td>
+<td>Incident register</td>
+<td>Mike</td>
+<td>10.07</td>
+<td>10 дн</td>
+</tr>
+<tr>
+<td>M-3</td>
+<td>Postmortem template</td>
+<td>Mike</td>
+<td>10.07</td>
+<td>10 дн</td>
+</tr>
+<tr>
+<td>M-4</td>
+<td>Torgstat pilot</td>
+<td>Mike × Андрей</td>
+<td>15.07</td>
+<td>2 нед</td>
+</tr>
+<tr>
+<td>M-5</td>
+<td>Checkpoint sync 03.07 + 07.07</td>
+<td>Mike</td>
+<td>03.07 / 07.07</td>
+<td>ongoing</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="8-success-criteria">8. Success Criteria · как поймём, что разбор сработал</h2>
+<p>К 07.07 должно быть выполнено:
+1. Все 5 немедленных задач (NS-1…NS-5) закрыты с вердиктом.
+2. Топ-30 SKU восстановлены на ≥50% оборота.
+3. FDP-инцидент 18.05 разобран отдельно.
+4. One-pager «Root cause + что меняем» отправлен Андрею.
+5. RACI по ЯМ согласован с Настей и командой.
+6. Incident register готов к применению.</p>
+<p><strong>План не сработал, если:</strong>
+- к 07.07 выручка 1st+PC не вернулась к 80% от 16–22.06 → проблема структурная, не операционная
+- гипотезы не закрыты вердиктом → Mike спускается в кабинеты и собирает данные сам
+- команда срывает daily standup → эскалация в HR, разговор Андрея с конкретными именами</p>
+<hr />
+<h2 id="9-call">9. Эскалация · красные флаги для немедленного call с Андреем</h2>
+<p>Эскалация до 03.07 если:
+- просадка 01–02.07 не замедлилась (не вышли на плато)
+- OOS продолжает расти после NS-1
+- команда не приходит на daily standup или срывает отчётность по NS-1…NS-5
+- NS-3 возвращает ответ «действует cabinet-level restriction / sanction» от ЯМ</p>
+<p>В любом из этих случаев Mike запрашивает у Андрея экстренный call в течение 24 часов.</p>
+<hr />
+<h2 id="10">10. Что сознательно за скобками</h2>
+<ul>
+<li><strong>WB-просадка</strong> — отдельный разбор (параллельный инцидент, см. memo 30.06)</li>
+<li><strong>Vellato</strong> — зона Максима Крохлова, не трогаем</li>
+<li><strong>Стратегические вопросы 90-day checklist</strong> (P&amp;L по SKU, курсовые разницы, Торгстат как стратегический проект) — вне этого разбора</li>
+<li><strong>SaleBot</strong> — отдельная задача</li>
+<li><strong>Командные назначения и HR-вопросы</strong> — после M-1 (RACI), не в рамках диагностики</li>
+</ul>
+<hr />
+<h2 id="11">11. Артефакты разбора</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Что внутри</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>АНАЛИТИЧЕСКИЙ_ДОКЛАД_01.07.2026.md</code></td>
+<td><strong>этот документ</strong> — единый отчёт с выводами и задачами</td>
+</tr>
+<tr>
+<td><code>YM_DIAGNOSTIC_3cabinets_01.07.2026.xlsx</code></td>
+<td>12 листов: Summary, Breakpoints, Funnel verdicts, Funnel weekly, Brands, SKU top-50, Zombie SKU, Price segments, Cross-cabinet, AOV, Spikes, Triage, Hypotheses, Key findings</td>
+</tr>
+<tr>
+<td><code>ROOT_CAUSE_MEMO_01.07.2026.md</code></td>
+<td>Короткое memo с root cause + 3 следующими шагами</td>
+</tr>
+<tr>
+<td><code>TRIAGE_TOP30_01.07.2026.md</code></td>
+<td>Топ-30 SKU с приоритетом P1/P2 для restore</td>
+</tr>
+<tr>
+<td><code>build_ym_diagnostic.py</code></td>
+<td>Воспроизводимый скрипт-генератор (cache в <code>.cache_ym_diag.pkl</code>)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>Документ — рабочий. Обновляется по мере выполнения задач и получения новых данных. Final version — к sync 07.07.</em></p>
+</body>
+</html>
