@@ -36,3 +36,6 @@
 
 # Лог-файлы
 *.log
+.DS_Store
+**/.DS_Store
+03-startups/!Proxima/5_calls/_audio/
