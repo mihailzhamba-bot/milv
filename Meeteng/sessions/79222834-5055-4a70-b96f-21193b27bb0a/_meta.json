@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-07-06T10:34:49.635Z",
+  "event": {
+    "calendar_id": "39070085-2691-4542-8a2f-a9b1560226bc",
+    "ended_at": "2026-07-06T11:45:00+00:00",
+    "has_recurrence_rules": true,
+    "is_all_day": false,
+    "recurrence_series_id": "104C9FB2-F155-4FF0-A010-4DD046F78E72",
+    "started_at": "2026-07-06T11:00:00+00:00",
+    "title": "Анастасия",
+    "tracking_id": "B51B0FBE-6B65-4092-B3E8-76F402DADCD5:104C9FB2-F155-4FF0-A010-4DD046F78E72:2026-07-06"
+  },
+  "id": "79222834-5055-4a70-b96f-21193b27bb0a",
+  "participants": [],
+  "title": "Анастасия",
+  "user_id": "00000000-0000-0000-0000-000000000000"
+}

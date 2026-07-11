@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adri's Tree · Финансы для Ольги</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #FFFFFF; color: #1A1A1A; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 8.5pt; line-height: 1.3; -webkit-print-color-adjust: exact; }
+  .page { width: 210mm; min-height: 297mm; padding: 9mm 12mm 7mm; }
+  .header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5pt solid #B8956A; padding-bottom: 3mm; margin-bottom: 4mm; }
+  .brand { font-weight: 700; font-size: 12pt; color: #B8956A; letter-spacing: 0.5pt; }
+  .brand .small { font-size: 8pt; color: #888; font-weight: 400; margin-left: 4pt; }
+  .meta { text-align: right; font-size: 8pt; color: #777; line-height: 1.4; }
+  h1 { font-size: 14pt; font-weight: 700; letter-spacing: -0.3pt; margin-bottom: 1mm; color: #1A1A1A; }
+  .subtitle { font-size: 9pt; color: #777; font-style: italic; margin-bottom: 3mm; }
+  h2 { font-size: 9.5pt; font-weight: 700; color: #B8956A; margin-top: 2.5mm; margin-bottom: 1mm; text-transform: uppercase; letter-spacing: 0.8pt; border-bottom: 0.5pt solid #EEE; padding-bottom: 0.5mm; }
+  .tldr { background: #FAF4EA; border-left: 2pt solid #B8956A; padding: 2mm 3.5mm; margin: 1.5mm 0 2.5mm; font-size: 9pt; }
+  table { width: 100%; border-collapse: collapse; margin: 1.5mm 0; font-size: 8.5pt; }
+  th { background: #2C3E50; color: white; padding: 1.6mm 2mm; text-align: left; font-size: 7.5pt; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4pt; }
+  th.r { text-align: right; }
+  td { padding: 1.4mm 2mm; border-bottom: 0.5pt solid #EEE; vertical-align: top; }
+  td.r { text-align: right; font-variant-numeric: tabular-nums; }
+  td.strong { font-weight: 700; }
+  td.accent { color: #B8956A; font-weight: 600; }
+  td.green { color: #2E7D32; font-weight: 600; }
+  td.red { color: #C62828; font-weight: 600; }
+  tr.total td { border-top: 1.5pt solid #B8956A; font-weight: 700; background: #FAF4EA; }
+  .num { font-variant-numeric: tabular-nums; }
+  .ask { background: #FFF8E1; border: 1pt solid #B58900; padding: 3mm 4mm; margin-top: 3mm; border-radius: 0.5mm; }
+  .ask-title { font-size: 9pt; font-weight: 700; color: #B58900; text-transform: uppercase; letter-spacing: 1.2pt; margin-bottom: 1.5mm; }
+  .ask ol { padding-left: 4mm; }
+  .ask li { margin-bottom: 0.8mm; }
+  p { margin-bottom: 1.5mm; }
+  ul { padding-left: 4mm; margin: 1mm 0; }
+  li { margin-bottom: 0.7mm; line-height: 1.3; }
+  .footer { margin-top: 4mm; padding-top: 2mm; border-top: 0.5pt solid #EEE; font-size: 7pt; color: #888; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="brand">Proxima<span class="small">· Финансы</span></div>
+    <div class="meta">
+      <strong>Для:</strong> Ольга И. · Owner 80%<br>
+      09.07.2026 · Внутренний документ
+    </div>
+  </div>
+
+  <h1>Adri's Tree · Финансовая модель</h1>
+  <div class="subtitle">3 сценария выручки × 3 pricing × sensitivity по марже. Базовая маржа = 20%.</div>
+
+  <div class="tldr">
+    <strong>Ключевой вывод:</strong> при марже 20% <strong>только Revenue Share 15% (модель C)</strong> оставляет клиента в плюсе. <strong class="accent">Performance (модель B)</strong> - компромисс: Proxima зарабатывает, клиент почти в нуле. <strong>Фикс 100k (модель A)</strong> - клиент в убытке всегда.
+  </div>
+
+  <h2>Net profit клиента / мес при марже 20% (₽)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Сценарий</th>
+        <th class="r">Выручка</th>
+        <th class="r">A: 100k фикс</th>
+        <th class="r">B: 50k + 15% &gt;200k</th>
+        <th class="r">C: 15% revshare</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="strong">Текущий core</td>
+        <td class="r num">184k</td>
+        <td class="r red">-63k</td>
+        <td class="r red">-13k</td>
+        <td class="r green">+9k</td>
+      </tr>
+      <tr>
+        <td class="strong">🔴 Conservative</td>
+        <td class="r num">250k</td>
+        <td class="r red">-50k</td>
+        <td class="r red">-10k</td>
+        <td class="r green">+12k</td>
+      </tr>
+      <tr>
+        <td class="strong">🟡 Base</td>
+        <td class="r num">300k</td>
+        <td class="r red">-40k</td>
+        <td class="r red">-7k</td>
+        <td class="r green">+15k</td>
+      </tr>
+      <tr>
+        <td class="strong">🟢 Optimistic</td>
+        <td class="r num">350k</td>
+        <td class="r red">-30k</td>
+        <td class="r red">-5k</td>
+        <td class="r green">+17k</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Годовая выручка Proxima</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Модель</th>
+        <th class="r">Min (184k весь год)</th>
+        <th class="r">Базовый сценарий*</th>
+        <th class="r">Max (350k весь год)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="strong">A: 100k фикс</td>
+        <td class="r num">1 200k₽</td>
+        <td class="r accent num">1 200k₽</td>
+        <td class="r num">1 200k₽</td>
+      </tr>
+      <tr>
+        <td class="strong">B: 50k фикс + 15%</td>
+        <td class="r num">600k₽</td>
+        <td class="r accent num">790k₽</td>
+        <td class="r num">870k₽</td>
+      </tr>
+      <tr>
+        <td class="strong">C: 15% revshare</td>
+        <td class="r num">331k₽</td>
+        <td class="r accent num">517k₽</td>
+        <td class="r num">630k₽</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size: 7pt; color: #888; font-style: italic;">*Базовый сценарий = 3 мес Текущий + 3 мес Conservative + 3 мес Base + 3 мес Optimistic</p>
+
+  <h2>Sensitivity: что если реальная маржа другая?</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Маржа</th>
+        <th class="r">A безубыток при</th>
+        <th class="r">B безубыток при</th>
+        <th>C</th>
+        <th>Комментарий</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="strong">20% (база)</td>
+        <td class="r red">500k (недостижимо)</td>
+        <td class="r">399k (близко)</td>
+        <td class="green">Всегда +</td>
+        <td>Даже Optimistic 350k &lt; 500k</td>
+      </tr>
+      <tr>
+        <td class="strong">30%</td>
+        <td class="r">333k (близко к Base)</td>
+        <td class="r green">133k (всегда)</td>
+        <td class="green">Всегда +</td>
+        <td>Marja 30%+ - фикс работает</td>
+      </tr>
+      <tr>
+        <td class="strong">40%</td>
+        <td class="r green">250k (Conservative)</td>
+        <td class="r green">80k</td>
+        <td class="green">Всегда +</td>
+        <td>Marja 40% = фикс 100k норм</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>P&L Proxima · влияние на агентство (год)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Метрика</th>
+        <th class="r">A: фикс</th>
+        <th class="r">B: performance</th>
+        <th class="r">C: revshare</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="strong">Годовая выручка</td>
+        <td class="r num">1 200k₽</td>
+        <td class="r accent num">790k₽</td>
+        <td class="r num">517k₽</td>
+      </tr>
+      <tr>
+        <td>Себестоимость (~60%)</td>
+        <td class="r num">-720k₽</td>
+        <td class="r num">-474k₽</td>
+        <td class="r num">-310k₽</td>
+      </tr>
+      <tr>
+        <td>Валовая прибыль</td>
+        <td class="r num">480k₽</td>
+        <td class="r accent num">316k₽</td>
+        <td class="r num">207k₽</td>
+      </tr>
+      <tr class="total">
+        <td>Churn risk</td>
+        <td class="r red">Высокий (60%)</td>
+        <td class="r">Средний (25%)</td>
+        <td class="r green">Низкий (10%)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Capacity check (подробно в EXEC-SUMMARY)</h2>
+  <p style="font-size: 8.5pt;">13 активных клиентов + 4 без KPI + 9 менеджеров + Kristina (bus factor = 1). <strong>+1 клиент AdrisTree</strong> = доп. нагрузка на 1 менеджера. Решение: либо junior-менеджер в Q3 (ФОТ +60-80k₽/мес), либо перераспределение с конкурентов.</p>
+
+  <div class="ask">
+    <div class="ask-title">⚠ Decision needed today by 15:00</div>
+    <p style="margin-bottom: 1mm;"><strong>Что нужно от Ольги:</strong></p>
+    <ol>
+      <li>Выбор pricing-модели: <strong class="accent">B (рекомендация)</strong> / A / C</li>
+      <li>Capacity: расширение команды ИЛИ перераспределение нагрузки</li>
+      <li>Если A (фикс 100k) - подтверждение финансового риска клиента</li>
+    </ol>
+  </div>
+
+  <div class="footer">
+    <span>Источник: FINANCIAL-MODEL.xlsx + AUDIT-REPORT.md</span>
+    <span>Proxima · Конфиденциально · Для owner</span>
+  </div>
+
+</div>
+</body>
+</html>

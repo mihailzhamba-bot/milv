@@ -1,0 +1,79 @@
+{
+  "39070085-2691-4542-8a2f-a9b1560226bc": {
+    "color": "rgba(159, 198, 231, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.182Z",
+    "enabled": true,
+    "name": "mihail.zhamba@gmail.com",
+    "provider": "apple",
+    "source": "Google",
+    "tracking_id_calendar": "A23318A2-08F8-4864-9126-FCE97ADF9824",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "83c6a73f-a400-4366-9500-b71d4eb4cb4d": {
+    "color": "rgba(157, 207, 0, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.182Z",
+    "enabled": false,
+    "name": "Битрикс24 Михаил Жамба",
+    "provider": "apple",
+    "source": "Google",
+    "tracking_id_calendar": "A30D2939-FAE5-4C90-9FFC-9E4CD289FC7F",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "91d8ddf0-4482-4389-8de3-ba4b61c3a128": {
+    "color": "rgba(66, 214, 146, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.182Z",
+    "enabled": false,
+    "name": "Праздники России",
+    "provider": "apple",
+    "source": "Google",
+    "tracking_id_calendar": "5E1797D5-E478-4CAF-8709-F7BCDE935BA3",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "b52682f9-0ecd-44b9-a318-2889d2ad65a2": {
+    "color": "rgba(204, 115, 225, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.183Z",
+    "enabled": false,
+    "name": "Праздники России",
+    "provider": "apple",
+    "source": "Subscribed Calendars",
+    "tracking_id_calendar": "92BE0E28-48C7-41E1-B2CA-54150B5DCF38",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "bbf354a1-d831-4b68-851c-a145fa54287a": {
+    "color": "rgba(52, 170, 220, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.182Z",
+    "enabled": false,
+    "name": "Домашний",
+    "provider": "apple",
+    "source": "iCloud",
+    "tracking_id_calendar": "776550ED-F67C-435A-8020-24CB353E39B9",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "fbd44354-f928-4b01-83f8-d4303cb6b641": {
+    "color": "rgba(203, 48, 224, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.183Z",
+    "enabled": false,
+    "name": "Рабочий",
+    "provider": "apple",
+    "source": "iCloud",
+    "tracking_id_calendar": "9DA816B5-E18E-400C-9ACF-67EBF9EE5F8B",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "ff1390cf-b894-4403-9357-63a9cc065335": {
+    "color": "rgba(130, 149, 175, 1)",
+    "connection_id": "apple",
+    "created_at": "2026-07-06T08:44:39.182Z",
+    "enabled": false,
+    "name": "Birthdays",
+    "provider": "apple",
+    "source": "Other",
+    "tracking_id_calendar": "EC4F2CA4-E0AF-47EA-90BA-7376EA051C4B",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  }
+}

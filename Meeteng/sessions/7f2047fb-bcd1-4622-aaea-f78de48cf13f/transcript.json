@@ -1,0 +1,510 @@
+{
+  "transcripts": [
+    {
+      "created_at": "2026-07-06T08:59:50.546Z",
+      "id": "ec240fa7-618d-48d4-8bd8-501b0e3e12a9",
+      "memo_md": "",
+      "session_id": "7f2047fb-bcd1-4622-aaea-f78de48cf13f",
+      "speaker_hints": [
+        {
+          "id": "0320a428-3879-460f-9e38-7b3b57b54d64:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "0320a428-3879-460f-9e38-7b3b57b54d64"
+        },
+        {
+          "id": "06615393-b73b-4aaf-af39-77692ad78cd6:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "06615393-b73b-4aaf-af39-77692ad78cd6"
+        },
+        {
+          "id": "0c6ce6e1-9844-4223-8ec5-589db0efd1a0:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "0c6ce6e1-9844-4223-8ec5-589db0efd1a0"
+        },
+        {
+          "id": "150be2e9-5e46-48fa-9cbd-1e9f6c922524:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "150be2e9-5e46-48fa-9cbd-1e9f6c922524"
+        },
+        {
+          "id": "2014ae20-d989-4309-a3a1-2b64f4ec99de:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "2014ae20-d989-4309-a3a1-2b64f4ec99de"
+        },
+        {
+          "id": "22c508f3-1ffd-4d2d-b7d4-e4560382cfd9:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "22c508f3-1ffd-4d2d-b7d4-e4560382cfd9"
+        },
+        {
+          "id": "36533304-bfcd-47f0-bb68-f86020480b39:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "36533304-bfcd-47f0-bb68-f86020480b39"
+        },
+        {
+          "id": "40ce20eb-f1dc-4014-80e3-c893def02818:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "40ce20eb-f1dc-4014-80e3-c893def02818"
+        },
+        {
+          "id": "4490dc94-44f3-4066-84dc-ac9ba5355994:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "4490dc94-44f3-4066-84dc-ac9ba5355994"
+        },
+        {
+          "id": "4d6a6b17-2bb5-44aa-81b4-8761fa9edfff:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "4d6a6b17-2bb5-44aa-81b4-8761fa9edfff"
+        },
+        {
+          "id": "6237dbca-073e-4872-b82d-bb3289a0052d:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "6237dbca-073e-4872-b82d-bb3289a0052d"
+        },
+        {
+          "id": "68a0c906-c210-4482-8098-f9c2f0c9e7e2:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "68a0c906-c210-4482-8098-f9c2f0c9e7e2"
+        },
+        {
+          "id": "75a041d8-c453-4b3e-911e-77eb243a7af9:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "75a041d8-c453-4b3e-911e-77eb243a7af9"
+        },
+        {
+          "id": "78719404-1c0e-4a3f-99da-9d342d03c586:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "78719404-1c0e-4a3f-99da-9d342d03c586"
+        },
+        {
+          "id": "832ea8f7-e005-4aa9-a6ce-88fb5911a04c:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "832ea8f7-e005-4aa9-a6ce-88fb5911a04c"
+        },
+        {
+          "id": "85618bf4-4ef6-46e8-bc6a-cd1874e9c6cb:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "85618bf4-4ef6-46e8-bc6a-cd1874e9c6cb"
+        },
+        {
+          "id": "8e69944c-e805-4324-a789-4a884b2d7cb2:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "8e69944c-e805-4324-a789-4a884b2d7cb2"
+        },
+        {
+          "id": "8fcdf2b7-d76d-4d48-b863-93a23caa367e:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "8fcdf2b7-d76d-4d48-b863-93a23caa367e"
+        },
+        {
+          "id": "91229eca-5c72-4969-b5b9-0b2f8b6647da:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "91229eca-5c72-4969-b5b9-0b2f8b6647da"
+        },
+        {
+          "id": "94c17edb-62d4-4f1a-ae1a-82c7e9638d2b:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "94c17edb-62d4-4f1a-ae1a-82c7e9638d2b"
+        },
+        {
+          "id": "95babba8-20eb-4c00-a582-c8569c197ec5:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "95babba8-20eb-4c00-a582-c8569c197ec5"
+        },
+        {
+          "id": "96828f30-3d5c-4b00-988e-c094436eb3cf:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "96828f30-3d5c-4b00-988e-c094436eb3cf"
+        },
+        {
+          "id": "995c1ceb-50a1-4378-9b7e-54142a1d6f5e:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "995c1ceb-50a1-4378-9b7e-54142a1d6f5e"
+        },
+        {
+          "id": "9a8e68ca-1337-4a20-9b53-b8040675d500:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "9a8e68ca-1337-4a20-9b53-b8040675d500"
+        },
+        {
+          "id": "9adaa1b9-5734-4857-a506-a711eab99a89:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "9adaa1b9-5734-4857-a506-a711eab99a89"
+        },
+        {
+          "id": "ac1b8816-fb1a-4d8a-a942-d6c2614abcaa:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "ac1b8816-fb1a-4d8a-a942-d6c2614abcaa"
+        },
+        {
+          "id": "c558e00c-f7c5-423d-9d71-b18912d04eb1:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "c558e00c-f7c5-423d-9d71-b18912d04eb1"
+        },
+        {
+          "id": "c8f2c8e3-3b23-4aa9-8f6e-493ab8703196:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "c8f2c8e3-3b23-4aa9-8f6e-493ab8703196"
+        },
+        {
+          "id": "ccbacbd4-e4c9-4990-abd5-225fbae7fd36:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "ccbacbd4-e4c9-4990-abd5-225fbae7fd36"
+        },
+        {
+          "id": "cd1f9fdc-7f65-4669-b6ae-f7f305c2056a:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "cd1f9fdc-7f65-4669-b6ae-f7f305c2056a"
+        },
+        {
+          "id": "d0b4479d-e070-4086-8da3-bf8e6c4efcdf:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "d0b4479d-e070-4086-8da3-bf8e6c4efcdf"
+        },
+        {
+          "id": "e177f4b5-30e7-45be-b1a0-95aa5ecbf25c:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "e177f4b5-30e7-45be-b1a0-95aa5ecbf25c"
+        },
+        {
+          "id": "e49593b3-53d5-4cfb-842a-ee6f0fe0302c:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "e49593b3-53d5-4cfb-842a-ee6f0fe0302c"
+        },
+        {
+          "id": "eb14968d-a138-41e1-8c44-f0964f868519:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "eb14968d-a138-41e1-8c44-f0964f868519"
+        },
+        {
+          "id": "f51c59ed-d1d6-4045-8045-a6f8dcce2e2f:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "f51c59ed-d1d6-4045-8045-a6f8dcce2e2f"
+        },
+        {
+          "id": "f66afa44-86d1-444f-ba4a-58d420b9d4fe:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "f66afa44-86d1-444f-ba4a-58d420b9d4fe"
+        },
+        {
+          "id": "f78e5c54-4a86-43a0-9d15-a538a2373459:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "f78e5c54-4a86-43a0-9d15-a538a2373459"
+        },
+        {
+          "id": "fd275049-acb6-4f1b-a948-d4c481fed50b:provider_speaker_index",
+          "type": "provider_speaker_index",
+          "value": "{\"channel\":0,\"speaker_index\":0}",
+          "word_id": "fd275049-acb6-4f1b-a948-d4c481fed50b"
+        }
+      ],
+      "started_at": 1783328390546,
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "words": [
+        {
+          "channel": 0,
+          "end_ms": 408,
+          "id": "78719404-1c0e-4a3f-99da-9d342d03c586",
+          "start_ms": 88,
+          "text": "Раз"
+        },
+        {
+          "channel": 0,
+          "end_ms": 808,
+          "id": "ac1b8816-fb1a-4d8a-a942-d6c2614abcaa",
+          "start_ms": 408,
+          "text": " 2"
+        },
+        {
+          "channel": 0,
+          "end_ms": 1128,
+          "id": "0320a428-3879-460f-9e38-7b3b57b54d64",
+          "start_ms": 808,
+          "text": " 3"
+        },
+        {
+          "channel": 0,
+          "end_ms": 1448,
+          "id": "f51c59ed-d1d6-4045-8045-a6f8dcce2e2f",
+          "start_ms": 1128,
+          "text": " 4"
+        },
+        {
+          "channel": 0,
+          "end_ms": 1768,
+          "id": "fd275049-acb6-4f1b-a948-d4c481fed50b",
+          "start_ms": 1448,
+          "text": " 5"
+        },
+        {
+          "channel": 0,
+          "end_ms": 2808,
+          "id": "06615393-b73b-4aaf-af39-77692ad78cd6",
+          "start_ms": 2488,
+          "text": " 6"
+        },
+        {
+          "channel": 0,
+          "end_ms": 3988,
+          "id": "75a041d8-c453-4b3e-911e-77eb243a7af9",
+          "start_ms": 3748,
+          "text": " 5"
+        },
+        {
+          "channel": 0,
+          "end_ms": 48118,
+          "id": "150be2e9-5e46-48fa-9cbd-1e9f6c922524",
+          "start_ms": 47798,
+          "text": "давай"
+        },
+        {
+          "channel": 0,
+          "end_ms": 48518,
+          "id": "2014ae20-d989-4309-a3a1-2b64f4ec99de",
+          "start_ms": 48118,
+          "text": " проверим"
+        },
+        {
+          "channel": 0,
+          "end_ms": 48758,
+          "id": "4490dc94-44f3-4066-84dc-ac9ba5355994",
+          "start_ms": 48518,
+          "text": " все"
+        },
+        {
+          "channel": 0,
+          "end_ms": 48918,
+          "id": "40ce20eb-f1dc-4014-80e3-c893def02818",
+          "start_ms": 48758,
+          "text": " ли"
+        },
+        {
+          "channel": 0,
+          "end_ms": 49478,
+          "id": "995c1ceb-50a1-4378-9b7e-54142a1d6f5e",
+          "start_ms": 48918,
+          "text": " требования"
+        },
+        {
+          "channel": 0,
+          "end_ms": 49798,
+          "id": "ccbacbd4-e4c9-4990-abd5-225fbae7fd36",
+          "start_ms": 49478,
+          "text": " андрея"
+        },
+        {
+          "channel": 0,
+          "end_ms": 49958,
+          "id": "68a0c906-c210-4482-8098-f9c2f0c9e7e2",
+          "start_ms": 49798,
+          "text": " его"
+        },
+        {
+          "channel": 0,
+          "end_ms": 50918,
+          "id": "6237dbca-073e-4872-b82d-bb3289a0052d",
+          "start_ms": 49958,
+          "text": " соблюдил"
+        },
+        {
+          "channel": 0,
+          "end_ms": 51318,
+          "id": "832ea8f7-e005-4aa9-a6ce-88fb5911a04c",
+          "start_ms": 51078,
+          "text": " в"
+        },
+        {
+          "channel": 0,
+          "end_ms": 51558,
+          "id": "c8f2c8e3-3b23-4aa9-8f6e-493ab8703196",
+          "start_ms": 51318,
+          "text": " этом"
+        },
+        {
+          "channel": 0,
+          "end_ms": 52698,
+          "id": "d0b4479d-e070-4086-8da3-bf8e6c4efcdf",
+          "start_ms": 52218,
+          "text": "плане."
+        },
+        {
+          "channel": 0,
+          "end_ms": 53638,
+          "id": "96828f30-3d5c-4b00-988e-c094436eb3cf",
+          "start_ms": 53318,
+          "text": "Все"
+        },
+        {
+          "channel": 0,
+          "end_ms": 53798,
+          "id": "f66afa44-86d1-444f-ba4a-58d420b9d4fe",
+          "start_ms": 53638,
+          "text": " ли"
+        },
+        {
+          "channel": 0,
+          "end_ms": 54038,
+          "id": "8fcdf2b7-d76d-4d48-b863-93a23caa367e",
+          "start_ms": 53798,
+          "text": " будет"
+        },
+        {
+          "channel": 0,
+          "end_ms": 54278,
+          "id": "c558e00c-f7c5-423d-9d71-b18912d04eb1",
+          "start_ms": 54038,
+          "text": " ему"
+        },
+        {
+          "channel": 0,
+          "end_ms": 54838,
+          "id": "94c17edb-62d4-4f1a-ae1a-82c7e9638d2b",
+          "start_ms": 54278,
+          "text": " понятно."
+        },
+        {
+          "channel": 0,
+          "end_ms": 56648,
+          "id": "e49593b3-53d5-4cfb-842a-ee6f0fe0302c",
+          "start_ms": 56168,
+          "text": "Задай"
+        },
+        {
+          "channel": 0,
+          "end_ms": 57128,
+          "id": "f78e5c54-4a86-43a0-9d15-a538a2373459",
+          "start_ms": 56648,
+          "text": " вопрос,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 57448,
+          "id": "9a8e68ca-1337-4a20-9b53-b8040675d500",
+          "start_ms": 57128,
+          "text": " если"
+        },
+        {
+          "channel": 0,
+          "end_ms": 57768,
+          "id": "95babba8-20eb-4c00-a582-c8569c197ec5",
+          "start_ms": 57448,
+          "text": " есть"
+        },
+        {
+          "channel": 0,
+          "end_ms": 58008,
+          "id": "e177f4b5-30e7-45be-b1a0-95aa5ecbf25c",
+          "start_ms": 57768,
+          "text": " какие-то"
+        },
+        {
+          "channel": 0,
+          "end_ms": 58408,
+          "id": "4d6a6b17-2bb5-44aa-81b4-8761fa9edfff",
+          "start_ms": 58008,
+          "text": " проблемы"
+        },
+        {
+          "channel": 0,
+          "end_ms": 58728,
+          "id": "22c508f3-1ffd-4d2d-b7d4-e4560382cfd9",
+          "start_ms": 58408,
+          "text": " и"
+        },
+        {
+          "channel": 0,
+          "end_ms": 58968,
+          "id": "cd1f9fdc-7f65-4669-b6ae-f7f305c2056a",
+          "start_ms": 58728,
+          "text": " для"
+        },
+        {
+          "channel": 0,
+          "end_ms": 59288,
+          "id": "36533304-bfcd-47f0-bb68-f86020480b39",
+          "start_ms": 58968,
+          "text": " понимания"
+        },
+        {
+          "channel": 0,
+          "end_ms": 156228,
+          "id": "8e69944c-e805-4324-a789-4a884b2d7cb2",
+          "start_ms": 155588,
+          "text": "Получается,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 156308,
+          "id": "eb14968d-a138-41e1-8c44-f0964f868519",
+          "start_ms": 156228,
+          "text": " что"
+        },
+        {
+          "channel": 0,
+          "end_ms": 156548,
+          "id": "91229eca-5c72-4969-b5b9-0b2f8b6647da",
+          "start_ms": 156308,
+          "text": " нет"
+        },
+        {
+          "channel": 0,
+          "end_ms": 156948,
+          "id": "85618bf4-4ef6-46e8-bc6a-cd1874e9c6cb",
+          "start_ms": 156548,
+          "text": " деления"
+        },
+        {
+          "channel": 0,
+          "end_ms": 157188,
+          "id": "9adaa1b9-5734-4857-a506-a711eab99a89",
+          "start_ms": 156948,
+          "text": " по"
+        },
+        {
+          "channel": 0,
+          "end_ms": 157748,
+          "id": "0c6ce6e1-9844-4223-8ec5-589db0efd1a0",
+          "start_ms": 157188,
+          "text": " спикерам?"
+        }
+      ]
+    }
+  ]
+}

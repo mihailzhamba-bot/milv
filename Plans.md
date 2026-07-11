@@ -1,15 +1,14 @@
 # Plans.md — MILV Personal OS
 
 > **Версия:** 1.0 | **Создано:** 2026-06-01
-> **Последнее обновление:** 2026-06-01
+> **Последнее обновление:** 2026-07-05
 
 ---
 
 ## Focus Areas
 
-1. **AgenticSell MVP** — валидация и первые продажи
-2. **Personal OS** — построение системы
-3. **Обучение** — AI, startup навыки
+1. **Personal OS** — построение системы
+2. **Обучение** — AI, startup навыки
 
 ---
 
@@ -17,33 +16,21 @@
 
 | # | Task | 内容 | DoD | Depends | Status |
 |---|------|------|-----|---------|--------|
-| 1 | Interview Script | Подготовить скрипт для интервью с селлерами | 20+ вопросов по Mom Test, сохранён в 03-startups/agentic-sell/ | - | cc:TODO |
-| 2 | Note-taking System | Настроить систему заметок для интервью | Шаблон создан, папка структурирована | 1 | cc:TODO |
-| 3 | First 10 Interviews | Провести первые 10 интервью с селлерами | Все записи в mvp-tracker.md, инсайты извлечены | 2 | cc:TODO |
-| 4 | Price Testing | Smoke test цены (3-5 разговоров) | Получен фидбек на цену, записаны выводы | 3 | cc:TODO |
-| 5 | Community Setup | Создать Telegram/FB комьюнити | Группа создана, первые 10 участников | 3 | cc:TODO |
-| 6 | 20 Interviews | Дойти до 20 интервью | Все записаны, паттерны обновлены | 3 | cc:TODO |
-| 7 | 5 Pre-orders | Получить 5 предзаказов | Обещания покупок зафиксированы | 4,6 | cc:TODO |
-| 8 | Analyze Patterns | Проанализировать паттерны из 20+ интервью | Документ создан с выводами | 6 | cc:TODO |
-| 9 | 35 Interviews | Дойти до 35 интервью | Все записаны | 8 | cc:TODO |
-| 10 | GO/NO-GO Decision | Решение: продолжать или пивот | Решение задокументировано в 00-sh/decisions.md | 9 | cc:TODO |
-| 11 | Stripe Setup | Настроить Stripe для приёма платежей | Тестовый платёж прошёл | 10 | cc:TODO |
-| 12 | YooKassa Setup | Настроить YooKassa для РФ | Тестовый платёж прошёл | 10 | cc:TODO |
-| 13 | Content Subagent | Создать subagent для генерации контента | Prompt готов, тесты пройдены | - | cc:TODO |
-| 14 | Knowledge Backup | Настроить автоматический бэкап Knowledge/ | Скрипт создан, тестовый бэкап сделан | - | cc:TODO |
-| 15 | Process Downloads | Обработать материалы из Downloads/ | Все файлы разобраны по 02-learning/ | - | cc:DONE [df002a2] |
-| 16 | Fill 01-life | Заполнить папку 01-life/ контентом | README.md создан, базовая структура есть | - | cc:DONE [2c163ec] |
-| 17 | Fill 02-learning | Заполнить папку 02-learning/ контентом | README.md создан, заметки перенесены | 15 | cc:TODO |
-| 18 | Fill 03-startups | Заполнить папку 03-startups/ контентом | Playbooks обновлены, mvp-tracker актуален | - | cc:DONE [abc2a72] |
-| 19 | Fill 04-ai-business | Заполнить папку 04-ai-business/ контентом | Агенты описаны, workflow готовы | - | cc:DONE [abc2a72] |
-| 20 | Solo Launch Wave 1 — client-1st | Продать коммерческий аудит 1st-original.ru + upsell на retainer | Презентация, контракт подписан | - | cc:TODO |
-| 21 | Solo Launch Wave 1 — agency-mp-6d | Outreach 10 лидов, 1 платный пилот deep audit | 1 контракт 50K ₽ | 17 (fill 03-startups) | cc:TODO |
-| 22 | Solo Launch Wave 1 — agency-hr-ecomm | Яндекс.Profi + 3 HR-чата, 1 закрытая вакансия | 1 подписанный клиент | 17 | cc:TODO |
-| 23 | Solo Launch Wave 2 — agency-ai-marketing validation | 5 интервью с селлерами, GO/NO-GO | Документированное решение | 21 OR 22 | cc:TODO |
-| 24 | Solo Launch Wave 2 — agency-blog-packaging validation | 5 звонков селлерам, GO/NO-GO | Документированное решение | 21 OR 22 | cc:TODO |
-| 25 | Solo Launch Wave 3 — agency-mp-analytics decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
-| 26 | Solo Launch Wave 3 — agency-category-analysis decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 21 | cc:TODO |
-| 27 | AUDIT.md per business | Создать gap-чеклист для каждого из 7 бизнесов | 7 файлов созданы | 18 | cc:DONE [P3] |
+| 1 | Content Subagent | Создать subagent для генерации контента | Prompt готов, тесты пройдены | - | cc:TODO |
+| 2 | Knowledge Backup | Настроить автоматический бэкап Knowledge/ | Скрипт создан, тестовый бэкап сделан | - | cc:TODO |
+| 3 | Process Downloads | Обработать материалы из Downloads/ | Все файлы разобраны по 02-learning/ | - | cc:DONE [df002a2] |
+| 4 | Fill 01-life | Заполнить папку 01-life/ контентом | README.md создан, базовая структура есть | - | cc:DONE [2c163ec] |
+| 5 | Fill 02-learning | Заполнить папку 02-learning/ контентом | README.md создан, заметки перенесены | 3 | cc:TODO |
+| 6 | Fill 03-startups | Заполнить папку 03-startups/ контентом | Playbooks обновлены, mvp-tracker актуален | - | cc:DONE [abc2a72] |
+| 7 | Fill 04-ai-business | Заполнить папку 04-ai-business/ контентом | Агенты описаны, workflow готовы | - | cc:DONE [abc2a72] |
+| 8 | Solo Launch Wave 1 — client-1st | Продать коммерческий аудит 1st-original.ru + upsell на retainer | Презентация, контракт подписан | - | cc:TODO |
+| 9 | Solo Launch Wave 1 — agency-mp-6d | Outreach 10 лидов, 1 платный пилот deep audit | 1 контракт 50K ₽ | 5 (fill 03-startups) | cc:TODO |
+| 10 | Solo Launch Wave 1 — agency-hr-ecomm | Яндекс.Profi + 3 HR-чата, 1 закрытая вакансия | 1 подписанный клиент | 5 | cc:TODO |
+| 11 | Solo Launch Wave 2 — agency-ai-marketing validation | 5 интервью с селлерами, GO/NO-GO | Документированное решение | 9 OR 10 | cc:TODO |
+| 12 | Solo Launch Wave 2 — agency-blog-packaging validation | 5 звонков селлерам, GO/NO-GO | Документированное решение | 9 OR 10 | cc:TODO |
+| 13 | Solo Launch Wave 3 — agency-mp-analytics decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 9 | cc:TODO |
+| 14 | Solo Launch Wave 3 — agency-category-analysis decision | Решить: sub-service к 6D-audit или отдельный бизнес | DECISION в decisions.md | 9 | cc:TODO |
+| 15 | AUDIT.md per business | Создать gap-чеклист для каждого из 7 бизнесов | 7 файлов созданы | 6 | cc:DONE [P3] |
 
 ---
 

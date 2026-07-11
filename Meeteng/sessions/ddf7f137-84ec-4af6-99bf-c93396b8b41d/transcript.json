@@ -1,0 +1,199 @@
+{
+  "transcripts": [
+    {
+      "created_at": "2026-07-06T11:13:26.710Z",
+      "id": "4b1a65ec-eaf8-4179-b65a-763208650e23",
+      "memo_md": "",
+      "session_id": "ddf7f137-84ec-4af6-99bf-c93396b8b41d",
+      "speaker_hints": [],
+      "started_at": 1783336407322,
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "words": [
+        {
+          "channel": 0,
+          "end_ms": 400,
+          "id": "d1ebf2f3-e406-4b3d-a9a5-8e794ce52bfe",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 0,
+          "text": " ,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 800,
+          "id": "a66edf74-41a7-4c69-ab09-0cb7e93fe8c2",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 400,
+          "text": " ,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 1200,
+          "id": "f45a25d2-f5ec-437a-bbae-9b0c21d13943",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 800,
+          "text": " ,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 1600,
+          "id": "7a3ab20a-31a0-4b6e-9fee-1cfad82dc2a8",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 1200,
+          "text": " ."
+        },
+        {
+          "channel": 0,
+          "end_ms": 2000,
+          "id": "edebe0da-5a47-4783-9009-a3963f4ca114",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 1600,
+          "text": " Проверка"
+        },
+        {
+          "channel": 0,
+          "end_ms": 2400,
+          "id": "14f6e16f-7314-4db9-bd7f-d29bc664ba07",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 2000,
+          "text": " связывания"
+        },
+        {
+          "channel": 0,
+          "end_ms": 2800,
+          "id": "ad263690-1dea-45c6-9b64-56e4c709a41f",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 2400,
+          "text": " новой"
+        },
+        {
+          "channel": 0,
+          "end_ms": 3200,
+          "id": "217adee7-50f5-4b5c-9b9a-c57d72fc1183",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 2800,
+          "text": " транскрибации."
+        },
+        {
+          "channel": 0,
+          "end_ms": 3600,
+          "id": "294b4d1d-bd2a-4ade-93a5-286169fceb84",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 3200,
+          "text": " Что"
+        },
+        {
+          "channel": 0,
+          "end_ms": 4000,
+          "id": "1d8c6638-e9a7-4148-8b8e-9860fc56150d",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 3600,
+          "text": " еще"
+        },
+        {
+          "channel": 0,
+          "end_ms": 4400,
+          "id": "3b3b9111-0508-4b8e-a1f0-95db3c0c11b4",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 4000,
+          "text": " сказать?"
+        },
+        {
+          "channel": 0,
+          "end_ms": 4800,
+          "id": "b22288f7-7282-45ed-bdbc-c759dae2da92",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 4400,
+          "text": " Давай"
+        },
+        {
+          "channel": 0,
+          "end_ms": 5200,
+          "id": "7971701f-307c-4d81-a51b-d527ae3ca8c7",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 4800,
+          "text": " продолжим"
+        },
+        {
+          "channel": 0,
+          "end_ms": 5600,
+          "id": "c9f12bb0-9b7f-441c-bfa7-f95fac6077ce",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 5200,
+          "text": " запись."
+        },
+        {
+          "channel": 0,
+          "end_ms": 6000,
+          "id": "5c40bbb2-4cd5-4f57-9453-b785b21d81be",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 5600,
+          "text": " Как"
+        },
+        {
+          "channel": 0,
+          "end_ms": 6400,
+          "id": "727de7ed-59b8-4b54-b94b-0820c42b6e25",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 6000,
+          "text": " происходит."
+        },
+        {
+          "channel": 0,
+          "end_ms": 6800,
+          "id": "b70fdadc-965c-455d-a636-197e419bec59",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 6400,
+          "text": " Мы"
+        },
+        {
+          "channel": 0,
+          "end_ms": 7200,
+          "id": "2029a289-0449-43e1-ac21-f833e3a643c8",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 6800,
+          "text": " продолжаем"
+        },
+        {
+          "channel": 0,
+          "end_ms": 7600,
+          "id": "3232997d-4af6-40aa-8d01-8da8a064d075",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 7200,
+          "text": " перезапись."
+        },
+        {
+          "channel": 0,
+          "end_ms": 8000,
+          "id": "0e6ff213-e0fc-4151-86d2-881264fa76df",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 7600,
+          "text": " Так,"
+        },
+        {
+          "channel": 0,
+          "end_ms": 8400,
+          "id": "6d8d3f77-027e-40fb-9fb8-acdd7d8a36ef",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 8000,
+          "text": " что"
+        },
+        {
+          "channel": 0,
+          "end_ms": 8800,
+          "id": "26b8d035-f6ff-49ed-a934-f20103dadb3d",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 8400,
+          "text": " получилось?"
+        },
+        {
+          "channel": 0,
+          "end_ms": 9200,
+          "id": "524a4f78-c5ce-4b0d-8823-e41d28148cf0",
+          "metadata": "{\"timing\":{\"source\":\"synthetic_text\"}}",
+          "start_ms": 8800,
+          "text": " Хорошо."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adri's Tree — оценка потенциала и предложение</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #faf7f2; }
+  body {
+    font-family: "Georgia", "PT Serif", "Times New Roman", serif;
+    color: #1c1a17;
+    line-height: 1.55;
+    font-size: 12.5px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .sheet { max-width: 900px; margin: 0 auto; padding: 32px 40px 40px; background: #faf7f2; }
+
+  /* Хедер / обложка */
+  .hero {
+    padding: 34px 40px 30px;
+    background: linear-gradient(135deg, #2a1b1f 0%, #4a2028 55%, #6b2a34 100%);
+    color: #f5eee5;
+    margin: -32px -40px 32px;
+    border-bottom: 4px solid #c9a24c;
+  }
+  .hero .kicker {
+    font-family: "Helvetica Neue", -apple-system, sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #c9a24c;
+    margin-bottom: 6px;
+  }
+  .hero h1 {
+    font-family: "Georgia", "PT Serif", serif;
+    font-size: 30px;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 8px;
+    font-weight: 400;
+    color: #faf7f2;
+  }
+  .hero h1 em { font-style: italic; color: #e6c988; }
+  .hero .sub {
+    font-family: "Helvetica Neue", -apple-system, sans-serif;
+    font-size: 12px;
+    color: #d9cdb8;
+    max-width: 660px;
+    line-height: 1.55;
+  }
+  .hero .meta {
+    display: flex; justify-content: space-between;
+    margin-top: 22px; padding-top: 16px;
+    border-top: 1px solid rgba(201,162,76,0.35);
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10.5px; color: #d9cdb8; letter-spacing: 0.05em;
+  }
+
+  /* Секции */
+  h2 {
+    font-family: "Georgia", serif;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: #2a1b1f;
+    margin: 36px 0 4px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d4cfc6;
+    display: flex; align-items: baseline; gap: 12px;
+  }
+  h2 .num {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 11px;
+    color: #6b2a34;
+    letter-spacing: 0.25em;
+    font-weight: 600;
+  }
+  h3 {
+    font-family: "Georgia", serif;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #2a1b1f;
+    margin: 20px 0 6px;
+    letter-spacing: -0.005em;
+  }
+  .section-lead {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #6b6558;
+    font-size: 12.5px;
+    margin: 6px 0 14px;
+    max-width: 720px;
+  }
+  p { margin: 8px 0; }
+
+  /* Сноски */
+  .muted, .foot {
+    font-family: "Helvetica Neue", -apple-system, sans-serif;
+    font-size: 10.5px; color: #85796a; letter-spacing: 0.01em;
+  }
+
+  /* Показатели (KPI cards) */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0; }
+  .stat {
+    border-left: 2px solid #c9a24c;
+    padding: 6px 12px 4px;
+    background: transparent;
+  }
+  .stat .lbl {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #85796a;
+    margin-bottom: 4px;
+  }
+  .stat .val {
+    font-family: "Georgia", serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #2a1b1f;
+    letter-spacing: -0.01em;
+  }
+  .stat .sub {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10.5px;
+    color: #85796a;
+    margin-top: 3px;
+  }
+
+  /* Врезки-цитаты (callouts) */
+  .quote {
+    background: #f2ece0;
+    border-left: 3px solid #6b2a34;
+    padding: 14px 18px;
+    margin: 18px 0;
+    font-family: "Georgia", serif;
+    font-size: 13px;
+    color: #2a1b1f;
+    line-height: 1.6;
+  }
+  .quote.warn { border-left-color: #a67c1f; background: #f6efdb; }
+  .quote.danger { border-left-color: #8a2b2b; background: #f4e3e0; }
+  .quote.good { border-left-color: #3d5a3f; background: #ebf0e6; }
+  .quote strong { color: #6b2a34; }
+
+  /* Таблицы */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 6px;
+    font-family: "Helvetica Neue", -apple-system, sans-serif;
+    font-size: 12px;
+  }
+  th {
+    text-align: left;
+    padding: 10px 10px;
+    background: transparent;
+    border-bottom: 2px solid #2a1b1f;
+    color: #2a1b1f;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+  }
+  td {
+    padding: 10px 10px;
+    border-bottom: 1px solid #e0dad0;
+    vertical-align: top;
+    color: #2a1b1f;
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.total td { border-top: 2px solid #2a1b1f; border-bottom: none; font-weight: 700; }
+
+  /* Двухколонник */
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 16px 0; }
+  .col-title {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #6b2a34;
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #d4cfc6;
+  }
+  ul { margin: 6px 0 6px 18px; padding: 0; }
+  li { margin: 5px 0; }
+
+  /* Этап (Phase card) */
+  .phase {
+    border: 1px solid #d4cfc6;
+    background: #fff;
+    padding: 20px 22px;
+    margin: 14px 0;
+    border-radius: 2px;
+  }
+  .phase-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+  .phase-head .title {
+    font-family: "Georgia", serif;
+    font-size: 16.5px;
+    color: #2a1b1f;
+    font-weight: 700;
+  }
+  .phase-head .title .num {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10.5px;
+    color: #6b2a34;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    margin-right: 8px;
+  }
+  .phase-head .when {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 11px;
+    color: #85796a;
+    letter-spacing: 0.05em;
+  }
+  .phase-goal {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #4a453d;
+    font-size: 12.5px;
+    margin: 4px 0 12px;
+  }
+
+  /* Значки-акценты */
+  .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    font-weight: 600;
+  }
+  .tag-gold { background: #f2e6c4; color: #6b4a12; }
+  .tag-plum { background: #f4e3e0; color: #7a1e2a; }
+  .tag-sage { background: #e0e7d8; color: #3d5a3f; }
+  .tag-neutral { background: #ede8de; color: #4a453d; }
+
+  .pos { color: #3d5a3f; font-weight: 700; }
+  .neg { color: #8a2b2b; font-weight: 700; }
+  .neu { color: #85796a; }
+  .num-cell { font-variant-numeric: tabular-nums; font-family: "Helvetica Neue", sans-serif; }
+
+  .no-break { break-inside: avoid; page-break-inside: avoid; }
+  h2, h3 { break-after: avoid; page-break-after: avoid; }
+
+  .footer-rule {
+    border-top: 1px solid #d4cfc6;
+    margin-top: 32px;
+    padding-top: 12px;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 10px;
+    color: #85796a;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+  }
+
+  .signature {
+    margin-top: 26px;
+    padding: 20px 24px;
+    border: 1px solid #c9a24c;
+    background: #fbf6e9;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .signature .left {
+    font-family: "Georgia", serif;
+    font-size: 13px;
+    color: #2a1b1f;
+    max-width: 460px;
+  }
+  .signature .brand {
+    font-family: "Georgia", serif;
+    font-size: 22px;
+    color: #6b2a34;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-style: italic;
+  }
+
+  .divider { text-align: center; color: #c9a24c; margin: 24px 0 8px; letter-spacing: 0.5em; font-size: 10px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<!-- ================== ОБЛОЖКА ================== -->
+<div class="hero">
+  <div class="kicker">Proxima · агентство по Вайлдберриз</div>
+  <h1>Adri's Tree.<br>Оценка магазина и <em>предложение</em> о сотрудничестве.</h1>
+  <div class="sub">
+    Аналитика на основе фактических данных «Аналитики продавца Вайлдберриз»
+    за 90 дней (09 апреля — 07 июля 2026 года) и данных сервиса аналитики MPStats.
+    Никаких обещаний, только цифры и план.
+  </div>
+  <div class="meta">
+    <div>Магазин: Adri's Tree (ИП Степанян Л. А.)</div>
+    <div>Товаров в каталоге: 39 · Активных: 23</div>
+    <div>Дата отчёта: 09.07.2026</div>
+  </div>
+</div>
+
+<!-- ================== 1. ГДЕ КЛИЕНТ СЕЙЧАС ================== -->
+<h2><span class="num">01</span> Что показывает Аналитика Вайлдберриз</h2>
+<div class="section-lead">Сухие цифры за 90 дней. Всё, что ниже — прямая выгрузка из системы, а не оценка.</div>
+
+<div class="stats">
+  <div class="stat"><div class="lbl">Выручка за 90 дней</div><div class="val">574 882 ₽</div><div class="sub">в среднем 191 627 ₽ в месяц</div></div>
+  <div class="stat"><div class="lbl">Заказов оформлено</div><div class="val">441</div><div class="sub">выкуплено 275 (62 %)</div></div>
+  <div class="stat"><div class="lbl">Активных товаров</div><div class="val">23 из 39</div><div class="sub">16 без продаж 90 дней</div></div>
+  <div class="stat"><div class="lbl">Средний рейтинг</div><div class="val">4,78</div><div class="sub">по активным товарам</div></div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="lbl">1-й квартал 2026 (пик)</div><div class="val">1,17 млн ₽</div><div class="sub">390 тыс. ₽ в месяц — с сезоном</div></div>
+  <div class="stat"><div class="lbl">Пик без сезона</div><div class="val">270 тыс. ₽/мес</div><div class="sub">1-й кв. без пасхальных товаров</div></div>
+  <div class="stat"><div class="lbl">Динамика к 1 кв.</div><div class="val">−50,9 %</div><div class="sub">пасхальные товары дали 30 % пика</div></div>
+  <div class="stat"><div class="lbl">Остатки на складе ВБ</div><div class="val">24 шт.</div><div class="sub">по всему каталогу</div></div>
+</div>
+
+<h3>Путь покупателя: где реально теряем деньги</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Этап пути покупателя</th>
+      <th class="num">Adri's Tree</th>
+      <th class="num">Норма</th>
+      <th>Что это значит</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Показ карточки → добавление в корзину</td>
+      <td class="num num-cell">11,68 %</td>
+      <td class="num num-cell">3–7 %</td>
+      <td><span class="tag tag-sage">Выше нормы</span> Карточки привлекательные, работа с обложками сделана.</td>
+    </tr>
+    <tr>
+      <td>Корзина → оформление заказа</td>
+      <td class="num num-cell">27,21 %</td>
+      <td class="num num-cell">50–70 %</td>
+      <td><span class="tag tag-plum">В два раза ниже</span> Люди кладут товар в корзину, но не оформляют заказ.</td>
+    </tr>
+    <tr>
+      <td>Заказ → выкуп</td>
+      <td class="num num-cell">62,36 %</td>
+      <td class="num num-cell">65–75 %</td>
+      <td><span class="tag tag-gold">Ниже нормы</span> Часть посылок возвращают.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="quote">
+  <strong>Главный вывод:</strong> починить только переход «корзина → заказ» до 45–50 % — значит удвоить количество заказов
+  <em>без роста показов и без увеличения бюджета рекламы</em>. Причины бросания корзины: пусто на складе Вайлдберриз (доставка идёт долго), скидка 89 % на флагманский товар выглядит подозрительно, каталог разбит на два варианта бренда.
+</div>
+
+<!-- ================== 2. КОНКУРЕНТНАЯ СРЕДА ================== -->
+<h2><span class="num">02</span> Конкурентная среда: разбор по 5 нишам</h2>
+<div class="section-lead">Смотрим не «в среднем по магазину», а по каждой нише отдельно. Где реально есть место, а где — стенка.</div>
+
+<div class="quote">
+  <strong>Как читать таблицу.</strong> «Объём топ-100» — это сумма выручки 100 ближайших конкурентов за 30 дней (данные сервиса аналитики MPStats).
+  «Доля Adri's Tree» — какую часть этого объёма занимает магазин сегодня.
+  «Направление» — как двигается лидер ниши за последний месяц. Если лидер падает — рынок остывает. Если растёт — есть тяга.
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Ниша</th>
+      <th class="num">Объём топ-100 / 30 дн.</th>
+      <th>Лидер (кто он)</th>
+      <th class="num">Доля Adri's Tree</th>
+      <th>Направление лидера</th>
+      <th>Оценка</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Винный столик</td>
+      <td class="num num-cell">4,88 млн ₽</td>
+      <td>Tyki Tyk (ИП Рябов) — держит 5 из 10 верхних мест</td>
+      <td class="num num-cell">0,79 %</td>
+      <td><span class="tag tag-sage">+41 %</span></td>
+      <td><strong class="pos">Растущая ниша</strong></td>
+    </tr>
+    <tr>
+      <td>Артборды (заготовки для творчества)</td>
+      <td class="num num-cell">47,3 млн ₽</td>
+      <td>TumiLumi (ИП Безверхий) — рынок дроблёный, лидера нет</td>
+      <td class="num num-cell">0,27 %</td>
+      <td><span class="tag tag-neutral">+0,6 %</span></td>
+      <td><strong class="pos">Стабильная, лидера нет</strong></td>
+    </tr>
+    <tr>
+      <td>Доски сервировочные и разделочные</td>
+      <td class="num num-cell">53,4 млн ₽</td>
+      <td>DEFENDER (масс-маркет), Lolocandy (премиум)</td>
+      <td class="num num-cell">0,26 %</td>
+      <td><span class="tag tag-neutral">−6 %</span></td>
+      <td><strong class="neu">Стабильная, конкуренция плотная</strong></td>
+    </tr>
+    <tr>
+      <td>Соусники деревянные</td>
+      <td class="num num-cell">8,99 млн ₽</td>
+      <td>Оригамо (АО Оптиком)</td>
+      <td class="num num-cell">0,55 %</td>
+      <td><span class="tag tag-plum">−92 %</span></td>
+      <td><strong class="neg">Ниша охлаждается</strong></td>
+    </tr>
+    <tr>
+      <td>Блюдо для шашлыка</td>
+      <td class="num num-cell">61,1 млн ₽</td>
+      <td>Montserrat (ООО Маркетспейс)</td>
+      <td class="num num-cell">0,18 %</td>
+      <td><span class="tag tag-plum">−94 %</span></td>
+      <td><strong class="neg">Сезонное окно закрывается</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Три растущие ниши — где реально играть</h3>
+
+<div class="cols">
+  <div>
+    <div class="col-title">Ниша 1 · Винный столик</div>
+    <p><strong>Что видим.</strong> Рынок топ-100 за 30 дней — 4,88 млн ₽. Небольшой, но растущий: лидер Tyki Tyk прибавил +41 % за месяц. Один игрок держит половину топ-10.</p>
+    <p><strong>Что это значит для Adri's Tree.</strong> В нише два товара магазина (артикулы 72366428 и 57156860). Суммарно 103 тыс. ₽ за 90 дней. Доля — 0,79 % (это самая большая доля во всём портфеле). Лидер продаёт в 40 раз больше, но у него всего один сильный товар в топ-1.</p>
+    <p><strong>Потолок роста.</strong> Реально вырасти в 3–5 раз (до 300–500 тыс. ₽ за 90 дней в нише) при условии: наличие на складе Вайлдберриз, поднятие цены с 1 100 до 1 500 ₽, поисковая оптимизация карточки.</p>
+  </div>
+  <div>
+    <div class="col-title">Ниша 2 · Артборды</div>
+    <p><strong>Что видим.</strong> Огромный рынок — 47,3 млн ₽ за 30 дней. В топ-7 сидят 6 разных брендов. Доминирующего игрока нет — это редкость. Растущие бренды: Kristi Hobby (+34 %), Michelangelo (+99 %), Savannah Design (+43 %).</p>
+    <p><strong>Что это значит для Adri's Tree.</strong> В нише уже 7 артикулов на 126 тыс. ₽ за 90 дней. Из них три растут: 298116240 (+35 %), 298116243 (+523 %), 298116242 (+37 %). Доля пока всего 0,27 %.</p>
+    <p><strong>Потолок роста.</strong> При выстроенной линейке магазин легко может дойти до 1 % ниши — это 500 тыс. ₽ за 30 дней (в 4 раза больше нынешнего за 90 дней). <strong>Главная точка роста в портфеле.</strong></p>
+  </div>
+</div>
+
+<div class="cols">
+  <div>
+    <div class="col-title">Ниша 3 · Доски сервировочные и разделочные</div>
+    <p><strong>Что видим.</strong> Самый большой рынок — 53,4 млн ₽ за 30 дней. Но лидер — DEFENDER (3 товара в топ-5) — играет в масс-маркете, дешёвом и объёмном. Премиум-сегмент держит Lolocandy (1,76 млн ₽/мес).</p>
+    <p><strong>Что это значит для Adri's Tree.</strong> В нише 6 товаров магазина на 89 тыс. ₽ за 90 дней (доля 0,26 %). Просели из-за нулевого остатка на складе Вайлдберриз — только физическая отгрузка должна вернуть 30–50 % выручки этих товаров.</p>
+    <p><strong>Оценка.</strong> Не главная ставка, но стабильный доход после нормализации остатков. Не пытаемся конкурировать с DEFENDER — идём в премиум-полосу вслед за Lolocandy.</p>
+  </div>
+  <div>
+    <div class="col-title">Две ниши, где не форсируем</div>
+    <p><strong>Соусники (0,55 % ниши).</strong> Здесь у Adri's Tree была самая большая доля, но лидер Оригамо потерял 92 % продаж за месяц. Похоже на смену тренда — не сезон. Не вкладываем сейчас, держим один товар (72364937) как есть.</p>
+    <p><strong>Блюдо для шашлыка (0,18 % ниши).</strong> У магазина здесь два растущих товара (236849820 +122 %, 236844776 +860 %). Но это летний сезон. Лидер Montserrat уже теряет 94 % за месяц — сезон закрывается. Работаем оставшиеся 6–8 недель, потом отпускаем.</p>
+  </div>
+</div>
+
+<div class="quote good">
+  <strong>Общий вывод по конкурентной среде.</strong>
+  Из 5 ниш две в спаде и не подходят для инвестиций, одна сезонная (закрывается через полтора месяца), одна стабильная (растим спокойно), одна — <strong>главная</strong>: Артборды. Здесь рынок разбит на десяток игроков без явного лидера, у Adri's Tree уже есть 7 товаров и 3 растущих. Именно сюда направляем 60 % рекламного бюджета и 100 % разработки новых товаров в третьем месяце.
+</div>
+
+<h3>Ответ на главный вопрос: есть ли потенциал</h3>
+
+<div class="cols">
+  <div>
+    <div class="col-title">Три причины: да</div>
+    <ol>
+      <li><strong>Доказанный потолок 270 тыс. ₽/мес</strong> в 1-м квартале 2026 без рекламы. Магазин уже умел столько. Вернуться к этой планке — реальная задача.</li>
+      <li><strong>Есть куда расти в двух нишах.</strong> Артборды: рынок 47 млн ₽/мес без доминирующего лидера — сюда можно занести флагманскую линейку. Винный столик: рынок растёт +41 %, а доля магазина уже 0,79 %.</li>
+      <li><strong>База готова.</strong> 23 работающих товара, средний рейтинг 4,78, около 1 700 отзывов, свой цех и оборудование. Это не стартап — фундамент есть.</li>
+    </ol>
+  </div>
+  <div>
+    <div class="col-title">Три причины: осторожно</div>
+    <ol>
+      <li><strong>16 из 39 товаров без продаж</strong> — 41 % каталога. Карточки создают шум в аналитике и снижают общий индекс магазина. Требуется чистка.</li>
+      <li><strong>Две ниши сжимаются</strong> — Соусники (−92 %) и Блюдо для шашлыка (−94 %). Часть каталога упирается в остывающий рынок. Считаем это списанным.</li>
+      <li><strong>Бренд разбит на три написания</strong> — «Adri's Tree» (19 товаров), «Adri's tree» (13) и «BellaArt» (7). Для покупателя это три разных магазина. Объединять нужно аккуратно, чтобы не потерять отзывы.</li>
+    </ol>
+  </div>
+</div>
+
+<!-- ================== 3. ЧТО ДЕЛАЕТ PROXIMA ================== -->
+<h2><span class="num">03</span> Что делает Proxima</h2>
+<div class="section-lead">Четыре направления, которые агентство ведёт на постоянной основе.</div>
+
+<div class="cols">
+  <div class="phase">
+    <div class="phase-head"><div class="title"><span class="num">A</span>Операционное ведение магазина</div></div>
+    <ul>
+      <li>Контроль остатков на складах Вайлдберриз и своих. Заранее видим, где заканчивается товар — предупреждаем.</li>
+      <li>Управление ценами и участием в акциях Вайлдберриз</li>
+      <li>Ответы на отзывы и вопросы покупателей — не позднее 24 часов</li>
+      <li>Ведение карточек: тексты, характеристики, картинки, обновления</li>
+      <li>Работа с компенсациями Вайлдберриз: потерянные посылки, брак, штрафы. Возвращаем деньги, которые магазин обычно не забирает.</li>
+    </ul>
+  </div>
+  <div class="phase">
+    <div class="phase-head"><div class="title"><span class="num">B</span>Реклама и продвижение</div></div>
+    <ul>
+      <li>Настройка и ведение рекламных кампаний внутри Вайлдберриз</li>
+      <li>Управление ставками и бюджетом, работа с минус-словами</li>
+      <li>Держим долю рекламных расходов ниже 22 %</li>
+      <li>Оптимизация карточек под поисковые запросы Вайлдберриз</li>
+      <li>Внешний трафик по запросу: обзоры, посевы, работа с блогерами</li>
+    </ul>
+  </div>
+  <div class="phase">
+    <div class="phase-head"><div class="title"><span class="num">C</span>Управленческая отчётность</div></div>
+    <ul>
+      <li><strong>Раз в неделю (понедельник, 10:00)</strong> — короткий дайджест: выручка, ключевые изменения, три решения на неделю. Читается за 5 минут.</li>
+      <li><strong>Раз в месяц</strong> — отчёт «доходы — расходы», разбор прошедшего месяца, план на следующий</li>
+      <li><strong>Раз в квартал</strong> — стратегическая встреча (60 минут): пересматриваем цели, ассортимент, приоритеты</li>
+      <li>Открытый доступ к таблице показателей — заходите, когда хотите, никто не заставляет</li>
+    </ul>
+  </div>
+  <div class="phase">
+    <div class="phase-head"><div class="title"><span class="num">D</span>Стратегия и рост</div></div>
+    <ul>
+      <li>Раз в квартал — разделение всех товаров на классы А/В/С (что развивать, что снимать)</li>
+      <li>Мониторинг пяти ключевых ниш и топ-10 конкурентов в каждой</li>
+      <li>Разработка новых товаров: подбор ниши, цены, оформления</li>
+      <li>Подготовка к сезонам: 4-й квартал, Пасха, 8 марта, майские</li>
+    </ul>
+  </div>
+</div>
+
+<div class="quote warn">
+  <strong>Что остаётся на стороне клиента:</strong> физическое производство, отгрузка на склады Вайлдберриз, финальное решение по ценам и снятию товаров, оплата рекламного бюджета (управляем мы, платит клиент), оплата фото- и дизайн-подрядчиков по новым товарам.
+</div>
+
+<!-- ================== 4. ПЛАН РАБОТ ================== -->
+<h2><span class="num">04</span> План работ на 90 дней</h2>
+<div class="section-lead">Четыре этапа. Каждый — со своей целью и понятным результатом на выходе.</div>
+
+<div class="phase no-break">
+  <div class="phase-head">
+    <div class="title"><span class="num">Этап 0</span>Подключение</div>
+    <div class="when">Дни 1–7</div>
+  </div>
+  <div class="phase-goal">Цель этапа: за неделю подключиться к магазину и поднять систему отчётности.</div>
+  <div class="cols">
+    <div>
+      <div class="col-title">Что делаем мы</div>
+      <ul>
+        <li>Забираем доступы: «Аналитика продавца» Вайлдберриз, рекламный кабинет, сервис аналитики MPStats</li>
+        <li>Проверяем, что перевыпущенные ключи работают</li>
+        <li>Настраиваем систему отчётности: недельный дайджест и месячный «доходы — расходы»</li>
+        <li>Собираем панель показателей: выручка, остатки, реклама, оценка карточек</li>
+        <li>Стартовая встреча с клиентом: договариваемся о приоритетах и списке 15 товаров для отгрузки на склад Вайлдберриз</li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Что нужно от клиента</div>
+      <ul>
+        <li>Перевыпустить рабочий ключ доступа к Аналитике Вайлдберриз</li>
+        <li>Оплатить подписку «Джем» (~5 тыс. ₽/мес)</li>
+        <li>Утвердить рекламный бюджет на первый месяц — 35 тыс. ₽</li>
+        <li>Назначить контактное лицо с правом принимать решения по ценам и остаткам</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot">Результат дня 7: план подписан, доступы работают, панель показателей в рабочем состоянии.</div>
+</div>
+
+<div class="phase no-break">
+  <div class="phase-head">
+    <div class="title"><span class="num">Этап 1</span>Быстрые улучшения</div>
+    <div class="when">Дни 8–30 · цель — +20–25 % к выручке</div>
+  </div>
+  <div class="phase-goal">Цель этапа: восстановить базовые показатели за счёт быстрых решений, без крупных вложений.</div>
+  <div class="cols">
+    <div>
+      <div class="col-title">Что делаем мы</div>
+      <ul>
+        <li>Отбираем 15 живых товаров для отгрузки на склад Вайлдберриз — не по 15 штук всего каталога подряд, а осмысленно</li>
+        <li>Объединяем варианты бренда «Adri's tree» → «Adri's Tree» по 2–3 карточки в день, аккуратно, чтобы не потерять отзывы</li>
+        <li>Пересматриваем цену Винного столика: с 1 100 до 1 300 ₽ (поэтапно, с проверкой). Пасхальные товары ставим на паузу до сезона.</li>
+        <li>Запускаем рекламу на три товара: Артборд 298116240, Блюдо для шашлыка 236849820, Винный столик 72366428</li>
+        <li>Отвечаем на непрочитанные отзывы, разбираем 5 самых просевших карточек</li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Что нужно от клиента</div>
+      <ul>
+        <li>Отгрузить 15 товаров на склады Вайлдберриз (Коледино / Электросталь / Казань)</li>
+        <li>Согласовать новые цены по 5 товарам</li>
+        <li>Внести на рекламный кабинет 35 тыс. ₽ на месяц</li>
+        <li>Принять решение по 5 неликвидам класса С</li>
+      </ul>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th>Показатель</th><th class="num">День 0</th><th class="num">План к дню 30</th></tr></thead>
+    <tbody>
+      <tr><td>Выручка в месяц (без сезонных товаров)</td><td class="num num-cell">184 тыс. ₽</td><td class="num num-cell">220–240 тыс. ₽</td></tr>
+      <tr><td>Остаток на складе Вайлдберриз</td><td class="num num-cell">24 шт.</td><td class="num num-cell">от 500 шт.</td></tr>
+      <tr><td>Переход «корзина → заказ»</td><td class="num num-cell">27 %</td><td class="num num-cell">33–38 %</td></tr>
+      <tr><td>Товаров в зелёной зоне</td><td class="num num-cell">5</td><td class="num num-cell">8</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="phase no-break">
+  <div class="phase-head">
+    <div class="title"><span class="num">Этап 2</span>Закрепление</div>
+    <div class="when">Дни 31–60 · цель — ещё +15–20 %</div>
+  </div>
+  <div class="phase-goal">Цель этапа: закрепить рост, вычистить каталог, начать готовиться к 4-му кварталу.</div>
+  <div class="cols">
+    <div>
+      <div class="col-title">Что делаем мы</div>
+      <ul>
+        <li>Обновляем оформление 10 главных карточек: обложки, инфографика, описания под поиск</li>
+        <li>Раскладываем все 39 товаров на классы А/В/С — что развиваем, что распродаём, что снимаем</li>
+        <li>Разбираем возвраты по Доске для шашлыка (артикул 236844776): сверяем фото с реальным товаром, чиним</li>
+        <li>Оптимизируем рекламу: минус-запросы, снижение доли расходов до 22 %, расширяем рекламу на 5 товаров</li>
+        <li>Сверяем цены всех 39 товаров с медианой ниши, готовим список корректировок</li>
+        <li>Готовим концепцию новой линейки к 4-му кварталу — праздничные товары</li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Что нужно от клиента</div>
+      <ul>
+        <li>Организовать фотосъёмку 10 главных товаров через подрядчика (до 10 тыс. ₽)</li>
+        <li>Принять решение по товарам класса С — снять или распродать</li>
+        <li>Внести рекламный бюджет на второй месяц — 35 тыс. ₽</li>
+        <li>Дать идеи и референсы для линейки 4-го квартала</li>
+      </ul>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th>Показатель</th><th class="num">День 30</th><th class="num">План к дню 60</th></tr></thead>
+    <tbody>
+      <tr><td>Выручка в месяц</td><td class="num num-cell">220–240 тыс. ₽</td><td class="num num-cell">250–280 тыс. ₽</td></tr>
+      <tr><td>Остаток на складе Вайлдберриз</td><td class="num num-cell">от 500 шт.</td><td class="num num-cell">от 800 шт.</td></tr>
+      <tr><td>Товаров без продаж</td><td class="num num-cell">16</td><td class="num num-cell">10 (часть снята)</td></tr>
+      <tr><td>Доля рекламных расходов</td><td class="num num-cell">25 %</td><td class="num num-cell">22 %</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="phase no-break">
+  <div class="phase-head">
+    <div class="title"><span class="num">Этап 3</span>Рост и подготовка к 4-му кварталу</div>
+    <div class="when">Дни 61–90 · цель — 280–320 тыс. ₽/мес</div>
+  </div>
+  <div class="phase-goal">Цель этапа: выйти на уровень Базового сценария, войти в 4-й квартал подготовленными.</div>
+  <div class="cols">
+    <div>
+      <div class="col-title">Что делаем мы</div>
+      <ul>
+        <li>Расширяем линейку Артбордов: 3–5 новых артикулов вокруг флагмана</li>
+        <li>Ведём полноценную рекламу на 7 товаров, бюджет 50 тыс. ₽ в месяц. Цель — 25–30 % выручки с рекламы.</li>
+        <li>Оптимизируем все 39 карточек под поисковые запросы Вайлдберриз — целим в топ-30</li>
+        <li>Готовим 4-й квартал: подарочные наборы, упаковка, праздничные позиции</li>
+        <li>На дне 90 проводим финальный обзор и планируем 4-й квартал</li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Что нужно от клиента</div>
+      <ul>
+        <li>Запустить производство 3–5 новых товаров (сырьё, дизайн, цех)</li>
+        <li>Увеличить рекламный бюджет до 50 тыс. ₽</li>
+        <li>Изготовить подарочную упаковку к 4-му кварталу</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ================== 5. ФИНАНСОВЫЙ ПРОГНОЗ ================== -->
+<h2><span class="num">05</span> Финансовый прогноз</h2>
+<div class="section-lead">Три сценария. Оценка, а не обещание.</div>
+
+<div class="quote">
+  <strong>Точка отсчёта:</strong> выручка без сезонных пасхальных товаров — <strong>184 тыс. ₽/мес</strong>.<br>
+  <strong>Исторический потолок</strong> (1-й квартал 2026 без сезона) — <strong>270 тыс. ₽/мес</strong>. Все сценарии ниже привязаны к этим двум значениям.
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Сценарий</th>
+      <th class="num">Выручка в месяц (к дню 90)</th>
+      <th class="num">Изменение</th>
+      <th>Что нужно, чтобы туда прийти</th>
+      <th class="num">Оценка вероятности</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="tag tag-gold">Осторожный</span></td>
+      <td class="num num-cell"><strong>220–250 тыс. ₽</strong></td>
+      <td class="num num-cell">+20–36 %</td>
+      <td>Отгрузка 15 живых товаров на склад Вайлдберриз + объединение бренда + чистка возвратов</td>
+      <td class="num num-cell">60–70 %</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-neutral">Базовый</span></td>
+      <td class="num num-cell"><strong>270–300 тыс. ₽</strong></td>
+      <td class="num num-cell">+47–63 %</td>
+      <td>Осторожный + реклама на 3–5 товаров + починка «корзина → заказ»</td>
+      <td class="num num-cell">30–40 %</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-sage">Оптимистичный</span></td>
+      <td class="num num-cell"><strong>320–350 тыс. ₽</strong></td>
+      <td class="num num-cell">+74–90 %</td>
+      <td>Базовый + 3–5 новых товаров + подготовка к 4-му кварталу + расширение рекламы</td>
+      <td class="num num-cell">15–25 %</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-plum">Пиковый (4-й кв.)</span></td>
+      <td class="num num-cell"><strong>от 400 тыс. ₽</strong></td>
+      <td class="num num-cell">+109 %</td>
+      <td>Только при удачном 4-м квартале (ноябрь–декабрь)</td>
+      <td class="num num-cell">до 15 %</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Вложения клиента на 90 дней</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Статья</th>
+      <th class="num">1-й месяц</th>
+      <th class="num">2-й месяц</th>
+      <th class="num">3-й месяц</th>
+      <th class="num">Итого</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Работа Proxima (стартовая ставка)</td><td class="num num-cell">70 000</td><td class="num num-cell">70 000</td><td class="num num-cell">70 000</td><td class="num num-cell">210 000</td></tr>
+    <tr><td>Рекламный бюджет Вайлдберриз</td><td class="num num-cell">35 000</td><td class="num num-cell">35 000</td><td class="num num-cell">50 000</td><td class="num num-cell">120 000</td></tr>
+    <tr><td>Подписки (Джем, аналитика)</td><td class="num num-cell">5 000</td><td class="num num-cell">5 000</td><td class="num num-cell">5 000</td><td class="num num-cell">15 000</td></tr>
+    <tr><td>Фотосъёмка и дизайн (подрядчик)</td><td class="num num-cell">—</td><td class="num num-cell">10 000</td><td class="num num-cell">—</td><td class="num num-cell">10 000</td></tr>
+    <tr><td>Упаковка и сырьё для 3–5 новых товаров</td><td class="num num-cell">—</td><td class="num num-cell">—</td><td class="num num-cell">30 000</td><td class="num num-cell">30 000</td></tr>
+    <tr class="total"><td>Вложения за 90 дней</td><td class="num num-cell">110 000</td><td class="num num-cell">120 000</td><td class="num num-cell">155 000</td><td class="num num-cell">385 000 ₽</td></tr>
+  </tbody>
+</table>
+
+<h3>«Чистые» деньги клиента при разной наценке</h3>
+<div class="foot">Считаем в месяц: (выручка × наценка) − работа Proxima 70 тыс. ₽ − реклама (в среднем 40 тыс. ₽/мес).</div>
+<table>
+  <thead>
+    <tr>
+      <th>Сценарий</th>
+      <th class="num">Выручка/мес</th>
+      <th class="num">При наценке 20 %</th>
+      <th class="num">При наценке 30 %</th>
+      <th class="num">При наценке 40 %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Текущее (184 тыс.)</td><td class="num num-cell">184 000</td><td class="num num-cell neg">−73 000</td><td class="num num-cell neg">−55 000</td><td class="num num-cell neg">−36 000</td></tr>
+    <tr><td>Осторожный</td><td class="num num-cell">250 000</td><td class="num num-cell neg">−60 000</td><td class="num num-cell neg">−35 000</td><td class="num num-cell neg">−10 000</td></tr>
+    <tr><td>Базовый</td><td class="num num-cell">300 000</td><td class="num num-cell neg">−50 000</td><td class="num num-cell neg">−20 000</td><td class="num num-cell pos">+10 000</td></tr>
+    <tr><td>Оптимистичный</td><td class="num num-cell">350 000</td><td class="num num-cell neg">−40 000</td><td class="num num-cell neu">−5 000</td><td class="num num-cell pos">+30 000</td></tr>
+  </tbody>
+</table>
+
+<div class="quote">
+  <strong>Что показывает таблица.</strong>
+  При наценке 20 % клиент в первые 90 дней в минусе на всех сценариях — это фаза вложений: остатки на склад, реклама, подрядчики. Выход в плюс — при наценке 30 %+ и выручке от 300 тыс. ₽/мес. Дальше — рост.<br><br>
+  <strong>Про оплату.</strong> На первые 90 дней ставка Proxima фиксированная — 70 тыс. ₽/мес. Модель с процентом от выручки обсуждаем отдельно, после запуска, когда виден темп роста.
+</div>
+
+<!-- ================== 6. КАК МЕНЯЕТСЯ РАБОТА КЛИЕНТА ================== -->
+<h2><span class="num">06</span> Как меняется работа клиента</h2>
+<div class="section-lead">Что уходит с плеч и что появляется взамен.</div>
+
+<div class="cols">
+  <div>
+    <div class="col-title">Что клиент перестаёт делать сам</div>
+    <ul>
+      <li>Следить за остатками на складах и получать штрафы за пустоту</li>
+      <li>Разбираться с рекламным кабинетом Вайлдберриз и терять деньги на плохих ставках</li>
+      <li>Вручную отвечать на отзывы и вопросы</li>
+      <li>Гадать «а что случилось с выручкой на этой неделе»</li>
+      <li>Открывать пять разных сервисов, чтобы сравнить себя с конкурентами</li>
+    </ul>
+  </div>
+  <div>
+    <div class="col-title">Что клиент начинает получать</div>
+    <ul>
+      <li><strong>Раз в неделю</strong> — короткий отчёт: выручка, что горит, три решения на неделю. Читается за 5 минут.</li>
+      <li><strong>Раз в месяц</strong> — доходы, расходы, разбор прошлого месяца, план следующего</li>
+      <li>Одна точка контакта: менеджер, который знает магазин</li>
+      <li>Все показатели на одной панели — заходит, когда хочет</li>
+      <li>Решения по данным, а не «на глаз»</li>
+    </ul>
+  </div>
+</div>
+
+<div class="quote good">
+  <strong>Пример на цифрах.</strong> Базовый сценарий — выручка 300 тыс. ₽/мес при наценке 30 %.
+  Первые 90 дней — фаза вложений. Начиная с 4-го месяца работа выходит на устойчивую траекторию: выручка 300 тыс. ₽/мес, «чистое» клиенту около −20 тыс. ₽/мес при ставке Proxima 70 тыс. + реклама.
+  Основной денежный эффект — 4-й квартал (октябрь–декабрь): при выходе на 400 тыс. ₽/мес и стабилизации наценки на 30 % «чистое» уверенно уходит в плюс.
+</div>
+
+<!-- ================== 7. ИТОГ ================== -->
+<h2><span class="num">07</span> Итог</h2>
+<ol>
+  <li><strong>Входить есть смысл.</strong> Магазин уже умел зарабатывать 270 тыс. ₽ в месяц без сезона — это доказано данными. Есть три растущих товара, есть готовая база.</li>
+  <li><strong>Реалистичный горизонт 90 дней</strong> — 250–300 тыс. ₽/мес. Не «×3 за квартал».</li>
+  <li><strong>4-й квартал (ноябрь–декабрь)</strong> — окно для рывка, если подготовиться заранее. Тогда достижимо от 400 тыс. ₽/мес.</li>
+  <li><strong>Ставка Proxima на первые 90 дней — 70 тыс. ₽/мес фиксированно.</strong> Модель с процентом от выручки обсуждаем отдельно, после запуска и первых результатов.</li>
+  <li><strong>Работаем прозрачно.</strong> Недельный дайджест, месячный отчёт, все показатели открыты. Оценка сотрудничества — каждый месяц, по факту.</li>
+</ol>
+
+<div class="signature">
+  <div class="left">
+    <strong>Готовы обсудить.</strong><br>
+    Все цифры в документе — из «Аналитики продавца Вайлдберриз» и сервиса аналитики MPStats. Готовы показать источник любой строки.
+  </div>
+  <div class="brand">Proxima</div>
+</div>
+
+<div class="footer-rule">
+  Основа документа: «Аналитика продавца Вайлдберриз» (запрос 08.07.2026, 39 товаров, полная воронка за 90 дней) + сервис аналитики MPStats (топ-100 конкурентов по 5 нишам). Все расчёты прослеживаются до исходных файлов. Отчёт подготовлен агентством Proxima для передачи новым собственникам магазина Adri's Tree.
+</div>
+
+</div>
+</body>
+</html>

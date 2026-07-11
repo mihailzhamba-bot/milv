@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adri's Tree - Health-check · Proxima · 08.07.2026</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #0E0E0E; color: #ECECEC;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11pt; line-height: 1.55;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; padding: 22mm 20mm;
+    page-break-after: always; position: relative; overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  .label { font-size: 8pt; font-weight: 600; letter-spacing: 2.5pt; text-transform: uppercase; color: #777; }
+  .label.accent { color: #B8956A; }
+  .section-num { font-family: 'Georgia', serif; font-style: italic; font-size: 11pt; color: #B8956A; margin-right: 12px; }
+  h1 { font-size: 42pt; font-weight: 700; letter-spacing: -1.5pt; line-height: 1; color: #ECECEC; }
+  h2 { font-size: 26pt; font-weight: 600; letter-spacing: -0.6pt; line-height: 1.1; margin-bottom: 6mm; color: #ECECEC; }
+  h2 .light { font-weight: 300; color: #888; }
+  h3 { font-size: 14pt; font-weight: 600; color: #ECECEC; margin-bottom: 4mm; letter-spacing: -0.2pt; }
+  p { color: #B8B8B8; font-size: 10.5pt; line-height: 1.7; margin-bottom: 4mm; }
+  p.lede { font-size: 13pt; color: #ECECEC; line-height: 1.55; font-weight: 400; margin-bottom: 8mm; }
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
+  .cover { padding: 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover-top { padding: 22mm 20mm 0; display: flex; justify-content: space-between; align-items: flex-start; }
+  .cover-mark { font-family: 'Georgia', serif; font-size: 14pt; font-style: italic; color: #B8956A; letter-spacing: 1pt; }
+  .cover-meta { text-align: right; font-size: 8pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; line-height: 1.8; }
+  .cover-center { padding: 0 20mm; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+  .cover-pre-title { font-size: 9pt; letter-spacing: 3pt; text-transform: uppercase; color: #B8956A; margin-bottom: 12mm; font-weight: 600; }
+  .cover-title { font-size: 56pt; font-weight: 700; letter-spacing: -2.5pt; line-height: 0.95; color: #ECECEC; margin-bottom: 10mm; }
+  .cover-subtitle { font-family: 'Georgia', serif; font-style: italic; font-size: 16pt; color: #888; line-height: 1.4; max-width: 140mm; font-weight: 400; }
+  .cover-rule { height: 1px; background: #2A2A2A; margin: 0 20mm; }
+  .cover-bottom { padding: 10mm 20mm 22mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  .cover-bottom-item .lbl { font-size: 7.5pt; letter-spacing: 2pt; text-transform: uppercase; color: #555; margin-bottom: 2mm; }
+  .cover-bottom-item .val { font-size: 10pt; color: #ECECEC; font-weight: 500; }
+  .page-head { position: absolute; top: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: #555; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .page-head::after { content: ''; position: absolute; bottom: -4mm; left: 0; right: 0; height: 1px; background: #2A2A2A; }
+  .page-foot { position: absolute; bottom: 10mm; left: 20mm; right: 20mm; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: #555; letter-spacing: 1pt; }
+  .page-foot-num { font-family: 'Georgia', serif; font-style: italic; color: #B8956A; font-size: 10pt; }
+  .keynums { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; margin: 8mm 0; border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+  .keynum { padding: 7mm 6mm; border-right: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+  .keynum:nth-child(2n) { border-right: none; }
+  .keynum:nth-last-child(-n+2) { border-bottom: none; }
+  .keynum .lbl { font-size: 8pt; letter-spacing: 1.5pt; text-transform: uppercase; color: #777; margin-bottom: 3mm; }
+  .keynum .val { font-size: 28pt; font-weight: 600; letter-spacing: -1pt; color: #ECECEC; line-height: 1; font-variant-numeric: tabular-nums; }
+  .keynum .val .unit { font-size: 14pt; color: #777; font-weight: 400; margin-left: 4px; }
+  .keynum .delta { font-size: 9pt; color: #B8956A; margin-top: 3mm; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .keynum .delta.neutral { color: #888; }
+  .keynum .delta.bad { color: #C66565; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 10pt; margin: 5mm 0; }
+  .data-table th { text-align: left; padding: 3mm 4mm; font-size: 8pt; font-weight: 600; color: #777; text-transform: uppercase; letter-spacing: 1.2pt; border-bottom: 1px solid #2A2A2A; border-top: 1px solid #2A2A2A; }
+  .data-table th.r { text-align: right; }
+  .data-table td { padding: 3mm 4mm; border-bottom: 1px solid #1C1C1C; color: #C8C8C8; font-variant-numeric: tabular-nums; }
+  .data-table td.r { text-align: right; }
+  .data-table td.strong { color: #ECECEC; font-weight: 600; }
+  .data-table td.accent { color: #B8956A; font-weight: 500; }
+  .data-table td.green { color: #6AB87A; font-weight: 500; }
+  .data-table td.red { color: #C66565; font-weight: 500; }
+  .data-table tr.total td { border-top: 1px solid #2A2A2A; border-bottom: none; padding-top: 4mm; color: #ECECEC; font-weight: 700; }
+  .delta-up { color: #6AB87A; }
+  .delta-down { color: #C66565; }
+  .finding { padding: 6mm 0; border-top: 1px solid #2A2A2A; }
+  .finding:first-of-type { border-top: none; padding-top: 0; }
+  .finding-head { display: flex; align-items: baseline; gap: 8mm; margin-bottom: 4mm; }
+  .finding-num { font-family: 'Georgia', serif; font-style: italic; font-size: 22pt; color: #B8956A; line-height: 1; flex-shrink: 0; width: 16mm; }
+  .finding-title { font-size: 15pt; font-weight: 600; color: #ECECEC; letter-spacing: -0.3pt; flex-grow: 1; line-height: 1.2; }
+  .finding-potential { font-family: 'Georgia', serif; font-style: italic; font-size: 12pt; color: #B8956A; text-align: right; flex-shrink: 0; }
+  .finding-body { margin-left: 24mm; }
+  .finding-body p { font-size: 10pt; color: #B0B0B0; line-height: 1.65; margin-bottom: 3mm; }
+  .finding-list { list-style: none; margin-top: 3mm; padding: 0; }
+  .finding-list li { padding: 2mm 0; color: #A8A8A8; font-size: 9.5pt; border-top: 1px dotted #2A2A2A; display: grid; grid-template-columns: 28mm 1fr 22mm; gap: 4mm; align-items: baseline; }
+  .finding-list li:first-child { border-top: none; }
+  .finding-list li .sku { font-variant-numeric: tabular-nums; color: #888; font-size: 9pt; }
+  .finding-list li .name { color: #C8C8C8; }
+  .finding-list li .metric { text-align: right; color: #B8956A; font-variant-numeric: tabular-nums; font-weight: 500; font-size: 9pt; }
+  .pullquote { border-left: 2px solid #B8956A; padding: 2mm 0 2mm 8mm; margin: 8mm 0; font-family: 'Georgia', serif; font-style: italic; font-size: 14pt; color: #ECECEC; line-height: 1.45; }
+  .pullquote .attr { display: block; font-style: normal; font-family: 'Helvetica Neue', sans-serif; font-size: 9pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; margin-top: 4mm; }
+  .forecast-wrap { margin: 8mm 0; padding: 10mm 0; border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+  .forecast-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; align-items: end; }
+  .fc-item { text-align: left; padding: 0 5mm; border-right: 1px solid #2A2A2A; position: relative; }
+  .fc-item:last-child { border-right: none; }
+  .fc-item:first-child { padding-left: 0; }
+  .fc-stage { font-size: 8pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; margin-bottom: 2mm; }
+  .fc-bar-wrap { height: 60mm; display: flex; align-items: flex-end; margin-bottom: 4mm; }
+  .fc-bar { width: 100%; background: linear-gradient(180deg, #B8956A 0%, #6B5436 100%); border-top: 1px solid #B8956A; display: flex; align-items: flex-start; justify-content: center; padding-top: 3mm; color: #0E0E0E; font-weight: 700; font-size: 11pt; font-variant-numeric: tabular-nums; }
+  .fc-bar.current { background: #2A2A2A; color: #ECECEC; border-top-color: #555; }
+  .fc-value { font-size: 18pt; font-weight: 600; color: #ECECEC; font-variant-numeric: tabular-nums; letter-spacing: -0.5pt; margin-bottom: 1mm; }
+  .fc-delta { font-size: 9pt; color: #B8956A; font-weight: 500; }
+  .actions .data-table td.idx { color: #B8956A; font-family: 'Georgia', serif; font-style: italic; font-size: 12pt; width: 10mm; }
+  .actions .data-table td .desc-sub { display: block; color: #777; font-size: 8.5pt; margin-top: 1mm; line-height: 1.4; }
+  .questions { margin: 6mm 0; counter-reset: q; }
+  .q-item { counter-increment: q; padding: 5mm 0 5mm 14mm; border-bottom: 1px solid #1C1C1C; position: relative; color: #C8C8C8; font-size: 11pt; line-height: 1.5; }
+  .q-item::before { content: counter(q, decimal-leading-zeros); position: absolute; left: 0; top: 5mm; font-family: 'Georgia', serif; font-style: italic; color: #B8956A; font-size: 12pt; }
+  .closing { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; height: 100%; }
+  .closing-mark { font-family: 'Georgia', serif; font-style: italic; color: #B8956A; font-size: 14pt; margin-bottom: 8mm; }
+  .closing-title { font-size: 36pt; font-weight: 600; letter-spacing: -1pt; line-height: 1.1; color: #ECECEC; margin-bottom: 8mm; }
+  .closing-body { font-size: 12pt; color: #B0B0B0; line-height: 1.6; max-width: 140mm; margin-bottom: 12mm; }
+  .signoff { margin-top: 14mm; padding-top: 8mm; border-top: 1px solid #2A2A2A; width: 100%; display: flex; justify-content: space-between; align-items: flex-end; }
+  .signoff-left .name { font-family: 'Georgia', serif; font-style: italic; font-size: 14pt; color: #ECECEC; margin-bottom: 2mm; }
+  .signoff-left .role { font-size: 9pt; color: #777; letter-spacing: 1.5pt; text-transform: uppercase; }
+  .signoff-right { text-align: right; font-size: 9pt; color: #777; letter-spacing: 1pt; line-height: 1.7; }
+  .badge { display: inline-block; padding: 1mm 3mm; font-size: 8pt; font-weight: 600; letter-spacing: 1pt; text-transform: uppercase; border: 1px solid; border-radius: 2mm; }
+  .badge.green { color: #6AB87A; border-color: #6AB87A; }
+  .badge.yellow { color: #D6B568; border-color: #D6B568; }
+  .badge.red { color: #C66565; border-color: #C66565; }
+  .delta-pill { display: inline-block; padding: 1mm 2.5mm; font-size: 9pt; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .delta-pill.up { color: #6AB87A; }
+  .delta-pill.down { color: #C66565; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 - COVER ============ -->
+<div class="page cover">
+  <div class="cover-top">
+    <div class="cover-mark">Proxima.</div>
+    <div class="cover-meta">
+      Health-check · Выпуск 02<br>
+      Июль 2026
+    </div>
+  </div>
+
+  <div class="cover-center">
+    <div class="cover-pre-title">Health-check · 6 дней после аудита</div>
+    <div class="cover-title">Adri's Tree.</div>
+    <div class="cover-subtitle">Что успели сделать за неделю, на каких SKU активный рост, и какие 3 приоритета на ближайшие 30 дней.</div>
+  </div>
+
+  <div class="cover-rule"></div>
+  <div class="cover-bottom">
+    <div class="cover-bottom-item">
+      <div class="lbl">Клиент</div>
+      <div class="val">ИП Степанян Лерник Арменакович</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Период</div>
+      <div class="val">09.04 - 07.07.2026 (90 дней)</div>
+    </div>
+    <div class="cover-bottom-item">
+      <div class="lbl">Подготовлено</div>
+      <div class="val">08.07.2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PAGE 2 - КОНСПЕКТ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Конспект</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">01 · Конспект</span>
+    <h2>Спад продолжается.<br><span class="light">Ни одна из 5 точек роста не закрыта.</span></h2>
+
+    <p class="lede">За 90 дней (09.04-07.07) магазин сделал <strong style="color:#ECECEC">575 тыс. руб.</strong> выручки - <strong style="color:#C66565">-50.9%</strong> к предыдущему 90-дневному окну. Прогноз прошлого аудита (рост с 175 тыс./мес до 500 тыс./мес за 90 дней) выполнен на 38% - план не реализован. На складах WB лежит товар на <strong style="color:#B8956A">22.7 млн руб.</strong> (сократился на 600 тыс.₽ за 6 дней, -2.5%), при этом на FBO - только <strong style="color:#C66565">24 единицы</strong>. 5 SKU показывают взрывной рост - на них и фокусируемся.</p>
+
+    <div class="keynums">
+      <div class="keynum">
+        <div class="lbl">Выручка за 90 дней</div>
+        <div class="val num">575<span class="unit">тыс. руб.</span></div>
+        <div class="delta bad">-50.9% к прошлому периоду</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">На FBO складах</div>
+        <div class="val num">24<span class="unit">шт.</span></div>
+        <div class="delta bad">при 39 активных SKU</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">Каталог в красной зоне</div>
+        <div class="val num">29<span class="unit">из 39 SKU</span></div>
+        <div class="delta bad">74% требует вмешательства</div>
+      </div>
+      <div class="keynum">
+        <div class="lbl">Замороженный капитал</div>
+        <div class="val num">22.7<span class="unit">млн руб.</span></div>
+        <div class="delta bad">-600 тыс.₽ (-2.5%) за 6 дней</div>
+      </div>
+    </div>
+
+    <div class="pullquote">
+      Прошлый аудит (02.07.2026) прогнозировал рост с 175 тыс.₽/мес (июнь) до 500 тыс.₽/мес за 90 дней. Текущая выручка - 192 тыс.₽/мес: +10% к точке отсчёта, но всё ещё -47% от historical peak Q1 2026 (364 тыс.₽/мес). Ни одна из 5 точек роста не реализована. Запускаем 3 приоритета с быстрым эффектом, прогноз в 3 сценариях.
+      <span class="attr">Резюме health-check</span>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">02</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 3 - ПРОШЛЫЙ vs ТЕКУЩИЙ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Сравнение с аудитом 02.07</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">02 · Что изменилось за 6 дней</span>
+    <h2>Пять рекомендаций -<br><span class="light">ни одна не выполнена.</span></h2>
+    <p>Прошлый аудит 02.07.2026 дал 7 пунктов плана. К 08.07 ни один не закрыт. Часть требует решений клиента (бюджет на РК), часть - простых операций на стороне агентства (отгрузка FBO, унификация бренда).</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th style="width:8mm;"></th>
+          <th>Рекомендация 02.07.2026</th>
+          <th>Потенциал</th>
+          <th class="r">Статус на 08.07</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">i</td>
+          <td class="strong">Ответить на 10 отзывов + подключить «Джем»</td>
+          <td class="r num">+50 000</td>
+          <td class="r red">Не сделано</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">ii</td>
+          <td class="strong">Отгрузить топ-SKU 236849820 на FBO</td>
+          <td class="r num">+80 000</td>
+          <td class="r red">Не сделано · stock_wb=0</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">iii</td>
+          <td class="strong">Унифицировать «Adri's Tree» во всех карточках</td>
+          <td class="r num">+30 000</td>
+          <td class="r red">Не сделано · 2 бренда</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">iv</td>
+          <td class="strong">Запустить РК на топ-3 SKU (бюджет 30k/мес)</td>
+          <td class="r num">+200 000</td>
+          <td class="r red">Не сделано · ждём решение</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">v</td>
+          <td class="strong">Разобраться с возвратами 236844776 (0% выкуп)</td>
+          <td class="r num">+50 000</td>
+          <td class="r accent">Частично · выкуп 33%, был 0%</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">vi</td>
+          <td class="strong">Распродажа неликвидов C-класса -30%</td>
+          <td class="r num">+150 000</td>
+          <td class="r red">Не сделано</td>
+        </tr>
+        <tr>
+          <td class="idx" style="color:#B8956A; font-family: Georgia, serif; font-style: italic;">vii</td>
+          <td class="strong">Подготовить осенне-зимнюю коллекцию к Q4</td>
+          <td class="r num">+200 000</td>
+          <td class="r neutral">В плане · Q4 не начался</td>
+        </tr>
+        <tr class="total">
+          <td colspan="2">Нереализованный потенциал</td>
+          <td class="r num">+710 000</td>
+          <td class="r num">из 760k₽/мес</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 6mm; font-size: 9pt; color: #777; font-style: italic;">Источник: сравнение плана из аудита 02.07.2026 с фактом на 08.07.2026 (данные WB API).</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">03</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 4 - СТРУКТУРА ВЫРУЧКИ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Структура выручки</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">03 · Структура выручки</span>
+    <h2>Где живут деньги<br><span class="light">сейчас.</span></h2>
+    <p>Выручка 575 тыс.₽ за 90 дней. Концентрация высокая: топ-5 SKU дают 75% выручки. Ниже - полная картина 15 лидеров с динамикой к прошлому периоду.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>SKU</th>
+          <th>Название</th>
+          <th class="r">Выручка 90д</th>
+          <th class="r">Динамика</th>
+          <th class="r">FBO шт.</th>
+          <th class="r">HSC</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">236849820</td>
+          <td>Блюдо для шашлыка из дуба</td>
+          <td class="r num">111 800</td>
+          <td class="r green">+121.8%</td>
+          <td class="r num">0</td>
+          <td class="r">🟢 90</td>
+        </tr>
+        <tr>
+          <td class="num">298116240</td>
+          <td>Артборд круглый с ламинацией на подрамнике</td>
+          <td class="r num">71 881</td>
+          <td class="r green">+35.2%</td>
+          <td class="r num">0</td>
+          <td class="r">🟡 50</td>
+        </tr>
+        <tr>
+          <td class="num">72366428</td>
+          <td>Винный столик</td>
+          <td class="r num">59 301</td>
+          <td class="r red">-57.1%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 30</td>
+        </tr>
+        <tr>
+          <td class="num">236844776</td>
+          <td>Доска для шашлыка</td>
+          <td class="r num">57 600</td>
+          <td class="r green">+860.0%</td>
+          <td class="r num">0</td>
+          <td class="r">🟡 55</td>
+        </tr>
+        <tr>
+          <td class="num">72364937</td>
+          <td>Соусник соусница деревянная набор для соус</td>
+          <td class="r num">46 074</td>
+          <td class="r red">-10.6%</td>
+          <td class="r num">0</td>
+          <td class="r">🟡 60</td>
+        </tr>
+        <tr>
+          <td class="num">57156860</td>
+          <td>Винный столик менажница винница дерево</td>
+          <td class="r num">44 200</td>
+          <td class="r red">-61.6%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 25</td>
+        </tr>
+        <tr>
+          <td class="num">298116243</td>
+          <td>Артборд круглый с ламинацией на подрамнике</td>
+          <td class="r num">26 150</td>
+          <td class="r green">+522.6%</td>
+          <td class="r num">1</td>
+          <td class="r">🟢 95</td>
+        </tr>
+        <tr>
+          <td class="num">153308851</td>
+          <td>Набор разделочных досок комплект</td>
+          <td class="r num">26 100</td>
+          <td class="r red">-55.3%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 30</td>
+        </tr>
+        <tr>
+          <td class="num">72364548</td>
+          <td>Доска для мяса сервировочная</td>
+          <td class="r num">17 150</td>
+          <td class="r red">-87.5%</td>
+          <td class="r num">5</td>
+          <td class="r">🔴 35</td>
+        </tr>
+        <tr>
+          <td class="num">153130305</td>
+          <td>Тарелка для яиц пасхальная и кулича</td>
+          <td class="r num">16 800</td>
+          <td class="r red">-93.1%</td>
+          <td class="r num">10</td>
+          <td class="r">🔴 25</td>
+        </tr>
+        <tr>
+          <td class="num">86404355</td>
+          <td>Набор сервировочных досок для суши</td>
+          <td class="r num">15 881</td>
+          <td class="r red">-39.0%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 30</td>
+        </tr>
+        <tr>
+          <td class="num">298116242</td>
+          <td>Артборд круглый с ламинацией на подрамнике</td>
+          <td class="r num">14 942</td>
+          <td class="r green">+37.2%</td>
+          <td class="r num">1</td>
+          <td class="r">🟡 50</td>
+        </tr>
+        <tr>
+          <td class="num">153718909</td>
+          <td>Тарелка деревянная для кухни для подачи по</td>
+          <td class="r num">12 360</td>
+          <td class="r red">-50.3%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 20</td>
+        </tr>
+        <tr>
+          <td class="num">66798313</td>
+          <td>Доска для стейка мяса сервировочная</td>
+          <td class="r num">10 773</td>
+          <td class="r red">-69.8%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 30</td>
+        </tr>
+        <tr>
+          <td class="num">134230899</td>
+          <td>Винный столик менажница</td>
+          <td class="r num">8 600</td>
+          <td class="r red">-71.7%</td>
+          <td class="r num">0</td>
+          <td class="r">🔴 10</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 6mm; font-size: 9pt; color: #777; font-style: italic;">HSC - Health Score 0-100 (🟢&nbsp;≥65 · 🟡&nbsp;40-64 · 🔴&nbsp;&lt;40). Динамика - изменение к предыдущему 90-дневному периоду.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">04</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 5 - ТОЧКИ РОСТА I ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Точки роста I</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">04 · Точки роста - где берём выручку</span>
+    <h2>Пять SKU с активным ростом.<br><span class="light">На них фокус 30 дней.</span></h2>
+    <p>Эти товары уже растут без рекламы и без отгрузки на FBO. Представьте, что будет, если дать им остатки и хотя бы минимальный продвижение. Каждая позиция - в нише с миллионной выручкой, доля клиента в каждой из 5 ниш - от 0.18% до 2.30%.</p>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">01</div>
+        <div class="finding-title">Артборд круглый с ламинацией · рост +522%</div>
+        <div class="finding-potential">+150 000 руб./мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Sku 298116243 за 90 дней вырос с 4.2k до 26.2k₽ (30 заказов, 88% выкуп, рейтинг 5.0). Параллельно топ-2 по выручке SKU 298116240 в той же нише +35% (104 заказа, 71.9k₽). Ниши заготовок для поделок сейчас в тренде - топ-1 TumiLumi делает 2.08M₽. У Adri's Tree - 0.27% ниши. 7 артбордов в каталоге суммарно дают 126k₽ выручки - это потенциальный флагман.</p>
+        <ul class="finding-list">
+          <li><span class="sku">298116243</span><span class="name">Артборд круглый · 88% выкуп · stock_wb=1</span><span class="metric">фокус</span></li>
+          <li><span class="sku">298116240</span><span class="name">Артборд круглый · 104 заказа · stock_wb=0</span><span class="metric">отгрузить FBO</span></li>
+          <li><span class="sku">298116242</span><span class="name">Артборд круглый · +37% · 60% выкуп</span><span class="metric">восстановить</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">02</div>
+        <div class="finding-title">Блюдо для шашлыка из дуба · рост +121%</div>
+        <div class="finding-potential">+120 000 руб./мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Sku 236849820 - уже флагман: 111.8k₽ за 90д, 32 заказа, 97% выкуп, рейтинг 5.0. Сезон шашлыков май-август - пик. Ниша огромная: суммарная выручка 100 конкурентов 61M₽, топ-1 Montserrat делает 1.83M₽. У Adri's Tree - 0.18% ниши. Главная проблема - 0 шт на FBO при 32 заказах за 90 дней. Отгрузка даёт мгновенный эффект.</p>
+        <ul class="finding-list">
+          <li><span class="sku">236849820</span><span class="name">Блюдо для шашлыка · 97% выкуп · 0 на FBO</span><span class="metric">срочно FBO</span></li>
+          <li><span class="sku">236844776</span><span class="name">Доска для шашлыка · +860% · 33% выкуп</span><span class="metric">разобрать выкуп</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">03</div>
+        <div class="finding-title">Доска для мяса и сервировки из дуба · рост +76%</div>
+        <div class="finding-potential">+80 000 руб./мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Sku 236848753 - 7k₽ за 90д при +76% к прошлому периоду. Малая база = быстрый рост. Ниши «Доски сервировочные» (108k₽, 11 SKU) и «Разделочные доски» (33k₽, 6 SKU) в сумме дают Adri's Tree 141k₽ выручки. Конкурент Lolocandy в смежной нише делает 1.76M₽. Рецепт: добавить 3-4 SKU в эту нишу, отгрузить FBO, минимальная РК.</p>
+        <ul class="finding-list">
+          <li><span class="sku">236848753</span><span class="name">Доска для мяса · 100% выкуп · рейтинг 5.0</span><span class="metric">расширять нишу</span></li>
+          <li><span class="sku">86413540</span><span class="name">Кухонный набор · NEW · 6.8k₽</span><span class="metric">развивать</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">05</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 6 - ТОЧКИ РОСТА II ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Что спасаем</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">05 · SKU требующие решения</span>
+    <h2>Что спасаем,<br><span class="light">а что выводим из каталога.</span></h2>
+    <p>29 из 39 SKU в красной зоне. Нельзя спасать всё. Решаем по двум критериям: есть ли рыночный спрос в нише + есть ли у нас продукт лучше/дешевле топ-3 конкурентов.</p>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">04</div>
+        <div class="finding-title">Винный столик 72366428 · спад -57%</div>
+        <div class="finding-potential">спасаем · +60 000 руб./мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Sku 72366428 - 59k₽, 31 заказ, 57% выкуп, рейтинг 5.0, 347 отзывов. Ценовая аномалия: base price 10 000₽, финальная цена 1 100₽ - скидка 89%. Это подозрительно для алгоритма WB и плохо для маржи. Медиана цены в нише 2 019₽, у Adri's Tree - в 2 раза ниже. Топ-1 Tyki Tyk (ИП Рябов) делает 584k₽ - 5 из 10 топ-SKU ниши его. Стратегия: поднять цену до 1 600-1 800₽, вернуть на FBO, РК на 2 недели.</p>
+        <ul class="finding-list">
+          <li><span class="sku">72366428</span><span class="name">Винный столик · скидка 89% · 347 отзывов</span><span class="metric">поднять цену</span></li>
+          <li><span class="sku">57156860</span><span class="name">Винный столик менажница · -62%</span><span class="metric">тот же план</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">05</div>
+        <div class="finding-title">Доска для мяса сервировочная 72364548 · спад -88%</div>
+        <div class="finding-potential">спасаем · +90 000 руб./мес</div>
+      </div>
+      <div class="finding-body">
+        <p>Sku 72364548 - 17k₽, 12 заказов, 100% выкуп, рейтинг 5.0, 5 шт на FBO. Ниши «Доски сервировочные» + «Разделочные» дают совокупно 141k₽ Adri's Tree (17 SKU), но 16 из них без остатков на FBO. Ниша огромная: суммарная выручка топ-100 конкурентов 53M₽, топ-1 Lolocandy 1.76M₽. У Adri's Tree - 0.20% топ-100 ниши. Спад 88% на конкретном SKU - следствие того, что он был без остатков.</p>
+        <ul class="finding-list">
+          <li><span class="sku">72364548</span><span class="name">Доска для мяса · 100% выкуп · 5 на FBO</span><span class="metric">масштабировать</span></li>
+          <li><span class="sku">153308851</span><span class="name">Набор разделочных · -55% · 6 заказов</span><span class="metric">отгрузить FBO</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">06</div>
+        <div class="finding-title">Что убираем из фокуса</div>
+        <div class="finding-potential">разморозить 4-5M₽</div>
+      </div>
+      <div class="finding-body">
+        <p>Тарелка для яиц пасхальная (153130305) - сезон закрыт, -93%. Вывести из каталога или поставить на паузу до марта 2027. SKU 134230899 «Винный столик менажница» - 8.6k₽, 0% выкуп за 90д - снять с продажи, разобрать причины. Неликвиды C-класса - распродажа -30%, цель разморозить 4-5M₽ из 22.7M₽ склада.</p>
+        <ul class="finding-list">
+          <li><span class="sku">153130305</span><span class="name">Тарелка пасхальная · сезон закрыт</span><span class="metric">пауза</span></li>
+          <li><span class="sku">134230899</span><span class="name">Винный столик · 0% выкуп</span><span class="metric">снять</span></li>
+          <li><span class="sku">all C-class</span><span class="name">Распродажа -30%</span><span class="metric">разморозка</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">06</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 7 - КОНКУРЕНТНЫЙ ЛАНДШАФТ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Конкуренты</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">06 · Конкурентный ландшафт</span>
+    <h2>Доля до 2.3% в каждой нише.<br><span class="light">Sample топ-100 похожих SKU.</span></h2>
+    <p>Adri's Tree работает в 5 нишах. Объём каждой - sample топ-100 похожих SKU (MPStats similar-items API, 30 дней). Доля клиента - от 0.08% до 2.30%. Полный анализ с 30-дневными трендами топ-конкурентов - в приложении COMPETITORS-DEEP-DIVE.md.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Ниша</th>
+          <th class="r">Sample топ-100, 30д</th>
+          <th>Топ-1 игрок</th>
+          <th class="r">Топ-1 выручка</th>
+          <th class="r">Adri 30д*</th>
+          <th class="r">Доля</th>
+          <th class="r">Тренд топ-1</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="strong">Блюдо для шашлыка</td>
+          <td class="r num">61.1M ₽</td>
+          <td>Montserrat</td>
+          <td class="r num accent">1.83M ₽</td>
+          <td class="r num">56k ₽</td>
+          <td class="r red num">0.09%</td>
+          <td class="r red">↘ -94%</td>
+        </tr>
+        <tr>
+          <td class="strong">Доски</td>
+          <td class="r num">53.4M ₽</td>
+          <td>Lolocandy</td>
+          <td class="r num accent">1.76M ₽</td>
+          <td class="r num">30k ₽</td>
+          <td class="r red num">0.06%</td>
+          <td class="r neutral">→ +5%</td>
+        </tr>
+        <tr>
+          <td class="strong">Артборды</td>
+          <td class="r num">47.3M ₽</td>
+          <td>TumiLumi</td>
+          <td class="r num accent">2.08M ₽</td>
+          <td class="r num">42k ₽</td>
+          <td class="r red num">0.09%</td>
+          <td class="r neutral">→ +1%</td>
+        </tr>
+        <tr>
+          <td class="strong">Соусники</td>
+          <td class="r num">9.0M ₽</td>
+          <td>Оригамо</td>
+          <td class="r num accent">401k ₽</td>
+          <td class="r num">15k ₽</td>
+          <td class="r red num">0.17%</td>
+          <td class="r red">↘ -92%</td>
+        </tr>
+        <tr>
+          <td class="strong">Винный столик</td>
+          <td class="r num">4.9M ₽</td>
+          <td>Tyki Tyk</td>
+          <td class="r num accent">584k ₽</td>
+          <td class="r num">37k ₽</td>
+          <td class="r accent num">0.79%</td>
+          <td class="r green">↗ +41%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="pullquote">
+      Топ-конкуренты в 2 из 5 ниш (Блюдо для шашлыка -94%, Соусники -92%) показали резкий спад за последний месяц. Артборды и Доски стабильны. Винный столик - единственная растущая ниша. Это рынок со стагнирующим спросом в высокий сезон - прогноз должен быть консервативным.
+      <span class="attr">30-дневные тренды топ-1 в каждой нише</span>
+    </div>
+
+    <p style="margin-top: 6mm; font-size: 9pt; color: #777; font-style: italic;">*Adri 30д = выручка 90д / 3 (нормализация для сравнения с 30-дневным окном MPStats). Sample топ-100 почти полностью покрывает subject (×1.0-1.2 коэффициент по проверке через % топ-1).</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">07</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 8 - ПРОГНОЗ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Прогноз</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">07 · Прогноз на 90 дней · 3 сценария</span>
+    <h2>Historical peak = 364k/мес.<br><span class="light">База для оценки сценариев.</span></h2>
+    <p>Прошлый прогноз 500k/мес не сработал. Причина: игнорировали что Q1 2026 был historical peak (364k/мес) и с тех пор идёт спад. Сейчас даём 3 сценария, привязанных к фактическому baseline. Прогноз > 1.5× historical peak (550k+) считаем нереалистичным без Q4 пика.</p>
+
+    <div class="forecast-wrap">
+      <div class="forecast-grid">
+        <div class="fc-item">
+          <div class="fc-stage">Сейчас</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar current" style="height: 35%;">192</div>
+          </div>
+          <div class="fc-value num">192 тыс.</div>
+          <div class="fc-delta">Факт · 53% от peak</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">🔴 Conservative</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 51%;">280</div>
+          </div>
+          <div class="fc-value num">280 тыс.</div>
+          <div class="fc-delta">+46% · FBO + бренд</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">🟡 Base</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 66%;">364</div>
+          </div>
+          <div class="fc-value num">364 тыс.</div>
+          <div class="fc-delta">+89% · возврат к peak</div>
+        </div>
+        <div class="fc-item">
+          <div class="fc-stage">🟢 Optimistic</div>
+          <div class="fc-bar-wrap">
+            <div class="fc-bar" style="height: 82%;">450</div>
+          </div>
+          <div class="fc-value num">450 тыс.</div>
+          <div class="fc-delta">+134% · peak + Q4</div>
+        </div>
+      </div>
+    </div>
+
+    <table class="data-table" style="margin-top: 8mm;">
+      <thead>
+        <tr>
+          <th>Сценарий</th>
+          <th>Что нужно сделать</th>
+          <th class="r">Шанс</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="strong red">🔴 Conservative · 280k/мес</td>
+          <td>Отгрузка 15 SKU на FBO + унификация бренда. Без рекламы.</td>
+          <td class="r num accent">70-80%</td>
+        </tr>
+        <tr>
+          <td class="strong">🟡 Base · 364k/мес</td>
+          <td>Conservative + РК на 3 топ-SKU (бюджет 35k/мес, 3 месяца)</td>
+          <td class="r num accent">40-50%</td>
+        </tr>
+        <tr>
+          <td class="strong green">🟢 Optimistic · 450k/мес</td>
+          <td>Base + 3-5 новых SKU в артбордах + подготовка к Q4 (ноябрь-декабрь)</td>
+          <td class="r num">20-30%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top: 6mm; font-size: 9.5pt; color: #777; font-style: italic;">Baseline: Jan-Mar 2026 = 1,092k₽ за 90д (364k/мес) - historical peak AdrisTree без рекламы. Все сценарии - возврат или превышение этого уровня. Полный baseline см. HISTORICAL-BASELINE.md.</p>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">08</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 9 - ПЛАН ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>План работы</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">08 · План работы</span>
+    <h2>Три приоритета.<br><span class="light">7 конкретных действий.</span></h2>
+
+    <div class="actions">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th style="width:8mm;"></th>
+            <th>Действие</th>
+            <th class="r">Срок</th>
+            <th class="r">Эффект</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="idx">i</td>
+            <td class="strong">Отгрузить 15 топ-SKU на FBO<span class="desc-sub">236849820, 298116240, 72366428, 236848753, 236844776 и 10 др. - 0 на FBO сейчас</span></td>
+            <td class="r">0-7 дней</td>
+            <td class="r accent num">+150 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">ii</td>
+            <td class="strong">Унифицировать бренд Adri's Tree в 39 карточках<span class="desc-sub">13 SKU написаны как «Adri's tree», критично для поиска и фильтров</span></td>
+            <td class="r">7-14 дней</td>
+            <td class="r accent num">+30 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">iii</td>
+            <td class="strong">Поднять цену на Винный столик 72366428 с 1100₽ до 1700₽<span class="desc-sub">Текущая скидка 89% - аномалия; медиана ниши 2019₽</span></td>
+            <td class="r">0-7 дней</td>
+            <td class="r accent num">+40 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">iv</td>
+            <td class="strong">Подключить подписку «Джем» для аналитики<span class="desc-sub">Откроет search-report, кластеры, позиции в поиске</span></td>
+            <td class="r">0-7 дней</td>
+            <td class="r accent num">+50 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">v</td>
+            <td class="strong">Запустить РК на топ-3 SKU (Артборд, Блюдо шашлык, Доска для мяса)<span class="desc-sub">Бюджет 35k₽/мес, поисковая + рекомендация, CPM 18-24₽</span></td>
+            <td class="r">14-30 дней</td>
+            <td class="r accent num">+180 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">vi</td>
+            <td class="strong">Распродажа C-класса -30%, снять с продажи 2 SKU<span class="desc-sub">153130305 сезон закрыт, 134230899 - 0% выкуп. Цель: разморозить 5M₽</span></td>
+            <td class="r">30-60 дней</td>
+            <td class="r accent num">+150 000 ₽</td>
+          </tr>
+          <tr>
+            <td class="idx">vii</td>
+            <td class="strong">Расширить нишу Артбордов (5-7 новых SKU)<span class="desc-sub">Sample топ-100 ниши = 47M₽, у Adri's Tree 0.27% доли. Создать вокруг флагмана 298116240 линейку 5+ SKU</span></td>
+            <td class="r">60-90 дней</td>
+            <td class="r accent num">+200 000 ₽</td>
+          </tr>
+          <tr class="total">
+            <td colspan="3">Сумма эффектов (upper bound · все пункты реализованы)</td>
+            <td class="r num">+800 000 ₽/мес</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">09</span>
+  </div>
+</div>
+
+<!-- ============ PAGE 10 - ВОПРОСЫ + ЗАКЛЮЧЕНИЕ ============ -->
+<div class="page">
+  <div class="page-head">
+    <span>Adri's Tree · Health-check</span>
+    <span>Вопросы и решение</span>
+  </div>
+
+  <div style="margin-top: 18mm;">
+    <span class="label accent">09 · Диалог с клиентом</span>
+    <h2>Три вопроса,<br><span class="light">без которых план не поедет.</span></h2>
+    <p>Главный блокер сейчас - не каталог, не конкуренты, не сезон. Это отсутствие операционных решений: что отгружать, что рекламировать, что снимать. Без ответов на эти три вопроса план останется на бумаге.</p>
+
+    <div class="questions">
+      <div class="q-item">Почему за 6 дней после прошлого аудита не отгружено ни одного SKU на FBO при 22.7 млн₽ на складе? Это логистический затык, решение собственника, или надежда на FBS?</div>
+      <div class="q-item">Готовы ли вы дать 35k₽/мес на РК для топ-3 SKU на ближайшие 3 месяца? Без этого прогноз 550k/мес не взлетит - органический трафик падает (-63% показов).</div>
+      <div class="q-item">Согласны ли вы поднять цену на Винный столик с 1100₽ до 1700₽? Текущая цена = демпинг. Маржа минимальна, для алгоритма WB - сигнал «дешёвый товар».</div>
+    </div>
+
+    <div style="margin-top: 16mm; padding-top: 8mm; border-top: 1px solid #2A2A2A;">
+      <div class="closing-mark" style="font-family: Georgia, serif; font-style: italic; color: #B8956A; font-size: 12pt;">— Что делаем на следующей неделе</div>
+      <div style="font-size: 13pt; color: #ECECEC; line-height: 1.5; margin-top: 6mm;">
+        <strong>Понедельник-вторник:</strong> создаём задачу на отгрузку 15 SKU на FBO, передаём координатору.<br>
+        <strong>Среда:</strong> готовим правки прайса по 5 SKU с демпингом, отправляем на согласование.<br>
+        <strong>Четверг:</strong> запускаем массовое обновление карточек с единым брендом.<br>
+        <strong>Пятница:</strong> согласуем бюджет РК на следующий месяц, готовим кампании к запуску.
+      </div>
+    </div>
+  </div>
+
+  <div class="page-foot">
+    <span>Proxima · Аналитика</span>
+    <span class="page-foot-num">10</span>
+  </div>
+</div>
+
+</body>
+</html>

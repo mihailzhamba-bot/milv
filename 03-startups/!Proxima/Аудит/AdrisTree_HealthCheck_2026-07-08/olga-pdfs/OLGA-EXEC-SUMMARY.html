@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adri's Tree · Exec Summary для Ольги</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #FFFFFF; color: #1A1A1A; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 9pt; line-height: 1.35; -webkit-print-color-adjust: exact; }
+  .page { width: 210mm; min-height: 297mm; padding: 10mm 14mm 8mm; }
+  .header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5pt solid #B8956A; padding-bottom: 3mm; margin-bottom: 4mm; }
+  .brand { font-weight: 700; font-size: 12pt; color: #B8956A; letter-spacing: 0.5pt; }
+  .brand .small { font-size: 8pt; color: #888; font-weight: 400; margin-left: 4pt; }
+  .meta { text-align: right; font-size: 8pt; color: #777; line-height: 1.4; }
+  h1 { font-size: 14pt; font-weight: 700; letter-spacing: -0.3pt; margin-bottom: 1mm; color: #1A1A1A; }
+  .subtitle { font-size: 9pt; color: #777; font-style: italic; margin-bottom: 3mm; }
+  h2 { font-size: 10pt; font-weight: 700; color: #B8956A; margin-top: 3mm; margin-bottom: 1.5mm; text-transform: uppercase; letter-spacing: 0.8pt; border-bottom: 0.5pt solid #EEE; padding-bottom: 0.5mm; }
+  .tldr { background: #FAF4EA; border-left: 2pt solid #B8956A; padding: 2.5mm 4mm; margin: 2mm 0 3mm; font-size: 9.5pt; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 2mm 0; }
+  .info-box { border: 0.5pt solid #E0E0E0; padding: 2mm 3mm; border-radius: 0.5mm; }
+  .info-box .lbl { font-size: 7pt; color: #777; text-transform: uppercase; letter-spacing: 0.8pt; margin-bottom: 0.5mm; }
+  .info-box .val { font-size: 9.5pt; font-weight: 700; color: #1A1A1A; }
+  .info-box .delta { font-size: 8pt; color: #B8956A; margin-top: 0.3mm; }
+  p { margin-bottom: 1.5mm; }
+  ul, ol { padding-left: 4mm; margin: 1mm 0; }
+  li { margin-bottom: 0.7mm; line-height: 1.3; }
+  .red { color: #C62828; font-weight: 600; }
+  .green { color: #2E7D32; font-weight: 600; }
+  .accent { color: #B8956A; font-weight: 600; }
+  .ask { background: #FFF8E1; border: 1pt solid #B58900; padding: 3mm 4mm; margin-top: 3mm; border-radius: 0.5mm; }
+  .ask-title { font-size: 9pt; font-weight: 700; color: #B58900; text-transform: uppercase; letter-spacing: 1.2pt; margin-bottom: 1.5mm; }
+  .ask ol { padding-left: 4mm; }
+  .ask li { margin-bottom: 0.8mm; }
+  .footer { margin-top: 4mm; padding-top: 2mm; border-top: 0.5pt solid #EEE; font-size: 7pt; color: #888; display: flex; justify-content: space-between; }
+  .num { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="brand">Proxima<span class="small">· Аналитика</span></div>
+    <div class="meta">
+      <strong>Для:</strong> Ольга И. · Owner 80%<br>
+      09.07.2026 · Внутренний документ
+    </div>
+  </div>
+
+  <h1>Adri's Tree · Решение по взятию клиента</h1>
+  <div class="subtitle">Новые собственники выкупают цех + оборудование (>1M₽). Решение: брать / не брать + pricing-модель.</div>
+
+  <div class="tldr">
+    <strong>TL;DR:</strong> Брать на <strong class="accent">Performance pricing (50k фикс + 15% от выручки свыше 200k₽/мес)</strong>. Proxima зарабатывает 600-900k₽/год (vs 1.2M при фиксе, но churn risk в 3 раза ниже). Решение Ольги нужно <strong>сегодня до 15:00</strong>.
+  </div>
+
+  <h2>Клиент и состояние</h2>
+  <div class="grid-2">
+    <div class="info-box">
+      <div class="lbl">Юрлицо · Бренд</div>
+      <div class="val">ИП Степанян Лерник А. · "Adri's Tree"</div>
+      <div class="delta">Деревянная кухонная утварь · цех + оборудование продаются</div>
+    </div>
+    <div class="info-box">
+      <div class="lbl">Каталог</div>
+      <div class="val">39 SKU · 4.6★ рейтинг · ~1700 отзывов</div>
+      <div class="delta">16 dead SKU (41% без продаж за 90д)</div>
+    </div>
+    <div class="info-box">
+      <div class="lbl">Текущая выручка (core)</div>
+      <div class="val num">184 000 ₽/мес</div>
+      <div class="delta">Без сезонных пасхальных SKU</div>
+    </div>
+    <div class="info-box">
+      <div class="lbl">Historical peak (core)</div>
+      <div class="val num">270 000 ₽/мес</div>
+      <div class="delta">Q1 2026 без пасхальных · 22.7M₽ на складах</div>
+    </div>
+  </div>
+
+  <h2>3 pricing-модели (детали в OLGA-FINANCIAL.pdf)</h2>
+  <ul>
+    <li><strong class="accent">Модель B (рекомендация):</strong> 50k фикс + 15% свыше 200k → <strong>600-900k₽/год Proxima</strong>. Справедливо для клиента и Proxima.</li>
+    <li><strong>Модель A (100k фикс):</strong> 1.2M₽/год, но клиент при марже 20% в убытке → churn risk через 2-3 мес.</li>
+    <li><strong>Модель C (15% revshare):</strong> 350-640k₽/год, клиент всегда в плюсе, но Proxima несёт весь риск.</li>
+  </ul>
+
+  <h2>Риски (5 красных флагов из аудита)</h2>
+  <ol>
+    <li><strong class="red">Маржа клиента 20%</strong> - критически низкая для WB (норма 30-40%). При фикс 100k клиент убыточен.</li>
+    <li><strong class="red">Воронка cart→order = 27%</strong> (норма 50-70%). Главный операционный рычаг.</li>
+    <li><strong class="red">16 dead SKU</strong> - заморожено 7.5M₽ в dead inventory, наследие старого владельца.</li>
+    <li><strong class="red">2 ниши в спаде:</strong> Блюдо для шашлыка топ-1 -94%, Соусники -92% за месяц.</li>
+    <li><strong class="red">Скидка 89% на Винный столик</strong> - ценовая аномалия, при поднятии цены продажи могут упасть 30-80%.</li>
+  </ol>
+
+  <h2>Аргументы ЗА (брать)</h2>
+  <ul>
+    <li>Покупатели точно выкупают бизнес (>1M₽ equipment) - у них деньги</li>
+    <li>Core peak 270k₽/мес доказан в Q1 2026 без рекламы - потолок есть</li>
+    <li>3 устойчиво растущих SKU Артбордов (112k₽/90д)</li>
+    <li>Готовая инфраструктура: 39 SKU, рейтинг 4.6+, ~1700 отзывов, цех</li>
+  </ul>
+
+  <div class="ask">
+    <div class="ask-title">⚠ Decision needed today by 15:00</div>
+    <p style="margin-bottom: 1mm;"><strong>Что нужно от Ольги:</strong></p>
+    <ol>
+      <li>ОК на <strong class="accent">Performance pricing (модель B)</strong> ИЛИ контр-предложение</li>
+      <li>Capacity check: готова ли команда взять ещё 1 клиента (сейчас 13 активных + Kristina bus factor = 1)</li>
+      <li>Подтверждение scope пакета (8 задач стандарта Proxima)</li>
+    </ol>
+    <p style="font-size: 8pt; color: #777; margin-top: 1.5mm; margin-bottom: 0;">После решения Mike готовит CLIENT-PROPOSAL-1-PAGER.pdf и отправляет клиентам завтра после обеда.</p>
+  </div>
+
+  <div class="footer">
+    <span>Источник: INTERNAL-MEMO.md + AUDIT-REPORT.md · Все цифры traceable до raw</span>
+    <span>Proxima · Конфиденциально · Для owner</span>
+  </div>
+
+</div>
+</body>
+</html>

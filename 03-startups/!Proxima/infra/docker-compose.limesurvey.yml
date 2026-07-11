@@ -1,0 +1,88 @@
+# Docker Compose — LimeSurvey для анкет команды Proxima
+#
+# Развёртывание: Ср 08.07.2026 (вместе с Vikunja, Vaultwarden, Cal.com)
+# Цель: 2 survey (PULSE-W28 анонимный, DEEP-W28 token-based) на survey.proxima.<tld>
+#
+# Источник образа: https://hub.docker.com/r/martialblog/limesurvey
+# LimeSurvey версия: 6.x (latest stable)
+# DB: MariaDB 10.11 (LTS)
+#
+# Запуск:
+#   cp .env.example .env && nano .env  # заполнить пароли
+#   docker compose -f docker-compose.limesurvey.yml up -d
+#   # дождаться инициализации (~60 сек), проверить:
+#   curl -I https://survey.proxima.<tld>
+#   # открыть https://survey.proxima.<tld>/admin и залогиниться
+
+services:
+  limesurvey:
+    image: martialblog/limesurvey:latest
+    container_name: proxima-limesurvey
+    restart: unless-stopped
+    depends_on:
+      limesurvey-db:
+        condition: service_healthy
+    environment:
+      - DB_TYPE=mysql
+      - DB_HOST=limesurvey-db
+      - DB_PORT=3306
+      - DB_NAME=limesurvey
+      - DB_USER=limesurvey
+      - DB_PASSWORD=${LIMESURVEY_DB_PASSWORD}
+      - ADMIN_USER=${LIMESURVEY_ADMIN_USER}
+      - ADMIN_PASSWORD=${LIMESURVEY_ADMIN_PASSWORD}
+      - ADMIN_NAME=Mike
+      - ADMIN_EMAIL=${LIMESURVEY_ADMIN_EMAIL}
+      - BASE_URL=https://survey.proxima.${PROXIMA_DOMAIN}
+      - PUBLIC_URL=https://survey.proxima.${PROXIMA_DOMAIN}
+      - SHOW_SQL_ERRORS=off
+      - FORCE_HTTPS=on
+    volumes:
+      - ./limesurvey/upload:/var/www/html/upload
+      - ./limesurvey/config:/var/www/html/application/config
+      - ./limesurvey/plugins:/var/www/html/plugins
+    networks:
+      - proxima-net
+      - web
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.limesurvey.rule=Host(`survey.proxima.${PROXIMA_DOMAIN}`)
+      - traefik.http.routers.limesurvey.entrypoints=websecure
+      - traefik.http.routers.limesurvey.tls.certresolver=letsencrypt
+      - traefik.http.routers.limesurvey.tls=true
+      - traefik.http.services.limesurvey.loadbalancer.server.port=8080
+      - traefik.docker.network=web
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  limesurvey-db:
+    image: mariadb:10.11
+    container_name: proxima-limesurvey-db
+    restart: unless-stopped
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MARIADB_ROOT_PASSWORD}
+      - MYSQL_DATABASE=limesurvey
+      - MYSQL_USER=limesurvey
+      - MYSQL_PASSWORD=${LIMESURVEY_DB_PASSWORD}
+    volumes:
+      - ./limesurvey-db:/var/lib/mysql
+    networks:
+      - proxima-net
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 20s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+networks:
+  proxima-net:
+    external: true
+    name: proxima-net
+  web:
+    external: true
+    name: web

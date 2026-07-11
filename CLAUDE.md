@@ -19,7 +19,6 @@
 |------|--------------|
 | `CLOUD.md` | Перед любой задачей |
 | `00-sh/decisions.md` | Перед стратегическими решениями |
-| `03-startups/agentic-sell/` | Перед работой над AgenticSell |
 
 ---
 
@@ -29,7 +28,7 @@
 00-sh/          → Стратегия, OKR, решения
 01-life/        → Здоровье, финансы, отношения
 02-learning/    → Обучение, R&D, inbox из Downloads/
-03-startups/    → AgenticSell, идеи, playbooks
+03-startups/    → Стартапы, идеи, playbooks
 04-ai-business/ → Агенты, скиллы, workflows
 ```
 
@@ -59,9 +58,8 @@
 
 ## Текущие приоритеты
 
-1. **AgenticSell MVP** — валидация, pre-sales, manual MVP
-2. **Personal OS** — заполнение структуры контентом
-3. **Обучение** — AI, startup, product навыки
+1. **Personal OS** — заполнение структуры контентом
+2. **Обучение** — AI, startup, product навыки
 
 ---
 

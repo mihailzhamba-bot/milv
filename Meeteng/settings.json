@@ -1,0 +1,35 @@
+{
+  "ai": {
+    "current_llm_model": "deepseek/deepseek-v3.1-terminus",
+    "current_llm_provider": "openrouter",
+    "current_stt_model": "soniqo-parakeet-batch",
+    "current_stt_provider": "hyprnote",
+    "llm": {
+      "openrouter": {
+        "api_key": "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",
+        "base_url": "https://openrouter.ai/api/v1"
+      }
+    },
+    "stt": {
+      "deepgram": {
+        "api_key": "370ac4ac5d4bbe7ade1910ddeb247ae8b12cc9f6",
+        "base_url": "https://api.deepgram.com/v1"
+      }
+    }
+  },
+  "general": {
+    "audio_retention": "oneMonth"
+  },
+  "language": {
+    "ai_language": "ru-RU",
+    "spoken_languages": []
+  },
+  "notification": {},
+  "personalization": {
+    "dictionary_terms": [
+      "Майк",
+      "Миша",
+      "Михаил"
+    ]
+  }
+}

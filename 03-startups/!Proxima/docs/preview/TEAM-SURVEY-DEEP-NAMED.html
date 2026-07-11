@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep W28 — Именная анкета менеджера Proxima</title>
+<style>
+  :root {
+    --accent: #2D7D5A;
+    --accent-dark: #246548;
+    --accent-light: #E8F3EE;
+    --bg: #F7F8F9;
+    --card: #FFFFFF;
+    --text: #1F2937;
+    --text-muted: #6B7280;
+    --border: #E5E7EB;
+    --warning: #DC2626;
+    --warning-bg: #FEF2F2;
+    --info: #2563EB;
+    --info-bg: #EFF6FF;
+    --info-yellow-bg: #FEF3C7;
+    --info-yellow-text: #92400E;
+    --info-yellow-border: #FCD34D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 100px;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+  .top-sticky {
+    position: sticky; top: 0; z-index: 90;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+  }
+  .preview-banner {
+    background: var(--info-yellow-bg); color: var(--info-yellow-text);
+    padding: 6px 16px; text-align: center;
+    font-size: 12px; font-weight: 500;
+    border-bottom: 1px solid var(--info-yellow-border);
+  }
+  .progress-row { padding: 10px 0; }
+  .progress-bar-bg {
+    height: 5px; background: var(--border); border-radius: 3px; overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%; background: var(--accent); border-radius: 3px;
+    transition: width 0.3s ease; width: 0%;
+  }
+  .progress-label {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px; color: var(--text-muted); margin-top: 6px;
+  }
+  .save-indicator {
+    display: inline-flex; align-items: center; gap: 4px;
+    color: var(--accent-dark); font-weight: 500;
+  }
+  .save-indicator.saving { color: var(--text-muted); }
+
+  .hero { padding: 24px 0 16px; }
+  .hero h1 {
+    font-size: 24px; font-weight: 700; letter-spacing: -0.01em;
+    color: var(--text); margin-bottom: 6px;
+  }
+  .hero .subtitle { color: var(--text-muted); font-size: 14px; margin-bottom: 12px; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--text-muted); }
+
+  .callout {
+    background: var(--accent-light); border-left: 3px solid var(--accent);
+    padding: 10px 14px; border-radius: 4px; margin: 12px 0;
+    font-size: 13px;
+  }
+  .callout strong { color: var(--accent-dark); }
+  .callout-info { background: var(--info-bg); border-left-color: var(--info); }
+  .callout-info strong { color: var(--info); }
+  .callout-info code { background: rgba(255,255,255,0.6); padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+
+  .restore-banner {
+    background: var(--info-yellow-bg); border: 1px solid var(--info-yellow-border);
+    border-radius: 6px; padding: 12px 14px; margin: 16px 0;
+    color: var(--info-yellow-text);
+  }
+  .restore-banner .title { font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+  .restore-banner .body { font-size: 13px; margin-bottom: 10px; }
+  .restore-banner .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    padding: 7px 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card);
+    font-size: 13px; font-weight: 500; color: var(--text);
+  }
+  .btn-primary { background: var(--accent); color: white; border-color: var(--accent); }
+
+  .step { display: none; animation: fadeIn 0.3s ease; }
+  .step.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .block-header {
+    margin: 8px 0 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--accent);
+  }
+  .block-header .block-num {
+    display: inline-block; background: var(--accent); color: white;
+    padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.04em; margin-bottom: 8px;
+  }
+  .block-header h2 { font-size: 20px; font-weight: 700; }
+  .block-header p { color: var(--text-muted); font-size: 13px; margin-top: 4px; }
+
+  .question {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+  }
+  .question.error { border-color: var(--warning); background: var(--warning-bg); }
+  .question-required { color: var(--warning); margin-left: 4px; }
+  .question-title {
+    font-size: 16px; font-weight: 600; margin-bottom: 8px;
+    display: flex; align-items: flex-start; gap: 8px;
+  }
+  .q-num {
+    color: var(--accent); font-weight: 700; font-size: 13px;
+    background: var(--accent-light); padding: 2px 8px; border-radius: 4px;
+    flex-shrink: 0;
+  }
+  .question-context { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+  .question-example {
+    background: var(--bg); border-left: 3px solid var(--text-muted);
+    padding: 8px 12px; border-radius: 4px;
+    font-size: 12px; color: var(--text-muted); margin: 6px 0;
+    font-family: "SF Mono", Consolas, Monaco, monospace;
+    white-space: pre-wrap;
+  }
+
+  .options { display: flex; flex-direction: column; gap: 6px; }
+  .option {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 10px 12px; border: 1px solid var(--border);
+    border-radius: 6px; cursor: pointer; transition: all 0.15s;
+    font-size: 14px;
+  }
+  .option:hover { background: var(--accent-light); border-color: var(--accent); }
+  .option input[type="radio"], .option input[type="checkbox"] {
+    margin-top: 3px; accent-color: var(--accent); width: 18px; height: 18px; flex-shrink: 0;
+  }
+  .option:has(input:checked) {
+    background: var(--accent-light); border-color: var(--accent);
+  }
+  .option-text-input {
+    margin-left: 8px; flex: 1;
+    border: none; border-bottom: 1px dashed var(--text-muted);
+    background: transparent; font-size: 14px; padding: 2px 4px;
+    color: var(--text); outline: none;
+  }
+  .option-text-input:focus { border-bottom-color: var(--accent); }
+  .option-with-def { display: block; }
+  .option-with-def span { display: block; }
+  .option-with-def strong { color: var(--text); }
+
+  .likert-5 {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 10px 0;
+  }
+  .likert-btn {
+    padding: 12px 0; text-align: center;
+    border: 1px solid var(--border); background: var(--card);
+    border-radius: 6px; cursor: pointer; font-weight: 600;
+    transition: all 0.15s; font-size: 14px; color: var(--text);
+  }
+  .likert-btn:hover { border-color: var(--accent); background: var(--accent-light); }
+  .likert-btn.active {
+    background: var(--accent); color: white; border-color: var(--accent);
+  }
+
+  .textarea-wrapper { margin-top: 10px; }
+  textarea {
+    width: 100%; min-height: 80px; padding: 10px 12px;
+    border: 1px solid var(--border); border-radius: 6px;
+    font-family: inherit; font-size: 14px; line-height: 1.5;
+    resize: vertical; color: var(--text); background: var(--card);
+  }
+  textarea.large { min-height: 140px; }
+  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-light); }
+  .char-counter { text-align: right; font-size: 11px; color: var(--text-muted); margin-top: 3px; }
+  .char-counter.over { color: var(--warning); font-weight: 600; }
+
+  .two-col {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px;
+  }
+  .two-col label {
+    display: block; font-size: 12px; font-weight: 600;
+    color: var(--accent-dark); margin-bottom: 4px;
+  }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
+
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+    padding: 12px 0; z-index: 95;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+  }
+  .bottom-nav-inner {
+    max-width: 720px; margin: 0 auto; padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .nav-btn {
+    padding: 11px 22px; border-radius: 8px;
+    font-size: 14px; font-weight: 600; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card);
+    color: var(--text); transition: all 0.15s;
+    min-width: 110px;
+  }
+  .nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .nav-btn-next { background: var(--accent); color: white; border-color: var(--accent); }
+  .nav-btn-next:hover:not(:disabled) { background: var(--accent-dark); }
+  .nav-btn-back:hover:not(:disabled) { background: var(--bg); }
+  .nav-step-info { font-size: 13px; color: var(--text-muted); text-align: center; flex: 1; }
+  .nav-step-info strong { color: var(--text); font-weight: 600; }
+
+  .flash-toast {
+    position: fixed; top: 80px; left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    background: var(--accent); color: white;
+    padding: 10px 20px; border-radius: 8px;
+    font-size: 14px; font-weight: 600;
+    box-shadow: 0 4px 12px rgba(45, 125, 90, 0.35);
+    opacity: 0; pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 200;
+    white-space: nowrap;
+  }
+  .flash-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .faq {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 16px; margin: 16px 0;
+  }
+  .faq h3 { font-size: 16px; margin-bottom: 10px; }
+  .faq-item { margin-bottom: 10px; }
+  .faq-q { font-weight: 600; font-size: 13px; margin-bottom: 3px; }
+  .faq-a { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+  .thank-you { text-align: center; padding: 60px 20px; }
+  .thank-you h2 { font-size: 28px; color: var(--accent-dark); margin-bottom: 12px; }
+  .thank-you p { color: var(--text-muted); font-size: 15px; max-width: 480px; margin: 0 auto 24px; }
+  .thank-you .icon { font-size: 48px; margin-bottom: 16px; }
+
+  @media (max-width: 600px) {
+    .container { padding: 0 14px; }
+    .hero h1 { font-size: 20px; }
+    .question { padding: 16px; }
+    .nav-btn { min-width: 90px; padding: 10px 16px; font-size: 13px; }
+    body { padding-bottom: 90px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-sticky">
+  <div class="preview-banner">
+    ⚡ Превью. Ответы сохраняются локально в браузере (видны только тебе и Майку).
+  </div>
+  <div class="container progress-row">
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-label">
+      <span id="progressBlock">Блок A · Процессы</span>
+      <span class="save-indicator" id="saveIndicator">Сохраняется…</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <header class="hero">
+    <h1>Deep W28 — Процессы + Грейд + Vikunja + Cal.com</h1>
+    <p class="subtitle">Именная анкета. Мы реформируем команду и мне нужен твой профиль.</p>
+
+    <div class="meta-row">
+      <span>⏱ 30-40 минут</span>
+      <span>📅 Дедлайн: Вт 14.07, 23:59</span>
+      <span>🔒 Видит только Майк</span>
+      <span>👥 10 человек</span>
+    </div>
+
+    <div class="callout callout-info">
+      <strong>Твоя персональная ссылка:</strong> <code>survey.prxm.ru/agenstvo/deep-w28?token=DEMO_TOKEN</code><br>
+      <span style="font-size: 12px;">В рабочей версии — твой уникальный токен. Майк видит кто заполнил (по токену), но ответы в БД привязаны только к токену. IP, email НЕ пишутся.</span>
+    </div>
+
+    <div class="callout">
+      <strong>Конфиденциальность.</strong> Доступ к админке только у Майка. Кристина и Ольга не видят ни токены, ни ответы. Цитаты — только с твоего согласия (вопрос X3).
+    </div>
+
+    <div class="callout">
+      <strong>Автосохранение.</strong> Ответы сохраняются в этом браузере после каждого блока. Можешь закрыть вкладку и вернуться — продолжишь с того же места.
+    </div>
+  </header>
+
+  <div id="restoreBannerContainer"></div>
+
+  <form id="surveyForm" onsubmit="return fakeSubmit(event)">
+
+    <!-- ============ ШАГ 1: БЛОК A ============ -->
+    <section class="step active" data-step="1" data-block="A">
+      <div class="block-header">
+        <span class="block-num">БЛОК A · ШАГ 1 ИЗ 5 · 10 МИН</span>
+        <h2>Процессы ведения клиента</h2>
+        <p>Как ты ведёшь клиентов от онбординга до регулярной работы.</p>
+      </div>
+
+      <div class="question" data-q="A1">
+        <div class="question-title">
+          <span class="q-num">A1</span>
+          <span>Твой текущий портфель клиентов<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Перечисли всех клиентов, которых ты ведёшь прямо сейчас. Для каждого — площадки.</div>
+        <div class="question-example">Пример:
+1. ИП Амирова — WB, Ozon, ЯМ (3 площадки)
+2. ООО Галактика — WB, Ozon (2 площадки)
+3. ИП Панов — WB (1 площадка)</div>
+        <textarea name="A1" class="large" placeholder="1. Имя клиента — площадки...&#10;2. ...&#10;3. ..." required></textarea>
+      </div>
+
+      <div class="question" data-q="A2">
+        <div class="question-title">
+          <span class="q-num">A2</span>
+          <span>Твой онбординг нового клиента — список шагов<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Как выглядит твой процесс от первого созвона с новым клиентом до регулярного ведения.</div>
+        <div class="question-example">Пример:
+1. Созвон знакомство 30 мин — кто мы, кто клиент, ожидания
+2. Запрос доступов к кабинету + 1С
+3. Аудит кабинета за 90 дней (MPStats + Excel)
+4. Согласование KPI на 3 мес
+5. Старт регулярной работы</div>
+        <textarea name="A2" class="large" placeholder="1. ...&#10;2. ...&#10;3. ..." required></textarea>
+      </div>
+
+      <div class="question" data-q="A3">
+        <div class="question-title">
+          <span class="q-num">A3</span>
+          <span>Где зафиксирован твой процесс онбординга<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="A3" value="head"><span>В моей голове — нигде не записан</span></label>
+          <label class="option"><input type="radio" name="A3" value="yougile"><span>В YouGile / Google Doc — могу дать ссылку</span></label>
+          <label class="option"><input type="radio" name="A3" value="notion"><span>В Notion / другом knowledge base</span></label>
+          <label class="option"><input type="radio" name="A3" value="kristina"><span>У Кристины / Ольги</span></label>
+          <label class="option"><input type="radio" name="A3" value="none"><span>Нигде — я делаю это каждый раз по-разному</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="A4">
+        <div class="question-title">
+          <span class="q-num">A4</span>
+          <span>Какую отчётность ты делаешь клиенту<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Опиши — формат, периодичность, что внутри.</div>
+        <div class="question-example">Пример:
+- Еженедельный отчёт по понедельникам в TB (текстом, 5 пунктов)
+- Ежемесячный P&L в Google Sheets (выручка, комиссии, прибыль по артикулам)
+- Ежеквартальный стратегический отчёт (PDF, 10 страниц)</div>
+        <textarea name="A4" class="large" placeholder="Формат + периодичность + что внутри..." required></textarea>
+      </div>
+
+      <div class="question" data-q="A5">
+        <div class="question-title">
+          <span class="q-num">A5</span>
+          <span>Что у тебя работает хорошо в процессе ведения<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Топ-3 конкретных вещи, которые ты считаешь своими сильными сторонами.</div>
+        <textarea name="A5" class="large" maxlength="600" placeholder="1. ...&#10;2. ...&#10;3. ..." required></textarea>
+        <div class="char-counter"><span>0</span>/600</div>
+      </div>
+
+      <div class="question" data-q="A6">
+        <div class="question-title">
+          <span class="q-num">A6</span>
+          <span>Что рвётся / не успеваешь<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Топ-3 конкретных вещи, которые ты не успеваешь делать или которые регулярно рвутся. Честно.</div>
+        <textarea name="A6" class="large" maxlength="600" placeholder="1. ...&#10;2. ...&#10;3. ..." required></textarea>
+        <div class="char-counter"><span>0</span>/600</div>
+      </div>
+
+      <div class="question" data-q="A7">
+        <div class="question-title">
+          <span class="q-num">A7</span>
+          <span>Как ты передаёшь задачи ассистенту или другому менеджеру<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="A7" value="tb_voice"><span>Telegram-чат голосом</span></label>
+          <label class="option"><input type="radio" name="A7" value="tb_text"><span>Telegram-чат текстом</span></label>
+          <label class="option"><input type="radio" name="A7" value="yougile"><span>YouGile / Google Sheets</span></label>
+          <label class="option"><input type="radio" name="A7" value="kristina"><span>Через Кристину</span></label>
+          <label class="option"><input type="radio" name="A7" value="none"><span>У меня нет ассистента / не передаю задачи</span></label>
+          <label class="option"><input type="radio" name="A7" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="A8">
+        <div class="question-title">
+          <span class="q-num">A8</span>
+          <span>Если бы ты строил(а) процесс ведения с нуля — что бы добавил(а)</span>
+        </div>
+        <div class="question-context">Гипотетический вопрос. Что должно быть в идеальном процессе ведения клиента.</div>
+        <textarea name="A8" class="large" maxlength="600" placeholder="В идеальном мире..."></textarea>
+        <div class="char-counter"><span>0</span>/600</div>
+      </div>
+    </section>
+
+    <!-- ============ ШАГ 2: БЛОК C ============ -->
+    <section class="step" data-step="2" data-block="C">
+      <div class="block-header">
+        <span class="block-num">БЛОК C · ШАГ 2 ИЗ 5 · 7 МИН</span>
+        <h2>Грейд / потенциал</h2>
+        <p>Само-оценка уровня, сильные зоны, готовность расти.</p>
+      </div>
+
+      <div class="question" data-q="C1">
+        <div class="question-title">
+          <span class="q-num">C1</span>
+          <span>Само-оценка уровня<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option option-with-def"><input type="radio" name="C1" value="junior"><span><strong>Junior</strong> — веду 1-2 клиента под присмотром, основные процессы ещё освоиваю</span></label>
+          <label class="option option-with-def"><input type="radio" name="C1" value="middle"><span><strong>Middle</strong> — веду 2-3 клиента самостоятельно, знаю процессы end-to-end</span></label>
+          <label class="option option-with-def"><input type="radio" name="C1" value="senior"><span><strong>Senior</strong> — веду 3+ клиентов на нескольких площадках, обучаю других, беру сложные кейсы</span></label>
+          <label class="option option-with-def"><input type="radio" name="C1" value="head"><span><strong>Head</strong> — готов(а) руководить командой менеджеров, отвечать за результат агентства</span></label>
+        </div>
+        <div class="textarea-wrapper">
+          <div class="question-context">Почему выбрал(а) именно этот уровень — конкретные доказательства (опционально)</div>
+          <textarea name="C1_context" maxlength="280" placeholder="Например: веду 3 клиента, всё делаю сама, без фоллоу-апа от Кристины..."></textarea>
+          <div class="char-counter"><span>0</span>/280</div>
+        </div>
+      </div>
+
+      <div class="question" data-q="C2">
+        <div class="question-title">
+          <span class="q-num">C2</span>
+          <span>В какой зоне ты сильнее всего (отметь топ-3)</span>
+        </div>
+        <div class="options" data-max="3">
+          <label class="option"><input type="checkbox" name="C2" value="ads"><span>Реклама (РК WB/Ozon, ДРР, ставки, биддинг)</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="seo"><span>SEO (поиск, ключи, карточки, ранжирование)</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="analytics"><span>Аналитика (MPStats, P&L, ABC-анализ, отчётность)</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="content"><span>Контент (описания, фото, rich, инфографика)</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="client"><span>Коммуникация с клиентом</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="crisis"><span>Кризис-менеджмент</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="strategy"><span>Стратегия (план на 3-6-12 мес, запуск новых SKU)</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="onboarding"><span>Онбординг новых клиентов</span></label>
+          <label class="option"><input type="checkbox" name="C2" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="C3">
+        <div class="question-title">
+          <span class="q-num">C3</span>
+          <span>Где тебе тяжело (отметь топ-2)</span>
+        </div>
+        <div class="options" data-max="2">
+          <label class="option"><input type="checkbox" name="C3" value="ads"><span>Реклама</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="seo"><span>SEO</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="analytics"><span>Аналитика</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="content"><span>Контент</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="client"><span>Коммуникация с клиентом</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="crisis"><span>Кризис-менеджмент</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="strategy"><span>Стратегия</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="onboarding"><span>Онбординг новых клиентов</span></label>
+          <label class="option"><input type="checkbox" name="C3" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+        <div class="textarea-wrapper">
+          <div class="question-context">Что тебе мешает развиваться в этих зонах? (опционально)</div>
+          <textarea name="C3_context" maxlength="280" placeholder="Например: нет времени, нет ментора, нет доступа к..."></textarea>
+          <div class="char-counter"><span>0</span>/280</div>
+        </div>
+      </div>
+
+      <div class="question" data-q="C4">
+        <div class="question-title">
+          <span class="q-num">C4</span>
+          <span>Готов(а) ли ты взять на себя управление другим менеджером или ассистентом<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="C4" value="yes_now"><span>Да, готов(а) прямо сейчас</span></label>
+          <label class="option"><input type="radio" name="C4" value="yes_3_6"><span>Да, через 3-6 месяцев подготовки</span></label>
+          <label class="option"><input type="radio" name="C4" value="conditional"><span>Только при условиях → каких именно: <input type="text" class="option-text-input" placeholder=""></span></label>
+          <label class="option"><input type="radio" name="C4" value="no"><span>Нет, хочу оставаться в индивидуальной роли (эксперт)</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="C5">
+        <div class="question-title">
+          <span class="q-num">C5</span>
+          <span>Готов(а) ли ты пройти аттестацию на следующий грейд в течение 3 мес<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="C5" value="yes"><span>Да, готов(а)</span></label>
+          <label class="option"><input type="radio" name="C5" value="yes_but"><span>Да, но нужно → что именно: <input type="text" class="option-text-input" placeholder="обучение, ментор, время, доступы"></span></label>
+          <label class="option"><input type="radio" name="C5" value="no"><span>Нет, я не хочу расти в грейде — меня устраивает текущий уровень</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="C6">
+        <div class="question-title">
+          <span class="q-num">C6</span>
+          <span>Что удерживает тебя в Proxima прямо сейчас (отметь топ-3)<span class="question-required">*</span></span>
+        </div>
+        <div class="options" data-max="3">
+          <label class="option"><input type="checkbox" name="C6" value="money"><span>Деньги (оклад + бонус)</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="team"><span>Команда / отношения с людьми</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="clients"><span>Клиенты — не хочу их бросать</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="remote"><span>Remote / гибкий график</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="learning"><span>Обучение / рост</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="stability"><span>Стабильность</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="trust"><span>Доверие к Ольге / Кристине</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="no_options"><span>Сложно найти другую работу</span></label>
+          <label class="option"><input type="checkbox" name="C6" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ШАГ 3: БЛОК D — VIKUNJA ============ -->
+    <section class="step" data-step="3" data-block="D">
+      <div class="block-header">
+        <span class="block-num">БЛОК D · ШАГ 3 ИЗ 5 · 5 МИН</span>
+        <h2>Готовность к Vikunja</h2>
+        <p>Таск-трекер. Разворачивается 8 июля. С 1 сентября — основной инструмент.</p>
+      </div>
+
+      <div class="callout">
+        <strong>Контекст:</strong> Vikunja разворачивается на сервере Proxima 8 июля. С 1 сентября — твой основной таск-трекер. Все задачи клиентов, ассистентов, команды — там. Telegram-чат перестаёт быть таск-трекером.
+      </div>
+
+      <div class="question" data-q="D1">
+        <div class="question-title">
+          <span class="q-num">D1</span>
+          <span>Какой таск-трекер ты используешь сейчас</span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="checkbox" name="D1" value="trello"><span>Trello</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="asana"><span>Asana</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="notion"><span>Notion</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="yougile"><span>YouGile (то что сейчас в Proxima)</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="plane"><span>Plane</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="jira"><span>Jira</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="none"><span>Никакой — работаю в Sheets / TB / голове</span></label>
+          <label class="option"><input type="checkbox" name="D1" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="D2">
+        <div class="question-title">
+          <span class="q-num">D2</span>
+          <span>Опыт работы с kanban-досками<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">1 (не знаю что это) ··· 3 (пользовался, но редко) ··· 5 (мой основной инструмент)</div>
+        <div class="likert-5" role="radiogroup">
+          <button type="button" class="likert-btn" data-name="D2" data-value="1">1</button>
+          <button type="button" class="likert-btn" data-name="D2" data-value="2">2</button>
+          <button type="button" class="likert-btn" data-name="D2" data-value="3">3</button>
+          <button type="button" class="likert-btn" data-name="D2" data-value="4">4</button>
+          <button type="button" class="likert-btn" data-name="D2" data-value="5">5</button>
+        </div>
+        <input type="hidden" name="D2" required>
+      </div>
+
+      <div class="question" data-q="D3">
+        <div class="question-title">
+          <span class="q-num">D3</span>
+          <span>Что для тебя должно быть в идеальном таск-трекере (отметь топ-3)</span>
+        </div>
+        <div class="options" data-max="3">
+          <label class="option"><input type="checkbox" name="D3" value="kanban"><span>Kanban-доска (To do / In progress / Done)</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="deadlines"><span>Сроки (дедлайны с напоминаниями)</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="reminders"><span>Напоминания (push, email, TB)</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="attachments"><span>Вложения (файлы, скриншоты)</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="comments"><span>Комментарии внутри карточки</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="mobile"><span>Мобильное приложение</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="tb_integration"><span>Интеграция с Telegram</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="gcal_integration"><span>Интеграция с Google Calendar</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="multiple"><span>Назначение нескольких исполнителей</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="subtasks"><span>Подзадачи (checklist внутри карточки)</span></label>
+          <label class="option"><input type="checkbox" name="D3" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="D4">
+        <div class="question-title">
+          <span class="q-num">D4</span>
+          <span>Что бесит в таск-трекерах, которые ты использовал раньше</span>
+        </div>
+        <textarea name="D4" maxlength="280" placeholder="Например: перегруженный UI, медленно грузится, нет русского..."></textarea>
+        <div class="char-counter"><span>0</span>/280</div>
+        <label class="option" style="margin-top: 10px;"><input type="checkbox" name="D4_na" value="na"><span>Не использовал(а) таск-трекеры</span></label>
+      </div>
+
+      <div class="question" data-q="D5">
+        <div class="question-title">
+          <span class="q-num">D5</span>
+          <span>Vikunja — главная надежда и главный страх</span>
+        </div>
+        <div class="question-context">Vikunja будет твоим основным инструментом с 1 сентября.</div>
+        <div class="two-col">
+          <div>
+            <label>👑 Главная надежда</label>
+            <textarea name="D5_hope" maxlength="280" placeholder="Например: наконец-то вижу все задачи в одном месте"></textarea>
+            <div class="char-counter"><span>0</span>/280</div>
+          </div>
+          <div>
+            <label>😱 Главный страх</label>
+            <textarea name="D5_fear" maxlength="280" placeholder="Например: ещё один инструмент, в который никто не заходит"></textarea>
+            <div class="char-counter"><span>0</span>/280</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ШАГ 4: БЛОК E — CAL.COM ============ -->
+    <section class="step" data-step="4" data-block="E">
+      <div class="block-header">
+        <span class="block-num">БЛОК E · ШАГ 4 ИЗ 5 · 5 МИН</span>
+        <h2>Готовность к Cal.com</h2>
+        <p>Планирование созвонов. Разворачивается 8 июля. С 1 сентября — единый способ.</p>
+      </div>
+
+      <div class="callout">
+        <strong>Контекст:</strong> Cal.com разворачивается 8 июля. С 1 сентября — единый способ назначения созвонов. Клиент открывает твою публичную ссылку <code>cal.prxm.ru/your-name</code>, видит слоты, бронирует. Больше не «напиши мне в TB когда тебе удобно».
+      </div>
+
+      <div class="question" data-q="E1">
+        <div class="question-title">
+          <span class="q-num">E1</span>
+          <span>Сколько созвонов с клиентами у тебя в неделю<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="E1" value="0-2"><span>0-2</span></label>
+          <label class="option"><input type="radio" name="E1" value="3-5"><span>3-5</span></label>
+          <label class="option"><input type="radio" name="E1" value="6-10"><span>6-10</span></label>
+          <label class="option"><input type="radio" name="E1" value="10+"><span>10+</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="E2">
+        <div class="question-title">
+          <span class="q-num">E2</span>
+          <span>Как ты сейчас договариваешься о времени созвона<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="E2" value="tb_voice"><span>Telegram-чат голосом</span></label>
+          <label class="option"><input type="radio" name="E2" value="tb_text"><span>Telegram-чат текстом</span></label>
+          <label class="option"><input type="radio" name="E2" value="gcal"><span>Google Calendar (приглашение)</span></label>
+          <label class="option"><input type="radio" name="E2" value="kristina"><span>Через Кристину</span></label>
+          <label class="option"><input type="radio" name="E2" value="client_proposes"><span>Клиент сам предлагает время, я подтверждаю</span></label>
+          <label class="option"><input type="radio" name="E2" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="E3">
+        <div class="question-title">
+          <span class="q-num">E3</span>
+          <span>Бывало ли что клиент долго не отвечает по времени созвона<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="E3" value="never"><span>Никогда</span></label>
+          <label class="option"><input type="radio" name="E3" value="sometimes"><span>Иногда (раз в месяц)</span></label>
+          <label class="option"><input type="radio" name="E3" value="often"><span>Часто (раз в неделю)</span></label>
+          <label class="option"><input type="radio" name="E3" value="regular"><span>Это регулярная проблема — неделями договариваемся</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="E4">
+        <div class="question-title">
+          <span class="q-num">E4</span>
+          <span>Что для тебя в Cal.com — главная фича (отметь топ-2)</span>
+        </div>
+        <div class="options" data-max="2">
+          <label class="option"><input type="checkbox" name="E4" value="public_link"><span>Публичная ссылка на слоты</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="gcal"><span>Интеграция с Google Calendar</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="reminders"><span>Автоматические напоминания клиенту</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="reschedule"><span>Отмена / перенос без переписки</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="tz"><span>Часовые пояса автоматически</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="landing"><span>Лендинг с инфо обо мне</span></label>
+          <label class="option"><input type="checkbox" name="E4" value="other"><span>Другое: <input type="text" class="option-text-input" placeholder=""></span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="E5">
+        <div class="question-title">
+          <span class="q-num">E5</span>
+          <span>Cal.com — главная надежда и главный страх</span>
+        </div>
+        <div class="two-col">
+          <div>
+            <label>👑 Главная надежда</label>
+            <textarea name="E5_hope" maxlength="280" placeholder="Например: клиенты сами бронируют, я не трачу часы на переписку"></textarea>
+            <div class="char-counter"><span>0</span>/280</div>
+          </div>
+          <div>
+            <label>😱 Главный страх</label>
+            <textarea name="E5_fear" maxlength="280" placeholder="Например: клиенты не любят бронировать через формы"></textarea>
+            <div class="char-counter"><span>0</span>/280</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ШАГ 5: ФИНАЛ X ============ -->
+    <section class="step" data-step="5" data-block="X">
+      <div class="block-header">
+        <span class="block-num">ФИНАЛ · ШАГ 5 ИЗ 5 · 3 МИН</span>
+        <h2>Обратная связь и согласие</h2>
+        <p>Без этих полей анкета не отправится.</p>
+      </div>
+
+      <div class="callout" style="background: #E8F3EE; border-left-color: var(--accent);">
+        <strong style="color: var(--accent-dark);">✓ Все блоки сохранены.</strong> Заполни финал и отправь.
+      </div>
+
+      <div class="question" data-q="X1">
+        <div class="question-title">
+          <span class="q-num">X1</span>
+          <span>Что бы ты изменил(а) в агентстве, если бы мог(ла) — одну вещь<span class="question-required">*</span></span>
+        </div>
+        <textarea name="X1" maxlength="280" placeholder="Формат tweet — выбери самое важное" required></textarea>
+        <div class="char-counter"><span>0</span>/280</div>
+      </div>
+
+      <div class="question" data-q="X2">
+        <div class="question-title">
+          <span class="q-num">X2</span>
+          <span>Что Майк должен знать про тебя, твою работу, твоих клиентов — чего нет в опросе</span>
+        </div>
+        <textarea name="X2" class="large" placeholder="Что угодно, что ты хочешь чтобы Майк знал..."></textarea>
+      </div>
+
+      <div class="question" data-q="X3">
+        <div class="question-title">
+          <span class="q-num">X3</span>
+          <span>Согласие на цитирование<span class="question-required">*</span></span>
+        </div>
+        <div class="question-context">Майк хочет использовать твои ответы в обсуждениях с Кристиной / Ольгой. Цитаты — с пометкой «по словам [имя]» или анонимно.</div>
+        <div class="options">
+          <label class="option"><input type="radio" name="X3" value="named"><span>Да, можно цитировать с моим именем</span></label>
+          <label class="option"><input type="radio" name="X3" value="anon"><span>Да, можно цитировать анонимно (без моего имени)</span></label>
+          <label class="option"><input type="radio" name="X3" value="no"><span>Нет, только агрегированные числа, без цитат</span></label>
+        </div>
+      </div>
+
+      <div class="question" data-q="X4">
+        <div class="question-title">
+          <span class="q-num">X4</span>
+          <span>Хочешь ли ты 1:1 с Майком в первые 2 недели<span class="question-required">*</span></span>
+        </div>
+        <div class="options">
+          <label class="option"><input type="radio" name="X4" value="yes_topic"><span>Да, у меня есть что обсудить лично</span></label>
+          <label class="option"><input type="radio" name="X4" value="yes_meet"><span>Да, но без повода — просто познакомиться</span></label>
+          <label class="option"><input type="radio" name="X4" value="no"><span>Нет, пока обойдёмся</span></label>
+        </div>
+      </div>
+
+      <div class="faq">
+        <h3>FAQ</h3>
+        <div class="faq-item">
+          <div class="faq-q">А кто видит мои ответы?</div>
+          <div class="faq-a">Только Майк. Доступ к админке LimeSurvey только у него.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">А Кристина увидит?</div>
+          <div class="faq-a">Нет. Ответы в БД LimeSurvey на сервере Proxima. Кристина доступа не имеет.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">А это повлияет на мою оплату / клиента?</div>
+          <div class="faq-a">Нет. Это input для реформы, не для понижения. Если отмечаешь себя Junior когда тебя считали Middle — это повод дать развитие.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">А если я не хочу идти на senior?</div>
+          <div class="faq-a">Отметь в C4 «нет, хочу оставаться в индивидуальной роли». Это валидный выбор.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="thankyou" data-block="TY">
+      <div class="thank-you">
+        <div class="icon">✓</div>
+        <h2>Спасибо за время и честность</h2>
+        <p>
+          Это превью — ответы никуда не отправлены, сохранились только локально.<br><br>
+          В рабочей версии ответы уйдут на сервер Proxima в LimeSurvey через твою персональную ссылку.<br><br>
+          <strong>Черновик удалён из localStorage.</strong>
+        </p>
+        <button type="button" class="btn btn-primary" onclick="location.reload()">Пройти заново</button>
+      </div>
+    </section>
+
+  </form>
+</div>
+
+<nav class="bottom-nav" id="bottomNav">
+  <div class="bottom-nav-inner">
+    <button type="button" class="nav-btn nav-btn-back" id="btnBack" onclick="goToPrevStep()">← Назад</button>
+    <div class="nav-step-info">
+      <strong id="stepIndicator">Шаг 1 из 5</strong><br>
+      <span id="stepTitle">Блок A · Процессы</span>
+    </div>
+    <button type="button" class="nav-btn nav-btn-next" id="btnNext" onclick="goToNextStep()">Далее →</button>
+  </div>
+</nav>
+
+<div class="flash-toast" id="flashToast"></div>
+
+<script>
+  const STORAGE_KEY = 'proxima_deep_w28_draft_v1';
+  const TOTAL_STEPS = 5;
+
+  const STEP_INFO = {
+    1: { block: 'Блок A', title: 'Процессы ведения клиента' },
+    2: { block: 'Блок C', title: 'Грейд / потенциал' },
+    3: { block: 'Блок D', title: 'Готовность к Vikunja' },
+    4: { block: 'Блок E', title: 'Готовность к Cal.com' },
+    5: { block: 'Финал', title: 'Обратная связь и согласие' }
+  };
+
+  let currentStep = 1;
+
+  function saveDraft() {
+    const formData = {};
+    document.querySelectorAll('input, textarea').forEach(el => {
+      if (!el.name) return;
+      if (el.type === 'radio') {
+        if (el.checked) formData[el.name] = el.value;
+      } else if (el.type === 'checkbox') {
+        if (el.checked) {
+          formData[el.name] = formData[el.name] || [];
+          formData[el.name].push(el.value);
+        }
+      } else {
+        formData[el.name] = el.value;
+      }
+    });
+    formData.__meta = { savedAt: new Date().toISOString(), step: currentStep };
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(formData));
+      updateSaveIndicator();
+    } catch (e) { console.error('Save failed', e); }
+  }
+
+  function loadDraft() {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    try { return JSON.parse(raw); } catch { return null; }
+  }
+
+  function applyDraft(draft) {
+    Object.entries(draft).forEach(([name, value]) => {
+      if (name.startsWith('__')) return;
+      if (Array.isArray(value)) {
+        value.forEach(v => {
+          const el = document.querySelector(`input[name="${name}"][value="${v}"]`);
+          if (el) el.checked = true;
+        });
+      } else if (typeof value === 'string') {
+        const radio = document.querySelector(`input[name="${name}"][type="radio"][value="${value}"]`);
+        if (radio) { radio.checked = true; return; }
+        const ta = document.querySelector(`textarea[name="${name}"], input[name="${name}"]:not([type="radio"]):not([type="checkbox"])`);
+        if (ta) ta.value = value;
+      }
+    });
+    // sync Likert UI from hidden inputs
+    document.querySelectorAll('input[type="hidden"][name]').forEach(hidden => {
+      const name = hidden.name;
+      const value = hidden.value;
+      if (value) {
+        document.querySelectorAll(`.likert-btn[data-name="${name}"]`).forEach(btn => {
+          if (btn.dataset.value === value) btn.classList.add('active');
+        });
+      }
+    });
+    // refresh char counters
+    document.querySelectorAll('textarea[maxlength]').forEach(t => {
+      const counter = t.parentElement.querySelector('.char-counter span');
+      if (counter) counter.textContent = t.value.length;
+    });
+    document.querySelectorAll('.question').forEach(checkConditionals);
+  }
+
+  function clearDraft() { localStorage.removeItem(STORAGE_KEY); }
+
+  function showStep(n) {
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    const target = document.querySelector(`.step[data-step="${n}"]`);
+    if (target) target.classList.add('active');
+    currentStep = n;
+    updateNav();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function updateNav() {
+    const back = document.getElementById('btnBack');
+    const next = document.getElementById('btnNext');
+    const indicator = document.getElementById('stepIndicator');
+    const title = document.getElementById('stepTitle');
+    const progressBlock = document.getElementById('progressBlock');
+
+    if (currentStep === 'thankyou') {
+      document.getElementById('bottomNav').style.display = 'none';
+      return;
+    }
+
+    back.disabled = (currentStep === 1);
+    if (currentStep === TOTAL_STEPS) {
+      next.textContent = 'Отправить ✓';
+      next.onclick = submitForm;
+    } else {
+      next.textContent = 'Далее →';
+      next.onclick = goToNextStep;
+    }
+
+    indicator.textContent = `Шаг ${currentStep} из ${TOTAL_STEPS}`;
+    title.textContent = `${STEP_INFO[currentStep].block} · ${STEP_INFO[currentStep].title}`;
+    progressBlock.textContent = `${STEP_INFO[currentStep].block} · ${STEP_INFO[currentStep].title}`;
+
+    const pct = ((currentStep - 1) / TOTAL_STEPS) * 100 + (1 / TOTAL_STEPS / 2) * 100;
+    document.getElementById('progressFill').style.width = Math.min(pct, 100) + '%';
+  }
+
+  function goToNextStep() {
+    if (!validateStep(currentStep)) return;
+    saveDraft();
+    const blockName = STEP_INFO[currentStep].block;
+    showFlash(`✓ ${blockName} сохранён в ${timeNow()}`);
+    setTimeout(() => {
+      if (currentStep < TOTAL_STEPS) showStep(currentStep + 1);
+    }, 700);
+  }
+
+  function goToPrevStep() {
+    if (currentStep > 1) showStep(currentStep - 1);
+  }
+
+  function submitForm() {
+    if (!validateStep(currentStep)) return;
+    saveDraft();
+    showFlash(`✓ Все блоки сохранены. Готово к отправке.`);
+    setTimeout(() => {
+      alert('⚡ Это превью анкеты.\n\nВ рабочей версии ответы уйдут на сервер Proxima (prxm.ru/agenstvo) в LimeSurvey через твою персональную ссылку. Сейчас данные никуда не отправляются.\n\nМайк, пройди анкету и замерь время — должно быть 30-40 минут.');
+      clearDraft();
+      showStep('thankyou');
+    }, 800);
+  }
+
+  function validateStep(step) {
+    const stepEl = document.querySelector(`.step[data-step="${step}"]`);
+    const requireds = stepEl.querySelectorAll('[required]');
+    const requiredNames = new Set();
+    requireds.forEach(el => { if (el.name) requiredNames.add(el.name); });
+
+    const missing = [];
+    requiredNames.forEach(name => {
+      const hasChecked = document.querySelector(`input[name="${name}"]:checked`);
+      const hidden = document.querySelector(`input[type="hidden"][name="${name}"]`);
+      const ta = document.querySelector(`textarea[name="${name}"]`);
+      const filled = hasChecked || (hidden && hidden.value) || (ta && ta.value.trim());
+      if (!filled) missing.push(name);
+    });
+
+    stepEl.querySelectorAll('.question').forEach(q => q.classList.remove('error'));
+
+    if (missing.length > 0) {
+      missing.forEach(name => {
+        const q = document.querySelector(`.question:has([name="${name}"])`);
+        if (q) q.classList.add('error');
+      });
+      alert(`Не заполнены обязательные вопросы: ${missing.join(', ')}\n\nПодсвечены красным — заполни и нажми «Далее» ещё раз.`);
+      const firstError = stepEl.querySelector('.question.error');
+      if (firstError) firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return false;
+    }
+    return true;
+  }
+
+  function checkConditionals(question) {
+    // Deep has no conditional fields, but keep for safety
+  }
+
+  document.querySelectorAll('.likert-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.name;
+      const value = btn.dataset.value;
+      document.querySelectorAll(`.likert-btn[data-name="${name}"]`).forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const hidden = document.querySelector(`input[type="hidden"][name="${name}"]`);
+      if (hidden) hidden.value = value;
+      saveDraftDelayed();
+    });
+  });
+
+  document.querySelectorAll('input[type="radio"], input[type="checkbox"]').forEach(input => {
+    input.addEventListener('change', () => {
+      const container = input.closest('.options');
+      if (container && container.dataset.max) {
+        const max = parseInt(container.dataset.max);
+        const checked = container.querySelectorAll(`input[name="${input.name}"]:checked`).length;
+        if (checked > max) {
+          input.checked = false;
+          alert(`Максимум ${max} варианта(ов). Сними один чтобы выбрать другой.`);
+        }
+      }
+      saveDraftDelayed();
+    });
+  });
+
+  document.querySelectorAll('textarea[maxlength]').forEach(t => {
+    const counter = t.parentElement.querySelector('.char-counter span');
+    if (counter) {
+      t.addEventListener('input', () => {
+        const len = t.value.length;
+        counter.textContent = len;
+        counter.parentElement.classList.toggle('over', len >= parseInt(t.getAttribute('maxlength')) - 10);
+      });
+    }
+  });
+
+  let saveTimer;
+  function saveDraftDelayed() {
+    clearTimeout(saveTimer);
+    document.getElementById('saveIndicator').classList.add('saving');
+    document.getElementById('saveIndicator').textContent = 'Сохраняется…';
+    saveTimer = setTimeout(saveDraft, 800);
+  }
+  document.addEventListener('input', saveDraftDelayed);
+
+  function updateSaveIndicator() {
+    const ind = document.getElementById('saveIndicator');
+    ind.classList.remove('saving');
+    ind.textContent = `✓ Сохранено ${timeNow()}`;
+  }
+
+  function timeNow() {
+    const d = new Date();
+    return d.getHours().toString().padStart(2,'0') + ':' + d.getMinutes().toString().padStart(2,'0');
+  }
+
+  function showFlash(text) {
+    const toast = document.getElementById('flashToast');
+    toast.textContent = text;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 1500);
+  }
+
+  function maybeShowRestoreBanner() {
+    const draft = loadDraft();
+    if (!draft || !draft.__meta) return;
+    const savedAt = new Date(draft.__meta.savedAt);
+    const step = draft.__meta.step || 1;
+
+    const container = document.getElementById('restoreBannerContainer');
+    const banner = document.createElement('div');
+    banner.className = 'restore-banner';
+    banner.innerHTML = `
+      <div class="title">⚠ У вас есть незаконченная анкета</div>
+      <div class="body">
+        Сохранена ${formatRelative(savedAt)} на шаге ${step} из ${TOTAL_STEPS}.
+        Ответы лежат локально в этом браузере.
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="restoreContinue">Продолжить с шага ${step}</button>
+        <button type="button" class="btn" id="restoreReset">Начать заново</button>
+      </div>
+    `;
+    container.appendChild(banner);
+
+    document.getElementById('restoreContinue').addEventListener('click', () => {
+      applyDraft(draft);
+      banner.remove();
+      showStep(step);
+      saveDraft();
+    });
+    document.getElementById('restoreReset').addEventListener('click', () => {
+      if (confirm('Точно начать заново? Текущий черновик будет удалён.')) {
+        clearDraft();
+        location.reload();
+      }
+    });
+  }
+
+  function formatRelative(date) {
+    const diff = (Date.now() - date.getTime()) / 1000;
+    if (diff < 60) return 'только что';
+    if (diff < 3600) return `${Math.floor(diff/60)} мин назад`;
+    if (diff < 86400) return `${Math.floor(diff/3600)} ч назад`;
+    return date.toLocaleString('ru-RU');
+  }
+
+  function fakeSubmit(e) { e.preventDefault(); return false; }
+
+  maybeShowRestoreBanner();
+  updateNav();
+
+  window.addEventListener('beforeunload', saveDraft);
+</script>
+
+</body>
+</html>

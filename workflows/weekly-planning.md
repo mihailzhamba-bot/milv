@@ -27,7 +27,6 @@ trigger: "план на неделю" / "weekly planning"
 
 ### 4. Update Files
 - `00-sh/weekly-review.md` — создай файл для новой недели
-- `03-startups/agentic-sell/mvp-tracker.md` — обнови если нужно
 
 ## Output Format
 

@@ -16,7 +16,6 @@ trigger: "дневной обзор" / "daily review" / "что делали с�
 - Какие инсайты?
 
 ### 2. Update Trackers
-- `03-startups/agentic-sell/mvp-tracker.md` — отметь выполненное
 - `01-life/journal/journal-YYYY-MM-DD.md` — сохрани заметки дня
 
 ### 3. Plan Tomorrow

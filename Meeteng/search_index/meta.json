@@ -1,0 +1,138 @@
+{
+  "index_settings": {
+    "docstore_compression": "lz4",
+    "docstore_blocksize": 16384
+  },
+  "segments": [
+    {
+      "segment_id": "b6fbc3a0-a541-4f89-aaff-4173dad50e3b",
+      "max_doc": 9,
+      "deletes": {
+        "num_deleted_docs": 7,
+        "opstamp": 383
+      }
+    },
+    {
+      "segment_id": "f6c6e948-71bd-4a3d-a533-1838eb70dcb6",
+      "max_doc": 3,
+      "deletes": {
+        "num_deleted_docs": 1,
+        "opstamp": 423
+      }
+    },
+    {
+      "segment_id": "b8b4008e-67a1-45ea-a35c-2a53e3acd17e",
+      "max_doc": 2,
+      "deletes": {
+        "num_deleted_docs": 1,
+        "opstamp": 418
+      }
+    },
+    {
+      "segment_id": "326919bc-51fb-4ff0-b4fd-f865376e1dcf",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "d8aa39f3-8579-4bb8-a0d7-c3bae7784f36",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "cf01ed6d-f62c-4336-b211-80eefcca4a65",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "0a43bd15-117f-4f34-82bf-c8e3c06c92cd",
+      "max_doc": 1,
+      "deletes": null
+    }
+  ],
+  "schema": [
+    {
+      "name": "id",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "basic",
+          "fieldnorms": true,
+          "tokenizer": "raw"
+        },
+        "stored": true,
+        "fast": false
+      }
+    },
+    {
+      "name": "doc_type",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "basic",
+          "fieldnorms": true,
+          "tokenizer": "raw"
+        },
+        "stored": true,
+        "fast": false
+      }
+    },
+    {
+      "name": "language",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "basic",
+          "fieldnorms": true,
+          "tokenizer": "raw"
+        },
+        "stored": true,
+        "fast": false
+      }
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "position",
+          "fieldnorms": true,
+          "tokenizer": "multilang"
+        },
+        "stored": true,
+        "fast": false
+      }
+    },
+    {
+      "name": "content",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "position",
+          "fieldnorms": true,
+          "tokenizer": "multilang"
+        },
+        "stored": true,
+        "fast": false
+      }
+    },
+    {
+      "name": "created_at",
+      "type": "date",
+      "options": {
+        "indexed": false,
+        "fieldnorms": false,
+        "fast": true,
+        "stored": true,
+        "precision": "milliseconds"
+      }
+    },
+    {
+      "name": "facets",
+      "type": "facet",
+      "options": {
+        "stored": false
+      }
+    }
+  ],
+  "opstamp": 423
+}

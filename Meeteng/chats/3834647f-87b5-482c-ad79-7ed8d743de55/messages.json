@@ -1,0 +1,21 @@
+{
+  "chat_group": {
+    "created_at": "2026-07-06T09:00:17.964Z",
+    "id": "3834647f-87b5-482c-ad79-7ed8d743de55",
+    "title": "We need to produce a concise chat title from the user's...",
+    "user_id": "00000000-0000-0000-0000-000000000000"
+  },
+  "messages": [
+    {
+      "chat_group_id": "3834647f-87b5-482c-ad79-7ed8d743de55",
+      "content": "как понять что тут?",
+      "created_at": "2026-07-06T09:00:17.966Z",
+      "id": "83d5a574-1c2a-4ea9-a538-5e2357be19f8",
+      "metadata": "{\"createdAt\":1783328417964,\"contextRefs\":[{\"kind\":\"session\",\"key\":\"session:auto:7f2047fb-bcd1-4622-aaea-f78de48cf13f\",\"source\":\"auto-current\",\"sessionId\":\"7f2047fb-bcd1-4622-aaea-f78de48cf13f\"}]}",
+      "parts": "[{\"type\":\"text\",\"text\":\"как понять что тут?\"}]",
+      "role": "user",
+      "status": "ready",
+      "user_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}
